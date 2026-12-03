@@ -1,7 +1,7 @@
 {
   "name": "mcp-tool-design",
   "description": "Review and design MCP tools for agents: granularity, names, input schemas, agent-friendly errors, pagination, and consolidating servers with too many tools. Use when designing or auditing an MCP server's tool surface.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "author": {
     "name": "José Miguel Gómez",
     "url": "https://github.com/Trysac"

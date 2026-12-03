@@ -1,6 +1,6 @@
 ---
 name: dead-code-finder
-description: Find dead Python code (unused imports, functions, classes, methods, variables, unreachable statements) with confidence scores. Use when the user asks to find, audit or clean up unused or dead code in a Python project.
+description: "Find dead Python code (unused imports, functions, classes, methods, variables, unreachable statements) with confidence scores. Use when the user asks to find, audit or clean up unused or dead code in a Python project."
 ---
 
 # Dead code finder

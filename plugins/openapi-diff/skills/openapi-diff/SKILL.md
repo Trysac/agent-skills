@@ -1,6 +1,6 @@
 ---
 name: openapi-diff
-description: Compare two OpenAPI 3.0/3.1 JSON specs and classify each change as breaking, warning or info with ten rules. Use when reviewing an API contract change, checking for breaking changes before a release, or gating CI on API compatibility.
+description: "Compare two OpenAPI 3.0/3.1 JSON specs and classify each change as breaking, warning or info with ten rules. Use when reviewing an API contract change, checking for breaking changes before a release, or gating CI on API compatibility."
 license: MIT
 compatibility: Needs Python 3 only (standard library). No network access. Reads only the two spec files you name.
 ---

@@ -1,7 +1,7 @@
 {
   "name": "pr-size-guard",
   "description": "Measure pull request size from git numstat or a diff, skipping lock and generated files, and plan how to split big changes into reviewable slices. Use when the user asks if a PR is too big, wants a size check, or asks to split a PR.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "author": {
     "name": "José Miguel Gómez",
     "url": "https://github.com/Trysac"

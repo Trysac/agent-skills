@@ -1,7 +1,7 @@
 {
   "name": "skill-linter",
   "description": "Lint agent skill folders (SKILL.md) for frontmatter, name, description limits, trigger cues, body length and broken links. Use when the user asks to validate, review or fix a SKILL.md before committing or publishing.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "author": {
     "name": "José Miguel Gómez",
     "url": "https://github.com/Trysac"

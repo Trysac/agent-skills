@@ -1,6 +1,6 @@
 ---
 name: eu-ai-act-checklist
-description: Build an EU AI Act (2024/1689 as amended by 2026/1744) obligations checklist for an AI system. Use when asked about AI Act compliance, high-risk, Annex III, Article 50 transparency, GPAI or application dates. Not legal advice.
+description: "Build an EU AI Act (2024/1689 as amended by 2026/1744) obligations checklist for an AI system. Use when asked about AI Act compliance, high-risk, Annex III, Article 50 transparency, GPAI or application dates. Not legal advice."
 ---
 
 # EU AI Act checklist

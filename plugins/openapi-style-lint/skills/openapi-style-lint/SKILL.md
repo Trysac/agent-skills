@@ -1,6 +1,6 @@
 ---
 name: openapi-style-lint
-description: Lint an OpenAPI 3.0/3.1 JSON document against ten style rules (operationId, kebab-case paths, tags, summaries, response descriptions) and apply safe idempotent autofixes. Use when reviewing or cleaning an API spec or enforcing naming conventions.
+description: "Lint an OpenAPI 3.0/3.1 JSON document against ten style rules (operationId, kebab-case paths, tags, summaries, response descriptions) and apply safe idempotent autofixes. Use when reviewing or cleaning an API spec or enforcing naming conventions."
 license: MIT
 compatibility: Needs Python 3 only (standard library). No network access. Reads only the spec file you name and never modifies it.
 ---

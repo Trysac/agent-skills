@@ -1,6 +1,6 @@
 ---
 name: diff-coverage
-description: Measure test coverage of only the lines a change adds, by joining a unified diff with a Cobertura XML or coverage.py JSON report. Use when asked for diff coverage, patch coverage, or whether the new lines of a PR are tested.
+description: "Measure test coverage of only the lines a change adds, by joining a unified diff with a Cobertura XML or coverage.py JSON report. Use when asked for diff coverage, patch coverage, or whether the new lines of a PR are tested."
 license: MIT
 compatibility: Needs Python 3.10 or newer (standard library only). No network access. Reads only the diff and report files you name; never runs git.
 ---

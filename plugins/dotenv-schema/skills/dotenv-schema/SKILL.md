@@ -1,6 +1,6 @@
 ---
 name: dotenv-schema
-description: Validate .env files against a JSON schema (string, int, bool, enum, url, duration, pattern) and generate a .env.example. Use when checking a .env file, documenting required variables or catching config drift. Prints key names only, never values.
+description: "Validate .env files against a JSON schema (string, int, bool, enum, url, duration, pattern) and generate a .env.example. Use when checking a .env file, documenting required variables or catching config drift. Prints key names only, never values."
 license: MIT
 compatibility: Needs Python 3 only (standard library). No network access. Reads only the files you give by path and never the process environment.
 ---
