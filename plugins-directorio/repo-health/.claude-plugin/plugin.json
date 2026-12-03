@@ -1,5 +1,6 @@
 {
   "name": "repo-health",
+  "displayName": "Repo Health",
   "description": "Score a local repository on docs, tests, CI, security and maintenance with ten weighted checks and an A-F grade. Claude inspects the files by listing and reading them. Use when the user asks how healthy, complete or well maintained a repository is, or what basics it lacks.",
   "version": "0.1.1",
   "author": {
@@ -15,5 +16,8 @@
     "docs",
     "ci"
   ],
-  "icon": ".claude-plugin/icon.png"
+  "icon": ".claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/Trysac/agent-skills/blob/main/plugins-directorio/repo-health/README.md",
+  "supportUrl": "https://github.com/Trysac/agent-skills/issues",
+  "privacyPolicyUrl": "https://github.com/Trysac/agent-skills/blob/main/PRIVACY.md"
 }

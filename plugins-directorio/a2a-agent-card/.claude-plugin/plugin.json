@@ -1,5 +1,6 @@
 {
   "name": "a2a-agent-card",
+  "displayName": "A2A Agent Card",
   "description": "Review and draft A2A protocol Agent Cards (v1.0.0 field rules) with JSON-path findings, media type and URL checks, and the well-known discovery URL. Claude checks the card by reading it. Use when the user writes, reviews or debugs an agent-card.json.",
   "version": "0.1.1",
   "author": {
@@ -15,5 +16,8 @@
     "validation",
     "json"
   ],
-  "icon": ".claude-plugin/icon.png"
+  "icon": ".claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/Trysac/agent-skills/blob/main/plugins-directorio/a2a-agent-card/README.md",
+  "supportUrl": "https://github.com/Trysac/agent-skills/issues",
+  "privacyPolicyUrl": "https://github.com/Trysac/agent-skills/blob/main/PRIVACY.md"
 }

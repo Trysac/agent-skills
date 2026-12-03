@@ -1,5 +1,6 @@
 {
   "name": "commit-msg-lint",
+  "displayName": "Commit Message Lint",
   "description": "Check and fix commit messages against Conventional Commits 1.0.0 with ten rules (C001-C010) and safe correction suggestions. Claude checks the message by reading it. Use when the user asks to write, review or validate a commit message, or to define commit message conventions.",
   "version": "0.1.1",
   "author": {
@@ -15,5 +16,8 @@
     "lint",
     "commits"
   ],
-  "icon": ".claude-plugin/icon.png"
+  "icon": ".claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/Trysac/agent-skills/blob/main/plugins-directorio/commit-msg-lint/README.md",
+  "supportUrl": "https://github.com/Trysac/agent-skills/issues",
+  "privacyPolicyUrl": "https://github.com/Trysac/agent-skills/blob/main/PRIVACY.md"
 }

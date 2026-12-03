@@ -1,5 +1,6 @@
 {
   "name": "agent-sandbox-policy",
+  "displayName": "Agent Sandbox Policy",
   "description": "Design and review a sandbox policy.yaml for a coding agent: classify risk (read-only analysis or workspace edits), start from a baseline template, restrict paths, commands and network, and check the file against three written rules. Claude validates the policy by reading it.",
   "version": "0.1.1",
   "author": {
@@ -15,5 +16,8 @@
     "policy",
     "agents"
   ],
-  "icon": ".claude-plugin/icon.png"
+  "icon": ".claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/Trysac/agent-skills/blob/main/plugins-directorio/agent-sandbox-policy/README.md",
+  "supportUrl": "https://github.com/Trysac/agent-skills/issues",
+  "privacyPolicyUrl": "https://github.com/Trysac/agent-skills/blob/main/PRIVACY.md"
 }

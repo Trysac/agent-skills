@@ -1,5 +1,6 @@
 {
   "name": "agent-docs-compressor",
+  "displayName": "Agent Docs Compressor",
   "description": "Compress SKILL.md, AGENTS.md and CLAUDE.md without losing instructions: find repeated lines and oversized sections, move rare detail into references/ with progressive disclosure, and verify the result with an instruction inventory and a diff. Claude works by reading the file.",
   "version": "0.1.1",
   "author": {
@@ -15,5 +16,8 @@
     "agents-md",
     "skills"
   ],
-  "icon": ".claude-plugin/icon.png"
+  "icon": ".claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/Trysac/agent-skills/blob/main/plugins-directorio/agent-docs-compressor/README.md",
+  "supportUrl": "https://github.com/Trysac/agent-skills/issues",
+  "privacyPolicyUrl": "https://github.com/Trysac/agent-skills/blob/main/PRIVACY.md"
 }

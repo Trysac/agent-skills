@@ -1,5 +1,6 @@
 {
   "name": "personal-data-map",
+  "displayName": "Personal Data Map",
   "description": "Map personal data in SQL schemas: read CREATE TABLE statements, classify columns by name, flag special categories and tables linked to people by foreign keys. Claude reads the schema file; it never connects to a database.",
   "version": "0.1.1",
   "author": {
@@ -15,5 +16,8 @@
     "gdpr",
     "schema"
   ],
-  "icon": ".claude-plugin/icon.png"
+  "icon": ".claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/Trysac/agent-skills/blob/main/plugins-directorio/personal-data-map/README.md",
+  "supportUrl": "https://github.com/Trysac/agent-skills/issues",
+  "privacyPolicyUrl": "https://github.com/Trysac/agent-skills/blob/main/PRIVACY.md"
 }

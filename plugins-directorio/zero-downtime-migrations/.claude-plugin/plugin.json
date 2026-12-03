@@ -1,5 +1,6 @@
 {
   "name": "zero-downtime-migrations",
+  "displayName": "Zero Downtime Migrations",
   "description": "Review SQL migration files (Flyway, Liquibase, goose, sqlx) for blocking operations and plan expand/contract changes with no downtime. Claude reads the files; it never touches a live database. Use when reviewing a migration or changing a schema under live traffic.",
   "version": "0.1.1",
   "author": {
@@ -15,5 +16,8 @@
     "database",
     "flyway"
   ],
-  "icon": ".claude-plugin/icon.png"
+  "icon": ".claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/Trysac/agent-skills/blob/main/plugins-directorio/zero-downtime-migrations/README.md",
+  "supportUrl": "https://github.com/Trysac/agent-skills/issues",
+  "privacyPolicyUrl": "https://github.com/Trysac/agent-skills/blob/main/PRIVACY.md"
 }

@@ -1,5 +1,6 @@
 {
   "name": "mcp-tool-design",
+  "displayName": "MCP Tool Design",
   "description": "Review and design the tool surface of an MCP server: verb_object names, descriptions that say when to use the tool, paginated listing tools, tool count, consolidation by intent and error messages an agent can recover from. Claude reads a saved tools/list JSON and applies written rules. Use when an MCP server has too many tools or agents pick the wrong one.",
   "version": "0.1.1",
   "author": {
@@ -15,5 +16,8 @@
     "schemas",
     "agents"
   ],
-  "icon": ".claude-plugin/icon.png"
+  "icon": ".claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/Trysac/agent-skills/blob/main/plugins-directorio/mcp-tool-design/README.md",
+  "supportUrl": "https://github.com/Trysac/agent-skills/issues",
+  "privacyPolicyUrl": "https://github.com/Trysac/agent-skills/blob/main/PRIVACY.md"
 }

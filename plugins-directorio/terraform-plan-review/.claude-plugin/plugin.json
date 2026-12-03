@@ -1,5 +1,6 @@
 {
   "name": "terraform-plan-review",
+  "displayName": "Terraform Plan Review",
   "description": "Review a terraform show -json plan: flag deletes and replacements, severity for stateful resource types, surface drift, give a rough monthly cost reading and a go/no-go verdict. Claude reads the JSON file only; no cloud access and no Terraform runs. Use before anyone runs terraform apply.",
   "version": "0.1.1",
   "author": {
@@ -15,5 +16,8 @@
     "cost",
     "iac"
   ],
-  "icon": ".claude-plugin/icon.png"
+  "icon": ".claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/Trysac/agent-skills/blob/main/plugins-directorio/terraform-plan-review/README.md",
+  "supportUrl": "https://github.com/Trysac/agent-skills/issues",
+  "privacyPolicyUrl": "https://github.com/Trysac/agent-skills/blob/main/PRIVACY.md"
 }

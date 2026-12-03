@@ -1,5 +1,6 @@
 {
   "name": "sbom-diff",
+  "displayName": "SBOM Diff",
   "description": "Compare two CycloneDX 1.4-1.6 JSON SBOMs and report added, removed, upgraded, downgraded components and license changes by package URL. Claude reads both files and applies written matching rules.",
   "version": "0.1.1",
   "author": {
@@ -15,5 +16,8 @@
     "supply-chain",
     "licenses"
   ],
-  "icon": ".claude-plugin/icon.png"
+  "icon": ".claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/Trysac/agent-skills/blob/main/plugins-directorio/sbom-diff/README.md",
+  "supportUrl": "https://github.com/Trysac/agent-skills/issues",
+  "privacyPolicyUrl": "https://github.com/Trysac/agent-skills/blob/main/PRIVACY.md"
 }

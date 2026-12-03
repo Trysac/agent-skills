@@ -1,5 +1,6 @@
 {
   "name": "go-test-craft",
+  "displayName": "Go Test Craft",
   "description": "Write and review idiomatic Go tests: table-driven subtests, t.Helper, t.Parallel, fuzz targets and -race checks, against ten written rules. Claude reads the code and applies the rules. Use when writing, reviewing or fixing *_test.go files, or when Go tests are flaky.",
   "version": "0.1.1",
   "author": {
@@ -15,5 +16,8 @@
     "table-driven",
     "fuzzing"
   ],
-  "icon": ".claude-plugin/icon.png"
+  "icon": ".claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/Trysac/agent-skills/blob/main/plugins-directorio/go-test-craft/README.md",
+  "supportUrl": "https://github.com/Trysac/agent-skills/issues",
+  "privacyPolicyUrl": "https://github.com/Trysac/agent-skills/blob/main/PRIVACY.md"
 }

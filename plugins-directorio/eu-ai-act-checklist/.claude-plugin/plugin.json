@@ -1,5 +1,6 @@
 {
   "name": "eu-ai-act-checklist",
+  "displayName": "EU AI Act Checklist",
   "description": "Build an EU AI Act (2024/1689 as amended by 2026/1744) obligations checklist for an AI system from a short interview, with the date each obligation applies from. Claude applies a written decision table. Not legal advice.",
   "version": "0.1.1",
   "author": {
@@ -15,5 +16,8 @@
     "regulation",
     "ai"
   ],
-  "icon": ".claude-plugin/icon.png"
+  "icon": ".claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/Trysac/agent-skills/blob/main/plugins-directorio/eu-ai-act-checklist/README.md",
+  "supportUrl": "https://github.com/Trysac/agent-skills/issues",
+  "privacyPolicyUrl": "https://github.com/Trysac/agent-skills/blob/main/PRIVACY.md"
 }

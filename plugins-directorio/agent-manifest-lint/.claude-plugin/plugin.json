@@ -1,5 +1,6 @@
 {
   "name": "agent-manifest-lint",
+  "displayName": "Agent Manifest Lint",
   "description": "Review an AI agent manifest (JSON) for least privilege. Flags wildcard or root permissions, undeclared or unused tool grants, sensitive write paths and inline secrets with nine written rules (AM001 to AM009). Claude checks the manifest by reading it.",
   "version": "0.1.1",
   "author": {
@@ -15,5 +16,8 @@
     "agents",
     "lint"
   ],
-  "icon": ".claude-plugin/icon.png"
+  "icon": ".claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/Trysac/agent-skills/blob/main/plugins-directorio/agent-manifest-lint/README.md",
+  "supportUrl": "https://github.com/Trysac/agent-skills/issues",
+  "privacyPolicyUrl": "https://github.com/Trysac/agent-skills/blob/main/PRIVACY.md"
 }

@@ -1,5 +1,6 @@
 {
   "name": "skill-linter",
+  "displayName": "Skill Linter",
   "description": "Review agent skill folders (SKILL.md) for frontmatter, name, description limits, trigger cues, body length and broken links using ten written rules (S000-S009). Claude reads the skill files and reports findings by file, line and rule. Use when the user asks to validate, review or fix a SKILL.md before publishing.",
   "version": "0.1.1",
   "author": {
@@ -15,5 +16,8 @@
     "skill-md",
     "frontmatter"
   ],
-  "icon": ".claude-plugin/icon.png"
+  "icon": ".claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/Trysac/agent-skills/blob/main/plugins-directorio/skill-linter/README.md",
+  "supportUrl": "https://github.com/Trysac/agent-skills/issues",
+  "privacyPolicyUrl": "https://github.com/Trysac/agent-skills/blob/main/PRIVACY.md"
 }

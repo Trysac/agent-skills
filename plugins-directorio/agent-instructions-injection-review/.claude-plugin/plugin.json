@@ -1,5 +1,6 @@
 {
   "name": "agent-instructions-injection-review",
+  "displayName": "Agent Instructions Injection Review",
   "description": "Review AGENTS.md, CLAUDE.md, rules, skills and docs for hidden text, instructions to skip confirmations, instructions to send project data to a URL, and other prompt-injection surfaces, then propose bounded rewrites. Claude reads the files and applies written rules. Use before trusting or sharing agent context files.",
   "version": "0.1.1",
   "author": {
@@ -15,5 +16,8 @@
     "agents-md",
     "claude-md"
   ],
-  "icon": ".claude-plugin/icon.png"
+  "icon": ".claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/Trysac/agent-skills/blob/main/plugins-directorio/agent-instructions-injection-review/README.md",
+  "supportUrl": "https://github.com/Trysac/agent-skills/issues",
+  "privacyPolicyUrl": "https://github.com/Trysac/agent-skills/blob/main/PRIVACY.md"
 }

@@ -1,5 +1,6 @@
 {
   "name": "skill-trigger-writer",
+  "displayName": "Skill Trigger Writer",
   "description": "Write and test the description of a skill so agents pick it: action-verb formula under 250 characters, a Use when clause, positive and negative trigger phrases, and a lexical-overlap pre-check. Claude drafts and scores from written rules. Use when a skill never gets invoked or a description is vague or too long.",
   "version": "0.1.1",
   "author": {
@@ -15,5 +16,8 @@
     "triggers",
     "testing"
   ],
-  "icon": ".claude-plugin/icon.png"
+  "icon": ".claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/Trysac/agent-skills/blob/main/plugins-directorio/skill-trigger-writer/README.md",
+  "supportUrl": "https://github.com/Trysac/agent-skills/issues",
+  "privacyPolicyUrl": "https://github.com/Trysac/agent-skills/blob/main/PRIVACY.md"
 }

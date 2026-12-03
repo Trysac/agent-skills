@@ -1,5 +1,6 @@
 {
   "name": "error-handling-review",
+  "displayName": "Error Handling Review",
   "description": "Review error handling in Go (errors.Is/As, wrapping), Rust (Result, thiserror, anyhow, unwrap) and Kotlin (Result, exceptions, coroutine cancellation) against a written checklist. Claude reads the source and reports findings by rule.",
   "version": "0.1.1",
   "author": {
@@ -15,5 +16,8 @@
     "rust",
     "kotlin"
   ],
-  "icon": ".claude-plugin/icon.png"
+  "icon": ".claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/Trysac/agent-skills/blob/main/plugins-directorio/error-handling-review/README.md",
+  "supportUrl": "https://github.com/Trysac/agent-skills/issues",
+  "privacyPolicyUrl": "https://github.com/Trysac/agent-skills/blob/main/PRIVACY.md"
 }

@@ -1,5 +1,6 @@
 {
   "name": "openapi-diff",
+  "displayName": "OpenAPI Diff",
   "description": "Compare two OpenAPI 3.0/3.1 specs (base and head) and classify each change as breaking, warning or info with ten written rules. Claude reads both files and applies the rules. Use when reviewing an API contract change or checking for breaking changes before a release.",
   "version": "0.1.1",
   "author": {
@@ -15,5 +16,8 @@
     "api",
     "diff"
   ],
-  "icon": ".claude-plugin/icon.png"
+  "icon": ".claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/Trysac/agent-skills/blob/main/plugins-directorio/openapi-diff/README.md",
+  "supportUrl": "https://github.com/Trysac/agent-skills/issues",
+  "privacyPolicyUrl": "https://github.com/Trysac/agent-skills/blob/main/PRIVACY.md"
 }

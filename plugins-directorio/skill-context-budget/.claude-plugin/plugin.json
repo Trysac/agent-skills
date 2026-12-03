@@ -1,5 +1,6 @@
 {
   "name": "skill-context-budget",
+  "displayName": "Skill Context Budget",
   "description": "Estimate the per-turn token cost of installed skills, CLAUDE.md/AGENTS.md and MCP tool definitions from file sizes, then rank what to trim. Claude measures by listing and reading files. Use when context fills fast, before installing many skills, or when auditing context overhead.",
   "version": "0.1.1",
   "author": {
@@ -15,5 +16,8 @@
     "skills",
     "mcp"
   ],
-  "icon": ".claude-plugin/icon.png"
+  "icon": ".claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/Trysac/agent-skills/blob/main/plugins-directorio/skill-context-budget/README.md",
+  "supportUrl": "https://github.com/Trysac/agent-skills/issues",
+  "privacyPolicyUrl": "https://github.com/Trysac/agent-skills/blob/main/PRIVACY.md"
 }

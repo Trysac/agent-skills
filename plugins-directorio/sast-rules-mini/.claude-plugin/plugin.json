@@ -1,5 +1,6 @@
 {
   "name": "sast-rules-mini",
+  "displayName": "SAST Rules Mini",
   "description": "Review Python code for ten security issues: eval/exec, shell=True, pickle, unsafe yaml, weak hashes, disabled TLS, hardcoded secrets, SQL built from strings, mktemp, debug=True. Claude searches and reads the code with written rules; nothing is executed.",
   "version": "0.1.1",
   "author": {
@@ -15,5 +16,8 @@
     "security",
     "sarif"
   ],
-  "icon": ".claude-plugin/icon.png"
+  "icon": ".claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/Trysac/agent-skills/blob/main/plugins-directorio/sast-rules-mini/README.md",
+  "supportUrl": "https://github.com/Trysac/agent-skills/issues",
+  "privacyPolicyUrl": "https://github.com/Trysac/agent-skills/blob/main/PRIVACY.md"
 }

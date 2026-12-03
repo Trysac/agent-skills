@@ -1,5 +1,6 @@
 {
   "name": "spring-boot3-review",
+  "displayName": "Spring Boot 3 Review",
   "description": "Review Spring Boot 3 backends from source and application config: @Transactional pitfalls, JPA N+1, Spring Security config, secrets and Actuator exposure in application properties, idempotency and request limits, with an eight-rule checklist. Claude reads the files; nothing is run. Use on Spring controllers, services, entities and application.yml.",
   "version": "0.1.1",
   "author": {
@@ -15,5 +16,8 @@
     "review",
     "jpa"
   ],
-  "icon": ".claude-plugin/icon.png"
+  "icon": ".claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/Trysac/agent-skills/blob/main/plugins-directorio/spring-boot3-review/README.md",
+  "supportUrl": "https://github.com/Trysac/agent-skills/issues",
+  "privacyPolicyUrl": "https://github.com/Trysac/agent-skills/blob/main/PRIVACY.md"
 }

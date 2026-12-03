@@ -1,5 +1,6 @@
 {
   "name": "diff-coverage",
+  "displayName": "Diff Coverage",
   "description": "Measure test coverage of only the lines a change adds, by reading a unified diff together with a Cobertura XML or coverage.py JSON report and joining them by file and line number. Claude does the join by reading both files.",
   "version": "0.1.1",
   "author": {
@@ -15,5 +16,8 @@
     "pull-request",
     "cobertura"
   ],
-  "icon": ".claude-plugin/icon.png"
+  "icon": ".claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/Trysac/agent-skills/blob/main/plugins-directorio/diff-coverage/README.md",
+  "supportUrl": "https://github.com/Trysac/agent-skills/issues",
+  "privacyPolicyUrl": "https://github.com/Trysac/agent-skills/blob/main/PRIVACY.md"
 }

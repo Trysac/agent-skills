@@ -1,5 +1,6 @@
 {
   "name": "mcp-schema-lint",
+  "displayName": "MCP Schema Lint",
   "description": "Review a saved MCP tools/list JSON file for invalid tool names, weak descriptions, untyped input schema parameters and token bloat using ten written rules. Claude reads the file and reports findings with JSON pointers. Use when reviewing, auditing or fixing MCP tool definitions.",
   "version": "0.1.1",
   "author": {
@@ -15,5 +16,8 @@
     "schemas",
     "tokens"
   ],
-  "icon": ".claude-plugin/icon.png"
+  "icon": ".claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/Trysac/agent-skills/blob/main/plugins-directorio/mcp-schema-lint/README.md",
+  "supportUrl": "https://github.com/Trysac/agent-skills/issues",
+  "privacyPolicyUrl": "https://github.com/Trysac/agent-skills/blob/main/PRIVACY.md"
 }

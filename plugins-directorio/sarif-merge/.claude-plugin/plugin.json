@@ -1,5 +1,6 @@
 {
   "name": "sarif-merge",
+  "displayName": "SARIF Merge",
   "description": "Merge SARIF 2.1.0 logs from several scanners into one de-duplicated log and mark results new, unchanged or absent versus a baseline. Claude does this by reading the files, so it suits small and medium logs.",
   "version": "0.1.1",
   "author": {
@@ -15,5 +16,8 @@
     "scanners",
     "baseline"
   ],
-  "icon": ".claude-plugin/icon.png"
+  "icon": ".claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/Trysac/agent-skills/blob/main/plugins-directorio/sarif-merge/README.md",
+  "supportUrl": "https://github.com/Trysac/agent-skills/issues",
+  "privacyPolicyUrl": "https://github.com/Trysac/agent-skills/blob/main/PRIVACY.md"
 }

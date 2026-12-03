@@ -1,5 +1,6 @@
 {
   "name": "owasp-llm-checklist",
+  "displayName": "OWASP LLM Checklist",
   "description": "Review LLM app code against the OWASP Top 10 for LLM Applications 2025: ten risky-pattern searches, ten review questions answered from the code, and a written report. Claude uses search and reading; nothing is executed. Use when asked for an LLM security or OWASP LLM review.",
   "version": "0.1.1",
   "author": {
@@ -15,5 +16,8 @@
     "llm",
     "review"
   ],
-  "icon": ".claude-plugin/icon.png"
+  "icon": ".claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/Trysac/agent-skills/blob/main/plugins-directorio/owasp-llm-checklist/README.md",
+  "supportUrl": "https://github.com/Trysac/agent-skills/issues",
+  "privacyPolicyUrl": "https://github.com/Trysac/agent-skills/blob/main/PRIVACY.md"
 }

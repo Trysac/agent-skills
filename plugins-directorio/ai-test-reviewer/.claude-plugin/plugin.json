@@ -1,5 +1,6 @@
 {
   "name": "ai-test-reviewer",
+  "displayName": "AI Test Reviewer",
   "description": "Review AI-generated tests for empty assertions, tautologies, tests that only verify mocks and fake coverage, using ten written rules. Claude reads the test files and applies the checklist. Use when auditing JUnit, Kotest, MockK, Mockito, Go or JS/TS tests before merging.",
   "version": "0.1.1",
   "author": {
@@ -15,5 +16,8 @@
     "junit",
     "mockito"
   ],
-  "icon": ".claude-plugin/icon.png"
+  "icon": ".claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/Trysac/agent-skills/blob/main/plugins-directorio/ai-test-reviewer/README.md",
+  "supportUrl": "https://github.com/Trysac/agent-skills/issues",
+  "privacyPolicyUrl": "https://github.com/Trysac/agent-skills/blob/main/PRIVACY.md"
 }
