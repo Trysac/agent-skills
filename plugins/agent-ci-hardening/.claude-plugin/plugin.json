@@ -1,0 +1,18 @@
+{
+  "name": "agent-ci-hardening",
+  "description": "Harden CI workflows used by coding agents: GITHUB_TOKEN permissions, action pinning by SHA, pull_request_target risks, untrusted inputs in run steps. Covers GitHub Actions, GitLab CI and Azure Pipelines.",
+  "version": "0.1.0",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/sk006-agent-ci-hardening",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "security",
+    "ci",
+    "github-actions",
+    "gitlab-ci"
+  ]
+}

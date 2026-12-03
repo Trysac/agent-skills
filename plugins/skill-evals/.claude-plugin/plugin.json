@@ -1,0 +1,18 @@
+{
+  "name": "skill-evals",
+  "description": "Design golden-case evals for a skill or agent, define rubrics, and compare runs of two versions to detect regressions. Provider-neutral; works on exported result files.",
+  "version": "0.1.0",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/sk027-skill-evals",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "evals",
+    "regression",
+    "rubrics"
+  ]
+}

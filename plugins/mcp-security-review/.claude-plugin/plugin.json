@@ -1,0 +1,18 @@
+{
+  "name": "mcp-security-review",
+  "description": "Review an MCP server's design and a client's .mcp.json for tool poisoning, confused deputy, SSRF, excessive scopes, token handling and unsafe origins. Produces findings with evidence and fixes.",
+  "version": "0.1.0",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/sk005-mcp-security-review",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "security",
+    "mcp",
+    "tool-poisoning",
+    "ssrf"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "mcp-schema-lint",
+  "description": "Lint a saved MCP tools/list JSON file for invalid tool names, weak descriptions, untyped input schema parameters and token bloat. Use when reviewing, auditing or fixing MCP tool definitions before release or in CI.",
+  "version": "0.1.0",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/u023-mcp-schema-lint",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "lint",
+    "schemas",
+    "tokens"
+  ]
+}

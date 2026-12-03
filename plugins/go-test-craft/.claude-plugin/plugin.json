@@ -1,0 +1,18 @@
+{
+  "name": "go-test-craft",
+  "description": "Generate and review idiomatic Go tests: table-driven subtests, t.Helper, t.Parallel, fuzz targets and -race checks. Use when writing, reviewing or fixing *_test.go files, or when Go tests are flaky.",
+  "version": "0.1.0",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/sk011-go-test-craft",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "go",
+    "testing",
+    "table-driven",
+    "fuzzing"
+  ]
+}

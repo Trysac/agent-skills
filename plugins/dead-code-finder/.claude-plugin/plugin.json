@@ -1,0 +1,18 @@
+{
+  "name": "dead-code-finder",
+  "description": "Find dead Python code (unused imports, functions, classes, methods, variables, unreachable statements) with confidence scores. Use when the user asks to find, audit or clean up unused or dead code in a Python project.",
+  "version": "0.1.0",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/u278-dead-code-finder",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "python",
+    "dead-code",
+    "cleanup",
+    "refactoring"
+  ]
+}

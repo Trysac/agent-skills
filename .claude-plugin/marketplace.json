@@ -1,0 +1,490 @@
+{
+  "name": "trysac-skills",
+  "description": "Lite Agent Skills by José Miguel Gómez: security reviews for agents, skill and MCP authoring, code quality, supply chain, API linting and infrastructure review. One plugin per skill.",
+  "owner": {
+    "name": "José Miguel Gómez",
+    "url": "https://josemiguelgomez.dev"
+  },
+  "plugins": [
+    {
+      "name": "agent-config-audit",
+      "source": "./plugins/agent-config-audit",
+      "description": "Audit .claude/settings*.json, Codex and Cursor agent configs for broad allow rules, missing deny rules and secrets in approved commands; propose a minimal patch. Use before sharing a repo or after a leak.",
+      "category": "Agent and LLM security",
+      "tags": [
+        "security",
+        "permissions",
+        "claude-code",
+        "settings"
+      ]
+    },
+    {
+      "name": "skill-supply-guard",
+      "source": "./plugins/skill-supply-guard",
+      "description": "Audit a third-party SKILL.md folder before installing: prompt injection, exfiltration, env reads, network plus local files, obfuscation, dangerous scripts. Returns install/review/reject verdict with line evidence.",
+      "category": "Agent and LLM security",
+      "tags": [
+        "security",
+        "skills",
+        "supply-chain",
+        "prompt-injection"
+      ]
+    },
+    {
+      "name": "agent-instructions-injection-review",
+      "source": "./plugins/agent-instructions-injection-review",
+      "description": "Review AGENTS.md, CLAUDE.md and your own skills for indirect prompt injection surfaces and dangerous instructions: hidden text, unbounded autonomy, untrusted content paths. Reports findings with line evidence.",
+      "category": "Agent and LLM security",
+      "tags": [
+        "security",
+        "prompt-injection",
+        "agents-md",
+        "claude-md"
+      ]
+    },
+    {
+      "name": "agent-threat-model",
+      "source": "./plugins/agent-threat-model",
+      "description": "Build a threat model for an AI agent: assets, tools, trust boundaries, permissions, blast radius, STRIDE adapted to agents. Produces a Markdown report with ranked threats and mitigations.",
+      "category": "Agent and LLM security",
+      "tags": [
+        "security",
+        "threat-model",
+        "stride",
+        "agents"
+      ]
+    },
+    {
+      "name": "mcp-security-review",
+      "source": "./plugins/mcp-security-review",
+      "description": "Review an MCP server's design and a client's .mcp.json for tool poisoning, confused deputy, SSRF, excessive scopes, token handling and unsafe origins. Produces findings with evidence and fixes.",
+      "category": "Agent and LLM security",
+      "tags": [
+        "security",
+        "mcp",
+        "tool-poisoning",
+        "ssrf"
+      ]
+    },
+    {
+      "name": "agent-ci-hardening",
+      "source": "./plugins/agent-ci-hardening",
+      "description": "Harden CI workflows used by coding agents: GITHUB_TOKEN permissions, action pinning by SHA, pull_request_target risks, untrusted inputs in run steps. Covers GitHub Actions, GitLab CI and Azure Pipelines.",
+      "category": "Agent and LLM security",
+      "tags": [
+        "security",
+        "ci",
+        "github-actions",
+        "gitlab-ci"
+      ]
+    },
+    {
+      "name": "agent-sandbox-policy",
+      "source": "./plugins/agent-sandbox-policy",
+      "description": "Design and validate a sandbox policy for an autonomous agent: allowed paths, commands and network by risk tier, with templates and a validator. Decides isolation level; does not build containers.",
+      "category": "Agent and LLM security",
+      "tags": [
+        "security",
+        "sandbox",
+        "policy",
+        "agents"
+      ]
+    },
+    {
+      "name": "agent-manifest-lint",
+      "source": "./plugins/agent-manifest-lint",
+      "description": "Lint an AI agent manifest (JSON) for least privilege. Flags wildcard or root permissions, undeclared or unused tool grants, sensitive write paths and inline secrets. Use when the user asks to review, harden or fix agent or tool permissions.",
+      "category": "Agent and LLM security",
+      "tags": [
+        "security",
+        "least-privilege",
+        "agents",
+        "lint"
+      ]
+    },
+    {
+      "name": "owasp-llm-checklist",
+      "source": "./plugins/owasp-llm-checklist",
+      "description": "Review LLM app code against the OWASP Top 10 for LLM Applications 2025. Runs a static scan for 10 risky patterns, answers 10 review questions from the code and writes a report. Use when asked for an LLM security or OWASP LLM review.",
+      "category": "Agent and LLM security",
+      "tags": [
+        "security",
+        "owasp",
+        "llm",
+        "review"
+      ]
+    },
+    {
+      "name": "skill-linter",
+      "source": "./plugins/skill-linter",
+      "description": "Lint agent skill folders (SKILL.md) for frontmatter, name, description limits, trigger cues, body length and broken links. Use when the user asks to validate, review or fix a SKILL.md before committing or publishing.",
+      "category": "Skills, MCP and context",
+      "tags": [
+        "skills",
+        "lint",
+        "skill-md",
+        "frontmatter"
+      ]
+    },
+    {
+      "name": "skill-trigger-writer",
+      "source": "./plugins/skill-trigger-writer",
+      "description": "Write and test skill descriptions that actually trigger: draft the frontmatter description, build positive and negative activation cases, and score them. Use when a skill is not invoked or before publishing.",
+      "category": "Skills, MCP and context",
+      "tags": [
+        "skills",
+        "descriptions",
+        "triggers",
+        "testing"
+      ]
+    },
+    {
+      "name": "skill-evals",
+      "source": "./plugins/skill-evals",
+      "description": "Design golden-case evals for a skill or agent, define rubrics, and compare runs of two versions to detect regressions. Provider-neutral; works on exported result files.",
+      "category": "Skills, MCP and context",
+      "tags": [
+        "skills",
+        "evals",
+        "regression",
+        "rubrics"
+      ]
+    },
+    {
+      "name": "skill-context-budget",
+      "source": "./plugins/skill-context-budget",
+      "description": "Measure per-turn token cost of installed skills, CLAUDE.md/AGENTS.md and MCP tool definitions, then rank what to trim. Use when context fills fast, before installing many skills, or when auditing context overhead.",
+      "category": "Skills, MCP and context",
+      "tags": [
+        "context",
+        "tokens",
+        "skills",
+        "mcp"
+      ]
+    },
+    {
+      "name": "agent-docs-compressor",
+      "source": "./plugins/agent-docs-compressor",
+      "description": "Compress SKILL.md, AGENTS.md and CLAUDE.md without losing instructions: find redundancy, move rare detail into references/ with progressive disclosure, and produce a verifiable diff. Use when context files are long.",
+      "category": "Skills, MCP and context",
+      "tags": [
+        "context",
+        "claude-md",
+        "agents-md",
+        "skills"
+      ]
+    },
+    {
+      "name": "mcp-tool-design",
+      "source": "./plugins/mcp-tool-design",
+      "description": "Review and design MCP tools for agents: granularity, names, input schemas, agent-friendly errors, pagination, and consolidating servers with too many tools. Use when designing or auditing an MCP server's tool surface.",
+      "category": "Skills, MCP and context",
+      "tags": [
+        "mcp",
+        "tool-design",
+        "schemas",
+        "agents"
+      ]
+    },
+    {
+      "name": "mcp-schema-lint",
+      "source": "./plugins/mcp-schema-lint",
+      "description": "Lint a saved MCP tools/list JSON file for invalid tool names, weak descriptions, untyped input schema parameters and token bloat. Use when reviewing, auditing or fixing MCP tool definitions before release or in CI.",
+      "category": "Skills, MCP and context",
+      "tags": [
+        "mcp",
+        "lint",
+        "schemas",
+        "tokens"
+      ]
+    },
+    {
+      "name": "a2a-agent-card",
+      "source": "./plugins/a2a-agent-card",
+      "description": "Validate and build A2A protocol Agent Cards (v1.0.0 field rules) with JSON-path issues, media type and URL checks, and the well-known discovery URL. Use when the user writes, reviews or debugs an agent-card.json.",
+      "category": "Skills, MCP and context",
+      "tags": [
+        "a2a",
+        "agent-card",
+        "validation",
+        "json"
+      ]
+    },
+    {
+      "name": "go-test-craft",
+      "source": "./plugins/go-test-craft",
+      "description": "Generate and review idiomatic Go tests: table-driven subtests, t.Helper, t.Parallel, fuzz targets and -race checks. Use when writing, reviewing or fixing *_test.go files, or when Go tests are flaky.",
+      "category": "Code quality and testing",
+      "tags": [
+        "go",
+        "testing",
+        "table-driven",
+        "fuzzing"
+      ]
+    },
+    {
+      "name": "ai-test-reviewer",
+      "source": "./plugins/ai-test-reviewer",
+      "description": "Review AI-generated tests for empty assertions, tautologies, tests that only verify mocks and fake coverage. Use when auditing JUnit, Kotest, MockK, Mockito or Go tests before merging.",
+      "category": "Code quality and testing",
+      "tags": [
+        "testing",
+        "review",
+        "junit",
+        "mockito"
+      ]
+    },
+    {
+      "name": "error-handling-review",
+      "source": "./plugins/error-handling-review",
+      "description": "Review error handling in Go (errors.Is/As, wrapping), Rust (Result, thiserror, anyhow, unwrap) and Kotlin (Result, exceptions, coroutines). Use when reviewing or writing error paths, or removing panics.",
+      "category": "Code quality and testing",
+      "tags": [
+        "review",
+        "go",
+        "rust",
+        "kotlin"
+      ]
+    },
+    {
+      "name": "dead-code-finder",
+      "source": "./plugins/dead-code-finder",
+      "description": "Find dead Python code (unused imports, functions, classes, methods, variables, unreachable statements) with confidence scores. Use when the user asks to find, audit or clean up unused or dead code in a Python project.",
+      "category": "Code quality and testing",
+      "tags": [
+        "python",
+        "dead-code",
+        "cleanup",
+        "refactoring"
+      ]
+    },
+    {
+      "name": "diff-coverage",
+      "source": "./plugins/diff-coverage",
+      "description": "Measure test coverage of only the lines a change adds, by joining a unified diff with a Cobertura XML or coverage.py JSON report. Use when asked for diff coverage, patch coverage, or whether the new lines of a PR are tested.",
+      "category": "Code quality and testing",
+      "tags": [
+        "coverage",
+        "testing",
+        "pull-request",
+        "cobertura"
+      ]
+    },
+    {
+      "name": "commit-msg-lint",
+      "source": "./plugins/commit-msg-lint",
+      "description": "Check and fix commit messages against Conventional Commits 1.0.0 with ten rules (C001-C010) and safe auto-fix suggestions. Use when the user asks to write, review or validate a commit message, or to set up commit message rules.",
+      "category": "Code quality and testing",
+      "tags": [
+        "git",
+        "conventional-commits",
+        "lint",
+        "commits"
+      ]
+    },
+    {
+      "name": "pr-size-guard",
+      "source": "./plugins/pr-size-guard",
+      "description": "Measure pull request size from git numstat or a diff, skipping lock and generated files, and plan how to split big changes into reviewable slices. Use when the user asks if a PR is too big, wants a size check, or asks to split a PR.",
+      "category": "Code quality and testing",
+      "tags": [
+        "git",
+        "pull-request",
+        "review",
+        "diff"
+      ]
+    },
+    {
+      "name": "repo-health",
+      "source": "./plugins/repo-health",
+      "description": "Score a local repository on docs, tests, CI, security and maintenance with ten weighted offline checks and an A-F grade. Use when the user asks how healthy, complete or well maintained a repository is, or what basics it lacks.",
+      "category": "Code quality and testing",
+      "tags": [
+        "repository",
+        "health",
+        "docs",
+        "ci"
+      ]
+    },
+    {
+      "name": "sast-rules-mini",
+      "source": "./plugins/sast-rules-mini",
+      "description": "Scan Python code for ten AST security issues: eval/exec, shell=True, pickle, unsafe yaml, weak hashes, disabled TLS, hardcoded secrets, SQL built from strings, mktemp, debug=True. Use when the user asks for a security scan or SARIF.",
+      "category": "Application security and supply chain",
+      "tags": [
+        "python",
+        "sast",
+        "security",
+        "sarif"
+      ]
+    },
+    {
+      "name": "secrets-precommit",
+      "source": "./plugins/secrets-precommit",
+      "description": "Scan files for leaked secrets (cloud, GitHub, Slack, Stripe, Google, AI keys, private keys, high-entropy assignments) with output that never prints the secret. Use when the user asks to check staged files or a repo for secrets before committing.",
+      "category": "Application security and supply chain",
+      "tags": [
+        "secrets",
+        "security",
+        "pre-commit",
+        "scanning"
+      ]
+    },
+    {
+      "name": "typosquat-detector",
+      "source": "./plugins/typosquat-detector",
+      "description": "Flag PyPI and npm package names that imitate popular packages (homoglyphs, separator tricks, affixes, one-edit typos) and say which rule matched. Use when the user reviews new dependencies, requirements.txt or package.json entries.",
+      "category": "Application security and supply chain",
+      "tags": [
+        "supply-chain",
+        "pypi",
+        "npm",
+        "security"
+      ]
+    },
+    {
+      "name": "sbom-diff",
+      "source": "./plugins/sbom-diff",
+      "description": "Compare two CycloneDX 1.4-1.6 JSON SBOMs and report added, removed, upgraded, downgraded components and license changes by purl. Use when the user has two SBOMs, asks what a release changed, or wants a CI gate on dependency changes.",
+      "category": "Application security and supply chain",
+      "tags": [
+        "sbom",
+        "cyclonedx",
+        "supply-chain",
+        "licenses"
+      ]
+    },
+    {
+      "name": "sarif-merge",
+      "source": "./plugins/sarif-merge",
+      "description": "Merge SARIF 2.1.0 logs from several scanners into one de-duplicated log and mark results new, unchanged or absent versus a baseline. Use when the user has several .sarif files or asks what a scan newly introduced.",
+      "category": "Application security and supply chain",
+      "tags": [
+        "sarif",
+        "security",
+        "scanners",
+        "baseline"
+      ]
+    },
+    {
+      "name": "eu-ai-act-checklist",
+      "source": "./plugins/eu-ai-act-checklist",
+      "description": "Build an EU AI Act (2024/1689 as amended by 2026/1744) obligations checklist for an AI system. Use when asked about AI Act compliance, high-risk, Annex III, Article 50 transparency, GPAI or application dates. Not legal advice.",
+      "category": "Privacy and compliance",
+      "tags": [
+        "eu-ai-act",
+        "compliance",
+        "regulation",
+        "ai"
+      ]
+    },
+    {
+      "name": "personal-data-map",
+      "source": "./plugins/personal-data-map",
+      "description": "Map personal data in SQL schemas: parse CREATE TABLE, classify columns by name, flag special categories and tables linked to people by foreign keys. Use when the user asks for a personal data inventory or privacy review of a schema.",
+      "category": "Privacy and compliance",
+      "tags": [
+        "privacy",
+        "sql",
+        "gdpr",
+        "schema"
+      ]
+    },
+    {
+      "name": "openapi-diff",
+      "source": "./plugins/openapi-diff",
+      "description": "Compare two OpenAPI 3.0/3.1 JSON specs and classify each change as breaking, warning or info with ten rules. Use when reviewing an API contract change, checking for breaking changes before a release, or gating CI on API compatibility.",
+      "category": "APIs, docs and configuration",
+      "tags": [
+        "openapi",
+        "breaking-changes",
+        "api",
+        "diff"
+      ]
+    },
+    {
+      "name": "openapi-style-lint",
+      "source": "./plugins/openapi-style-lint",
+      "description": "Lint an OpenAPI 3.0/3.1 JSON document against ten style rules (operationId, kebab-case paths, tags, summaries, response descriptions) and apply safe idempotent autofixes. Use when reviewing or cleaning an API spec or enforcing naming conventions.",
+      "category": "APIs, docs and configuration",
+      "tags": [
+        "openapi",
+        "lint",
+        "api",
+        "style"
+      ]
+    },
+    {
+      "name": "docs-link-check",
+      "source": "./plugins/docs-link-check",
+      "description": "Check Markdown docs offline for broken relative links, case-sensitive path mismatches, missing heading anchors and links that escape the root. Use when the user asks to check, audit or fix links in README or docs files.",
+      "category": "APIs, docs and configuration",
+      "tags": [
+        "markdown",
+        "links",
+        "docs",
+        "lint"
+      ]
+    },
+    {
+      "name": "dotenv-schema",
+      "source": "./plugins/dotenv-schema",
+      "description": "Validate .env files against a JSON schema (string, int, bool, enum, url, duration, pattern) and generate a .env.example. Use when checking a .env file, documenting required variables or catching config drift. Prints key names only, never values.",
+      "category": "APIs, docs and configuration",
+      "tags": [
+        "dotenv",
+        "config",
+        "schema",
+        "validation"
+      ]
+    },
+    {
+      "name": "spring-boot3-review",
+      "source": "./plugins/spring-boot3-review",
+      "description": "Review Spring Boot 3 backends: @Transactional pitfalls, JPA N+1, Spring Security config, application properties, auth, idempotency and request limits. Use on Spring controllers, services, entities.",
+      "category": "Backend and infrastructure",
+      "tags": [
+        "spring-boot",
+        "java",
+        "review",
+        "jpa"
+      ]
+    },
+    {
+      "name": "zero-downtime-migrations",
+      "source": "./plugins/zero-downtime-migrations",
+      "description": "Review SQL migration files (Flyway, Liquibase, goose, sqlx) for blocking operations and plan expand/contract changes with no downtime. Works on files only, never on a live database.",
+      "category": "Backend and infrastructure",
+      "tags": [
+        "sql",
+        "migrations",
+        "database",
+        "flyway"
+      ]
+    },
+    {
+      "name": "k8s-manifest-review",
+      "source": "./plugins/k8s-manifest-review",
+      "description": "Review rendered Kubernetes manifests for resources, probes, securityContext, PDB and RBAC; explain each finding and propose a minimal YAML patch. Works on files only, never on a cluster.",
+      "category": "Backend and infrastructure",
+      "tags": [
+        "kubernetes",
+        "review",
+        "yaml",
+        "security"
+      ]
+    },
+    {
+      "name": "terraform-plan-review",
+      "source": "./plugins/terraform-plan-review",
+      "description": "Review a terraform show -json plan: flag deletes and replacements, estimate rough monthly cost delta by resource type, surface drift, and give a go/no-go summary. File-only, no cloud access.",
+      "category": "Backend and infrastructure",
+      "tags": [
+        "terraform",
+        "review",
+        "cost",
+        "iac"
+      ]
+    }
+  ]
+}

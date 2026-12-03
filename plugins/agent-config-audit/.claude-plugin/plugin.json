@@ -1,0 +1,18 @@
+{
+  "name": "agent-config-audit",
+  "description": "Audit .claude/settings*.json, Codex and Cursor agent configs for broad allow rules, missing deny rules and secrets in approved commands; propose a minimal patch. Use before sharing a repo or after a leak.",
+  "version": "0.1.0",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/sk001-agent-config-audit",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "security",
+    "permissions",
+    "claude-code",
+    "settings"
+  ]
+}
