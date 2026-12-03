@@ -16,7 +16,6 @@
     "skills",
     "mcp"
   ],
-  "icon": ".claude-plugin/icon.png",
   "documentationUrl": "https://github.com/Trysac/agent-skills/blob/main/plugins-directorio/skill-context-budget/README.md",
   "supportUrl": "https://github.com/Trysac/agent-skills/issues",
   "privacyPolicyUrl": "https://github.com/Trysac/agent-skills/blob/main/PRIVACY.md"

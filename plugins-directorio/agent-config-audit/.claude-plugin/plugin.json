@@ -16,7 +16,6 @@
     "claude-code",
     "settings"
   ],
-  "icon": ".claude-plugin/icon.png",
   "documentationUrl": "https://github.com/Trysac/agent-skills/blob/main/plugins-directorio/agent-config-audit/README.md",
   "supportUrl": "https://github.com/Trysac/agent-skills/issues",
   "privacyPolicyUrl": "https://github.com/Trysac/agent-skills/blob/main/PRIVACY.md"
