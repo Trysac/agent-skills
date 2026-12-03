@@ -1,0 +1,19 @@
+{
+  "name": "diff-coverage",
+  "description": "Measure test coverage of only the lines a change adds, by reading a unified diff together with a Cobertura XML or coverage.py JSON report and joining them by file and line number. Claude does the join by reading both files.",
+  "version": "0.1.1",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/u293-diff-coverage",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "coverage",
+    "testing",
+    "pull-request",
+    "cobertura"
+  ],
+  "icon": ".claude-plugin/icon.png"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "mcp-schema-lint",
+  "description": "Review a saved MCP tools/list JSON file for invalid tool names, weak descriptions, untyped input schema parameters and token bloat using ten written rules. Claude reads the file and reports findings with JSON pointers. Use when reviewing, auditing or fixing MCP tool definitions.",
+  "version": "0.1.1",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/u023-mcp-schema-lint",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "lint",
+    "schemas",
+    "tokens"
+  ],
+  "icon": ".claude-plugin/icon.png"
+}

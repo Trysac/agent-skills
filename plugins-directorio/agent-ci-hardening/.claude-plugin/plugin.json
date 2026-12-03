@@ -1,0 +1,19 @@
+{
+  "name": "agent-ci-hardening",
+  "description": "Review and harden CI workflows used by coding agents: GITHUB_TOKEN permissions, action pinning by commit SHA, pull_request_target risks and untrusted event data in run steps. Claude reads the workflow files and applies four written rules to GitHub Actions. Use when a workflow is about to be edited or run by a coding agent.",
+  "version": "0.1.1",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/agent-skills",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "security",
+    "ci",
+    "github-actions",
+    "gitlab-ci"
+  ],
+  "icon": ".claude-plugin/icon.png"
+}

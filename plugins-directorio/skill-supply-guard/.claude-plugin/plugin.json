@@ -1,0 +1,19 @@
+{
+  "name": "skill-supply-guard",
+  "description": "Audit a third-party skill folder before installing it: instruction overrides, hidden text, credential reads, network plus local reads, obfuscation, download-and-execute, writes outside the project and wide tool permissions. Claude reads the files and gives an install, review or reject verdict with evidence lines. Use before copying any downloaded skill into a skills folder.",
+  "version": "0.1.1",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/agent-skills",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "security",
+    "skills",
+    "supply-chain",
+    "prompt-injection"
+  ],
+  "icon": ".claude-plugin/icon.png"
+}

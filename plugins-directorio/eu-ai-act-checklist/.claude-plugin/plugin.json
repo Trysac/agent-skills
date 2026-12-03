@@ -1,0 +1,19 @@
+{
+  "name": "eu-ai-act-checklist",
+  "description": "Build an EU AI Act (2024/1689 as amended by 2026/1744) obligations checklist for an AI system from a short interview, with the date each obligation applies from. Claude applies a written decision table. Not legal advice.",
+  "version": "0.1.1",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/u190-eu-ai-act-checklist",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "eu-ai-act",
+    "compliance",
+    "regulation",
+    "ai"
+  ],
+  "icon": ".claude-plugin/icon.png"
+}

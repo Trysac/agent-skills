@@ -1,0 +1,19 @@
+{
+  "name": "skill-evals",
+  "description": "Design golden-case evals for a skill or agent, write anchored rubrics, and compare the exported results of two versions to detect regressions. Claude writes the case, rubric and results files and does the comparison by reading them. Provider-neutral. Use when writing test cases for a skill or comparing two skill versions.",
+  "version": "0.1.1",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/agent-skills",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "evals",
+    "regression",
+    "rubrics"
+  ],
+  "icon": ".claude-plugin/icon.png"
+}

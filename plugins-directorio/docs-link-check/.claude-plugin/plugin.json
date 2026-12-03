@@ -1,0 +1,19 @@
+{
+  "name": "docs-link-check",
+  "description": "Check Markdown docs offline for broken relative links, case-sensitive path mismatches, missing heading anchors and links that escape the root. Claude reads the files and resolves the links; no network requests are made.",
+  "version": "0.1.1",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/u274-docs-link-check",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "markdown",
+    "links",
+    "docs",
+    "lint"
+  ],
+  "icon": ".claude-plugin/icon.png"
+}

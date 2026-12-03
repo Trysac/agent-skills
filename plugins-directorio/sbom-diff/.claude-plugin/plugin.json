@@ -1,0 +1,19 @@
+{
+  "name": "sbom-diff",
+  "description": "Compare two CycloneDX 1.4-1.6 JSON SBOMs and report added, removed, upgraded, downgraded components and license changes by package URL. Claude reads both files and applies written matching rules.",
+  "version": "0.1.1",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/u069-sbom-diff",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "sbom",
+    "cyclonedx",
+    "supply-chain",
+    "licenses"
+  ],
+  "icon": ".claude-plugin/icon.png"
+}

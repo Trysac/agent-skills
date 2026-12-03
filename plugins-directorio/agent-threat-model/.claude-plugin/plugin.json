@@ -1,0 +1,19 @@
+{
+  "name": "agent-threat-model",
+  "description": "Build a threat model for an AI agent from a short description of what it can touch: blast radius per tool, STRIDE reading adapted to agents, seven starter checks, ranked threats with mitigations, as a Markdown report. Claude scores by hand from written tables. Use for agent design reviews and security sections.",
+  "version": "0.1.1",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/agent-skills",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "security",
+    "threat-model",
+    "stride",
+    "agents"
+  ],
+  "icon": ".claude-plugin/icon.png"
+}

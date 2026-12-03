@@ -1,0 +1,19 @@
+{
+  "name": "agent-sandbox-policy",
+  "description": "Design and review a sandbox policy.yaml for a coding agent: classify risk (read-only analysis or workspace edits), start from a baseline template, restrict paths, commands and network, and check the file against three written rules. Claude validates the policy by reading it.",
+  "version": "0.1.1",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/agent-skills",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "security",
+    "sandbox",
+    "policy",
+    "agents"
+  ],
+  "icon": ".claude-plugin/icon.png"
+}

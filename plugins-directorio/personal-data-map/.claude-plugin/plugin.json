@@ -1,0 +1,19 @@
+{
+  "name": "personal-data-map",
+  "description": "Map personal data in SQL schemas: read CREATE TABLE statements, classify columns by name, flag special categories and tables linked to people by foreign keys. Claude reads the schema file; it never connects to a database.",
+  "version": "0.1.1",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/u287-personal-data-map",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "privacy",
+    "sql",
+    "gdpr",
+    "schema"
+  ],
+  "icon": ".claude-plugin/icon.png"
+}

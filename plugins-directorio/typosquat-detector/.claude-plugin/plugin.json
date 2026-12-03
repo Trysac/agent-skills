@@ -1,0 +1,19 @@
+{
+  "name": "typosquat-detector",
+  "description": "Flag PyPI and npm package names that imitate popular packages (homoglyphs, separator tricks, affixes, one-edit typos) and say which rule matched. Claude compares the names by reading them against a popular-names list. Use when the user reviews new dependencies.",
+  "version": "0.1.1",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/u256-typosquat-detector",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "supply-chain",
+    "pypi",
+    "npm",
+    "security"
+  ],
+  "icon": ".claude-plugin/icon.png"
+}

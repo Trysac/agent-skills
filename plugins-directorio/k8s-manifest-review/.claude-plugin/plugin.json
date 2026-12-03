@@ -1,0 +1,19 @@
+{
+  "name": "k8s-manifest-review",
+  "description": "Review rendered Kubernetes manifests (Deployment, StatefulSet, DaemonSet, Job, CronJob, Pod, Role) for missing resources and probes, root and privilege escalation, writable root filesystem, mutable image tags, missing PodDisruptionBudgets and RBAC wildcards, with minimal YAML patches. Claude reads the files; it never contacts a cluster. Use when asked to review or harden a Kubernetes manifest.",
+  "version": "0.1.1",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/agent-skills",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "kubernetes",
+    "review",
+    "yaml",
+    "security"
+  ],
+  "icon": ".claude-plugin/icon.png"
+}

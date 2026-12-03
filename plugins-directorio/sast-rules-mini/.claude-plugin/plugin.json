@@ -1,0 +1,19 @@
+{
+  "name": "sast-rules-mini",
+  "description": "Review Python code for ten security issues: eval/exec, shell=True, pickle, unsafe yaml, weak hashes, disabled TLS, hardcoded secrets, SQL built from strings, mktemp, debug=True. Claude searches and reads the code with written rules; nothing is executed.",
+  "version": "0.1.1",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/u160-sast-rules-mini",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "python",
+    "sast",
+    "security",
+    "sarif"
+  ],
+  "icon": ".claude-plugin/icon.png"
+}

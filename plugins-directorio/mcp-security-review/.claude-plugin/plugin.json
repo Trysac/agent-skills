@@ -1,0 +1,19 @@
+{
+  "name": "mcp-security-review",
+  "description": "Review an MCP client config (.mcp.json) and server design before you trust it: instructions aimed at the model, remote servers over plain http or ws, static secrets in config, unpinned npx/bunx/uvx packages, plus a design checklist. Claude reads the config; it never starts a server. Use before adding an MCP server to a config.",
+  "version": "0.1.1",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/agent-skills",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "security",
+    "mcp",
+    "tool-poisoning",
+    "ssrf"
+  ],
+  "icon": ".claude-plugin/icon.png"
+}

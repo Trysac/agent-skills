@@ -1,0 +1,19 @@
+{
+  "name": "agent-config-audit",
+  "description": "Audit Claude Code settings files (.claude/settings*.json) for broad allow rules, arbitrary interpreters, network tools without a domain, missing deny rules and secrets in approved commands, then propose a minimal patch. Claude applies five written rules by reading the file. Use before sharing a repo or after a leaked token.",
+  "version": "0.1.1",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/agent-skills",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "security",
+    "permissions",
+    "claude-code",
+    "settings"
+  ],
+  "icon": ".claude-plugin/icon.png"
+}

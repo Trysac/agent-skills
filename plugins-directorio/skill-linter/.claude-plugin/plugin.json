@@ -1,0 +1,19 @@
+{
+  "name": "skill-linter",
+  "description": "Review agent skill folders (SKILL.md) for frontmatter, name, description limits, trigger cues, body length and broken links using ten written rules (S000-S009). Claude reads the skill files and reports findings by file, line and rule. Use when the user asks to validate, review or fix a SKILL.md before publishing.",
+  "version": "0.1.1",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/u029-skill-linter",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "lint",
+    "skill-md",
+    "frontmatter"
+  ],
+  "icon": ".claude-plugin/icon.png"
+}

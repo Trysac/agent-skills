@@ -1,0 +1,19 @@
+{
+  "name": "agent-manifest-lint",
+  "description": "Review an AI agent manifest (JSON) for least privilege. Flags wildcard or root permissions, undeclared or unused tool grants, sensitive write paths and inline secrets with nine written rules (AM001 to AM009). Claude checks the manifest by reading it.",
+  "version": "0.1.1",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/u224-agent-manifest-lint",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "security",
+    "least-privilege",
+    "agents",
+    "lint"
+  ],
+  "icon": ".claude-plugin/icon.png"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "agent-instructions-injection-review",
+  "description": "Review AGENTS.md, CLAUDE.md, rules, skills and docs for hidden text, instructions to skip confirmations, instructions to send project data to a URL, and other prompt-injection surfaces, then propose bounded rewrites. Claude reads the files and applies written rules. Use before trusting or sharing agent context files.",
+  "version": "0.1.1",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/agent-skills",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "security",
+    "prompt-injection",
+    "agents-md",
+    "claude-md"
+  ],
+  "icon": ".claude-plugin/icon.png"
+}

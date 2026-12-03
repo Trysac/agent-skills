@@ -1,0 +1,19 @@
+{
+  "name": "repo-health",
+  "description": "Score a local repository on docs, tests, CI, security and maintenance with ten weighted checks and an A-F grade. Claude inspects the files by listing and reading them. Use when the user asks how healthy, complete or well maintained a repository is, or what basics it lacks.",
+  "version": "0.1.1",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/u083-repo-health",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "repository",
+    "health",
+    "docs",
+    "ci"
+  ],
+  "icon": ".claude-plugin/icon.png"
+}

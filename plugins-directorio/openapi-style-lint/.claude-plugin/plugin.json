@@ -1,0 +1,19 @@
+{
+  "name": "openapi-style-lint",
+  "description": "Review an OpenAPI 3.0/3.1 document against a small fixed style guide (ten rules, OAS001 to OAS010: operationIds, kebab-case paths, summaries, tags, path parameters, response descriptions, camelCase properties) and propose safe fixes. Claude reads the spec. Use when reviewing or cleaning an API spec.",
+  "version": "0.1.1",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/u149-openapi-style-lint",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "openapi",
+    "lint",
+    "api",
+    "style"
+  ],
+  "icon": ".claude-plugin/icon.png"
+}

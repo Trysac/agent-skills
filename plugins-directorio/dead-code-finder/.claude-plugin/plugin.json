@@ -1,0 +1,19 @@
+{
+  "name": "dead-code-finder",
+  "description": "Find dead Python code (unused imports, functions, classes, methods, module variables and unreachable statements) with a fixed confidence per kind. Claude reads the source and searches for references; nothing is imported or executed.",
+  "version": "0.1.1",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/u278-dead-code-finder",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "python",
+    "dead-code",
+    "cleanup",
+    "refactoring"
+  ],
+  "icon": ".claude-plugin/icon.png"
+}

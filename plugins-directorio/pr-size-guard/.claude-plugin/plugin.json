@@ -1,0 +1,19 @@
+{
+  "name": "pr-size-guard",
+  "description": "Measure pull request size from git numstat or a diff, skipping lock and generated files, and plan how to split big changes into reviewable slices. Claude counts the lines by reading the numstat or diff you provide.",
+  "version": "0.1.1",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/u272-pr-size-guard",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "git",
+    "pull-request",
+    "review",
+    "diff"
+  ],
+  "icon": ".claude-plugin/icon.png"
+}

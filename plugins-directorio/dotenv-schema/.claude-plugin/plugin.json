@@ -1,0 +1,19 @@
+{
+  "name": "dotenv-schema",
+  "description": "Validate .env files against a JSON schema (string, int, bool, enum, url, duration, pattern) and draft a .env.example. Claude checks key names first and reports key names only, never values. Use when checking a .env file, documenting required variables or catching config drift.",
+  "version": "0.1.1",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/u275-dotenv-schema",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "dotenv",
+    "config",
+    "schema",
+    "validation"
+  ],
+  "icon": ".claude-plugin/icon.png"
+}

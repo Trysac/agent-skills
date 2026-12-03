@@ -1,0 +1,19 @@
+{
+  "name": "secrets-precommit",
+  "description": "Review files for leaked secrets (cloud, GitHub, Slack, Stripe, Google, AI keys, private keys, high-entropy assignments) using ten written patterns, reporting only a redacted prefix, never the secret. Claude searches the files you point to.",
+  "version": "0.1.1",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/u071-secrets-precommit",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "secrets",
+    "security",
+    "pre-commit",
+    "scanning"
+  ],
+  "icon": ".claude-plugin/icon.png"
+}

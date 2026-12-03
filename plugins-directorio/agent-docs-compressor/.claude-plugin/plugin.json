@@ -1,0 +1,19 @@
+{
+  "name": "agent-docs-compressor",
+  "description": "Compress SKILL.md, AGENTS.md and CLAUDE.md without losing instructions: find repeated lines and oversized sections, move rare detail into references/ with progressive disclosure, and verify the result with an instruction inventory and a diff. Claude works by reading the file.",
+  "version": "0.1.1",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/agent-skills",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "context",
+    "claude-md",
+    "agents-md",
+    "skills"
+  ],
+  "icon": ".claude-plugin/icon.png"
+}

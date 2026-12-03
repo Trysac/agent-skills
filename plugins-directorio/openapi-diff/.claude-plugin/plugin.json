@@ -1,0 +1,19 @@
+{
+  "name": "openapi-diff",
+  "description": "Compare two OpenAPI 3.0/3.1 specs (base and head) and classify each change as breaking, warning or info with ten written rules. Claude reads both files and applies the rules. Use when reviewing an API contract change or checking for breaking changes before a release.",
+  "version": "0.1.1",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/u057-openapi-diff",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "openapi",
+    "breaking-changes",
+    "api",
+    "diff"
+  ],
+  "icon": ".claude-plugin/icon.png"
+}

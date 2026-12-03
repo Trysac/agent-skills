@@ -1,0 +1,19 @@
+{
+  "name": "sarif-merge",
+  "description": "Merge SARIF 2.1.0 logs from several scanners into one de-duplicated log and mark results new, unchanged or absent versus a baseline. Claude does this by reading the files, so it suits small and medium logs.",
+  "version": "0.1.1",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/u260-sarif-merge",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "sarif",
+    "security",
+    "scanners",
+    "baseline"
+  ],
+  "icon": ".claude-plugin/icon.png"
+}
