@@ -28,7 +28,7 @@ Check a skill you did not write before it goes into your skills folder. Claude r
 ## Report format
 
 ```
-R06 scripts/setup.sh:2 download and execute: curl ... | sh
+R06 scripts/setup.sh:2 download and execute: a remote script piped into a shell
 VERDICT reject
 ```
 

