@@ -1,0 +1,22 @@
+{
+  "name": "jvm-dotnet-deps-review",
+  "displayName": "JVM and .NET Dependencies Review",
+  "description": "Review Maven, Gradle and NuGet dependency files: floating versions, untrusted or HTTP repositories, typosquatting-like names, missing checksums and license hints, producing a risk report. Use when auditing JVM or .NET dependencies.",
+  "version": "0.1.0",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/agent-skills",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "maven",
+    "gradle",
+    "nuget",
+    "supply-chain"
+  ],
+  "documentationUrl": "https://github.com/Trysac/agent-skills/blob/main/plugins-directorio/jvm-dotnet-deps-review/README.md",
+  "supportUrl": "https://github.com/Trysac/agent-skills/issues",
+  "privacyPolicyUrl": "https://github.com/Trysac/agent-skills/blob/main/PRIVACY.md"
+}

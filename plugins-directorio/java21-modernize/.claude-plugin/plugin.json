@@ -1,0 +1,21 @@
+{
+  "name": "java21-modernize",
+  "displayName": "Java 21 Modernize",
+  "description": "Modernize Java 8, 11 and 17 code to Java 21+ safely: records, sealed types, pattern matching, switch expressions and virtual threads, flagging semantic risks before changing code. Use when upgrading a Java codebase to Java 21 or reviewing modernization changes.",
+  "version": "0.1.0",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/agent-skills",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "java",
+    "java21",
+    "modernization"
+  ],
+  "documentationUrl": "https://github.com/Trysac/agent-skills/blob/main/plugins-directorio/java21-modernize/README.md",
+  "supportUrl": "https://github.com/Trysac/agent-skills/issues",
+  "privacyPolicyUrl": "https://github.com/Trysac/agent-skills/blob/main/PRIVACY.md"
+}
