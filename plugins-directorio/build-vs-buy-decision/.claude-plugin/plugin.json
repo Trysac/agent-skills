@@ -1,0 +1,21 @@
+{
+  "name": "build-vs-buy-decision",
+  "displayName": "Build vs Buy Decision",
+  "description": "Compare build, buy and open-source options with 3-year TCO, risks and exit criteria from an options file, and write a decision memo with stated assumptions. Use when deciding whether to build, buy or adopt open source for a capability.",
+  "version": "0.1.0",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/agent-skills",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "tco",
+    "decision",
+    "architecture"
+  ],
+  "documentationUrl": "https://github.com/Trysac/agent-skills/blob/main/plugins-directorio/build-vs-buy-decision/README.md",
+  "supportUrl": "https://github.com/Trysac/agent-skills/issues",
+  "privacyPolicyUrl": "https://github.com/Trysac/agent-skills/blob/main/PRIVACY.md"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "backup-dr-restore-runbook",
+  "displayName": "Backup and DR Restore Runbook",
+  "description": "Write and validate backup and disaster recovery runbooks from an inventory: RPO and RTO per system, restore steps, test cadence, and gaps between backup frequency and RPO. Use when writing a DR plan or checking backups against RPO and RTO.",
+  "version": "0.1.0",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/agent-skills",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "backup",
+    "dr",
+    "rpo",
+    "rto",
+    "runbook"
+  ],
+  "documentationUrl": "https://github.com/Trysac/agent-skills/blob/main/plugins-directorio/backup-dr-restore-runbook/README.md",
+  "supportUrl": "https://github.com/Trysac/agent-skills/issues",
+  "privacyPolicyUrl": "https://github.com/Trysac/agent-skills/blob/main/PRIVACY.md"
+}

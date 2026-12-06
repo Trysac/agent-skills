@@ -1,0 +1,22 @@
+{
+  "name": "contract-testing-pact",
+  "displayName": "Contract Testing with Pact",
+  "description": "Write and review consumer-provider contract tests (Pact style) for Kotlin and Java services: interactions, matchers, provider states and verification. Use when writing consumer contracts or verifying a provider against them.",
+  "version": "0.1.0",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/agent-skills",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "pact",
+    "contract-testing",
+    "kotlin",
+    "java"
+  ],
+  "documentationUrl": "https://github.com/Trysac/agent-skills/blob/main/plugins-directorio/contract-testing-pact/README.md",
+  "supportUrl": "https://github.com/Trysac/agent-skills/issues",
+  "privacyPolicyUrl": "https://github.com/Trysac/agent-skills/blob/main/PRIVACY.md"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "api-hallucination-check",
+  "displayName": "API Hallucination Check",
+  "description": "Verify that APIs used in changed Go, Rust or Java code exist with the same signature in the project and its local dependency sources. Use when generated code calls library APIs that must be verified before trusting them.",
+  "version": "0.1.0",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/agent-skills",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "hallucination",
+    "go",
+    "rust",
+    "java",
+    "review"
+  ],
+  "documentationUrl": "https://github.com/Trysac/agent-skills/blob/main/plugins-directorio/api-hallucination-check/README.md",
+  "supportUrl": "https://github.com/Trysac/agent-skills/issues",
+  "privacyPolicyUrl": "https://github.com/Trysac/agent-skills/blob/main/PRIVACY.md"
+}

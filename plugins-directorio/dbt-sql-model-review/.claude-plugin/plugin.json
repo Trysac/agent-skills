@@ -1,0 +1,21 @@
+{
+  "name": "dbt-sql-model-review",
+  "displayName": "dbt SQL Model Review",
+  "description": "Review dbt projects from files: layering, missing tests and docs, incremental config, SELECT * and costly joins in models and schema.yml. Use when reviewing dbt models or schema.yml before a merge.",
+  "version": "0.1.0",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/agent-skills",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "dbt",
+    "sql",
+    "analytics-engineering"
+  ],
+  "documentationUrl": "https://github.com/Trysac/agent-skills/blob/main/plugins-directorio/dbt-sql-model-review/README.md",
+  "supportUrl": "https://github.com/Trysac/agent-skills/issues",
+  "privacyPolicyUrl": "https://github.com/Trysac/agent-skills/blob/main/PRIVACY.md"
+}
