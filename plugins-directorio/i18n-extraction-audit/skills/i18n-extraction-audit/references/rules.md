@@ -6,7 +6,7 @@
 | R02 | concatenated translatable text | `t("..") + x`, `x + t("..")`, `$t(..) +`, `getString(..) +` |
 | R03 | manual plural | `count == 1 ? "item" : "items"`, `if (n == 1) "..."` |
 | R04 | date with fixed format or no locale | `toLocaleDateString()` with no locale, `Intl.DateTimeFormat()` with none, patterns such as `dd/MM/yyyy`, `%Y-%m-%d` in `SimpleDateFormat`, `ofPattern`, `strftime` |
-| R05 | fixed currency symbol or number separator | `€`, `£`, `¥` next to digits or placeholders, a literal `"$"` concatenated with a price, `toFixed(2).replace(".", ",")` |
+| R05 | fixed currency symbol or number separator | flag a line when any of these holds: `€`, `£` or `¥` right before or after a digit or a `{`/`}` placeholder (spaces allowed); one of those symbols alone inside quotes (`"€"`); a string literal containing `$` followed by a digit (`"$9.99"`); a quoted `"$"` joined with `+` on either side; `toFixed(n).replace(`; any `.replace(".", ",")` or `.replace(",", ".")` that swaps decimal and thousands separators |
 | R06 | missing keys across locale files | key in the source locale and absent in another |
 | R07 | extra keys | key in a locale file and absent in the source locale |
 | R08 | mismatched placeholders | `{name}` present in one locale and absent or renamed in another |
