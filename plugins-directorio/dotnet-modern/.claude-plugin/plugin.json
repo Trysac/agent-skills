@@ -1,0 +1,21 @@
+{
+  "name": "dotnet-modern",
+  "displayName": "Modern .NET Review",
+  "description": "Review and modernize C# and .NET 8-10 services: minimal APIs, async/await, DI lifetimes, options pattern, EF Core migrations and N+1 queries. Use when reviewing .cs, csproj and EF migration files.",
+  "version": "0.1.0",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/agent-skills",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "dotnet",
+    "csharp",
+    "ef-core"
+  ],
+  "documentationUrl": "https://github.com/Trysac/agent-skills/blob/main/plugins-directorio/dotnet-modern/README.md",
+  "supportUrl": "https://github.com/Trysac/agent-skills/issues",
+  "privacyPolicyUrl": "https://github.com/Trysac/agent-skills/blob/main/PRIVACY.md"
+}

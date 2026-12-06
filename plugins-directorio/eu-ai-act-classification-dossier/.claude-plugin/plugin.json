@@ -1,0 +1,21 @@
+{
+  "name": "eu-ai-act-classification-dossier",
+  "displayName": "EU AI Act Classification Dossier",
+  "description": "Classify an AI system under the EU AI Act (role, Annex III area, transparency duties) and build an evidence dossier of obligations and gaps. Not legal advice. Use when asking whether an AI system is high-risk under the EU AI Act or preparing its evidence.",
+  "version": "0.1.0",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/agent-skills",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "eu-ai-act",
+    "compliance",
+    "classification"
+  ],
+  "documentationUrl": "https://github.com/Trysac/agent-skills/blob/main/plugins-directorio/eu-ai-act-classification-dossier/README.md",
+  "supportUrl": "https://github.com/Trysac/agent-skills/issues",
+  "privacyPolicyUrl": "https://github.com/Trysac/agent-skills/blob/main/PRIVACY.md"
+}

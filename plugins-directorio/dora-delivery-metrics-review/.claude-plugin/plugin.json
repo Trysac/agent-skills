@@ -1,0 +1,21 @@
+{
+  "name": "dora-delivery-metrics-review",
+  "displayName": "DORA Delivery Metrics Review",
+  "description": "Compute DORA metrics (lead time, deploy frequency, change failure rate, recovery time) from provided CSV data, interpret the bands and propose actions, showing the arithmetic. Use when measuring DORA metrics or explaining a change in delivery performance.",
+  "version": "0.1.0",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/agent-skills",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "dora",
+    "metrics",
+    "delivery"
+  ],
+  "documentationUrl": "https://github.com/Trysac/agent-skills/blob/main/plugins-directorio/dora-delivery-metrics-review/README.md",
+  "supportUrl": "https://github.com/Trysac/agent-skills/issues",
+  "privacyPolicyUrl": "https://github.com/Trysac/agent-skills/blob/main/PRIVACY.md"
+}
