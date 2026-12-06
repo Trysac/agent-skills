@@ -1,0 +1,22 @@
+{
+  "name": "pii-in-logs-review",
+  "displayName": "PII in Logs Review",
+  "description": "Review C# logging code for personal data and secrets leaking into logs: interpolated values, whole-object logging, headers and exceptions. Reports file, line and rule only, never the value. Use when auditing C# logging for personal data or secrets.",
+  "version": "0.1.0",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/agent-skills",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "pii",
+    "logging",
+    "csharp",
+    "privacy"
+  ],
+  "documentationUrl": "https://github.com/Trysac/agent-skills/blob/main/plugins-directorio/pii-in-logs-review/README.md",
+  "supportUrl": "https://github.com/Trysac/agent-skills/issues",
+  "privacyPolicyUrl": "https://github.com/Trysac/agent-skills/blob/main/PRIVACY.md"
+}

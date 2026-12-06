@@ -1,0 +1,21 @@
+{
+  "name": "outbox-idempotency",
+  "displayName": "Outbox and Idempotency Review",
+  "description": "Review messaging code and config for the transactional outbox, idempotent consumers, retries, DLQ and offset commits (Kafka and similar) in Kotlin and Java sources. Use when reviewing event publishing or consumer reliability.",
+  "version": "0.1.0",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/agent-skills",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "outbox",
+    "kafka",
+    "idempotency"
+  ],
+  "documentationUrl": "https://github.com/Trysac/agent-skills/blob/main/plugins-directorio/outbox-idempotency/README.md",
+  "supportUrl": "https://github.com/Trysac/agent-skills/issues",
+  "privacyPolicyUrl": "https://github.com/Trysac/agent-skills/blob/main/PRIVACY.md"
+}

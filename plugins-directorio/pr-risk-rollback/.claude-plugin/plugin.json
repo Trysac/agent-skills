@@ -1,0 +1,21 @@
+{
+  "name": "pr-risk-rollback",
+  "displayName": "PR Risk and Rollback",
+  "description": "Classify a pull request by risk from its diff (migrations, config, auth, public API, dependencies) and write a rollback plan. Use when a pull request is about to be merged or released, or when asked about blast radius.",
+  "version": "0.1.0",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/agent-skills",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "pull-request",
+    "risk",
+    "rollback"
+  ],
+  "documentationUrl": "https://github.com/Trysac/agent-skills/blob/main/plugins-directorio/pr-risk-rollback/README.md",
+  "supportUrl": "https://github.com/Trysac/agent-skills/issues",
+  "privacyPolicyUrl": "https://github.com/Trysac/agent-skills/blob/main/PRIVACY.md"
+}

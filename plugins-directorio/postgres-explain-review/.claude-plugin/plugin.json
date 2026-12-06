@@ -1,0 +1,21 @@
+{
+  "name": "postgres-explain-review",
+  "displayName": "PostgreSQL EXPLAIN Review",
+  "description": "Review PostgreSQL SQL and exported EXPLAIN (ANALYZE, JSON or text) plans: seq scans, bad row estimates, missing indexes, sorts and join choices. Use when a PostgreSQL query is slow or a plan needs interpretation.",
+  "version": "0.1.0",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/agent-skills",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "postgresql",
+    "explain",
+    "sql"
+  ],
+  "documentationUrl": "https://github.com/Trysac/agent-skills/blob/main/plugins-directorio/postgres-explain-review/README.md",
+  "supportUrl": "https://github.com/Trysac/agent-skills/issues",
+  "privacyPolicyUrl": "https://github.com/Trysac/agent-skills/blob/main/PRIVACY.md"
+}

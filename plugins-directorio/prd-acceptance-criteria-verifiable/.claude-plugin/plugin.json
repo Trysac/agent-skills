@@ -1,0 +1,21 @@
+{
+  "name": "prd-acceptance-criteria-verifiable",
+  "displayName": "PRD Verifiable Acceptance Criteria",
+  "description": "Convert a PRD into user stories with Given/When/Then acceptance criteria, flagging vague terms and untestable requirements; each criterion is checked for an observable outcome. Use when turning a PRD into user stories or checking that requirements are testable.",
+  "version": "0.1.0",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/agent-skills",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "prd",
+    "requirements",
+    "gherkin"
+  ],
+  "documentationUrl": "https://github.com/Trysac/agent-skills/blob/main/plugins-directorio/prd-acceptance-criteria-verifiable/README.md",
+  "supportUrl": "https://github.com/Trysac/agent-skills/issues",
+  "privacyPolicyUrl": "https://github.com/Trysac/agent-skills/blob/main/PRIVACY.md"
+}
