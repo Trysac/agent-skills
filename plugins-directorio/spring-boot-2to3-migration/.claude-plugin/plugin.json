@@ -1,0 +1,21 @@
+{
+  "name": "spring-boot-2to3-migration",
+  "displayName": "Spring Boot 2 to 3 Migration",
+  "description": "Plan and verify Spring Boot 2 to 3 migrations: javax to jakarta, Java 17, Spring Security 6, Hibernate 6 and property renames, as a phased plan with checks after each phase. Use when upgrading a Spring Boot 2 application to Spring Boot 3.",
+  "version": "0.1.0",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/agent-skills",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "spring-boot",
+    "migration",
+    "java"
+  ],
+  "documentationUrl": "https://github.com/Trysac/agent-skills/blob/main/plugins-directorio/spring-boot-2to3-migration/README.md",
+  "supportUrl": "https://github.com/Trysac/agent-skills/issues",
+  "privacyPolicyUrl": "https://github.com/Trysac/agent-skills/blob/main/PRIVACY.md"
+}

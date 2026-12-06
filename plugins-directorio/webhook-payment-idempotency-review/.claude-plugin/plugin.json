@@ -1,0 +1,21 @@
+{
+  "name": "webhook-payment-idempotency-review",
+  "displayName": "Payment Webhook Idempotency Review",
+  "description": "Review payment webhook receivers and payment calls in Kotlin for signature checks, retries, duplicate events and reconciliation. Provider-neutral. Use when reviewing payment webhooks or preventing duplicate charges.",
+  "version": "0.1.0",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/agent-skills",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "payments",
+    "webhooks",
+    "idempotency"
+  ],
+  "documentationUrl": "https://github.com/Trysac/agent-skills/blob/main/plugins-directorio/webhook-payment-idempotency-review/README.md",
+  "supportUrl": "https://github.com/Trysac/agent-skills/issues",
+  "privacyPolicyUrl": "https://github.com/Trysac/agent-skills/blob/main/PRIVACY.md"
+}

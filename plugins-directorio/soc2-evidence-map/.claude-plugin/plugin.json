@@ -1,0 +1,21 @@
+{
+  "name": "soc2-evidence-map",
+  "displayName": "SOC 2 Evidence Map",
+  "description": "Map SOC 2 trust criteria to evidence found in a repo, IaC and CI config, and list gaps with suggested owners. Not legal or audit advice. Use when preparing for a SOC 2 audit or checking which evidence a repo already holds.",
+  "version": "0.1.0",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/agent-skills",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "soc2",
+    "compliance",
+    "evidence"
+  ],
+  "documentationUrl": "https://github.com/Trysac/agent-skills/blob/main/plugins-directorio/soc2-evidence-map/README.md",
+  "supportUrl": "https://github.com/Trysac/agent-skills/issues",
+  "privacyPolicyUrl": "https://github.com/Trysac/agent-skills/blob/main/PRIVACY.md"
+}
