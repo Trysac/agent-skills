@@ -1,0 +1,22 @@
+{
+  "name": "ai-compliance-pack",
+  "displayName": "AI Compliance Pack",
+  "description": "Orchestrates AI compliance work from one shared system profile: EU AI Act classification, DPIA, AI-BOM and system card, ISO 42001 evidence and team AI usage policy. Use when preparing an AI product for an audit or enterprise sale.",
+  "version": "0.1.0",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/agent-skills",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "compliance",
+    "eu-ai-act",
+    "iso42001",
+    "dpia"
+  ],
+  "documentationUrl": "https://github.com/Trysac/agent-skills/blob/main/plugins-directorio/ai-compliance-pack/README.md",
+  "supportUrl": "https://github.com/Trysac/agent-skills/issues",
+  "privacyPolicyUrl": "https://github.com/Trysac/agent-skills/blob/main/PRIVACY.md"
+}

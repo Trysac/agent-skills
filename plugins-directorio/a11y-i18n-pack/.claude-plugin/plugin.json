@@ -1,0 +1,22 @@
+{
+  "name": "a11y-i18n-pack",
+  "displayName": "A11y and i18n Release Readiness Pack",
+  "description": "Orchestrates frontend release readiness in a fixed order: i18n extraction audit, WCAG 2.2 and European Accessibility Act conformance report, then web performance budget, so fixes do not conflict. Use when preparing a localized, accessible web frontend for release.",
+  "version": "0.1.0",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/agent-skills",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "a11y",
+    "i18n",
+    "wcag",
+    "performance"
+  ],
+  "documentationUrl": "https://github.com/Trysac/agent-skills/blob/main/plugins-directorio/a11y-i18n-pack/README.md",
+  "supportUrl": "https://github.com/Trysac/agent-skills/issues",
+  "privacyPolicyUrl": "https://github.com/Trysac/agent-skills/blob/main/PRIVACY.md"
+}

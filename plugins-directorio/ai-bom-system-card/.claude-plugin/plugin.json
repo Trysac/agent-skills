@@ -1,0 +1,21 @@
+{
+  "name": "ai-bom-system-card",
+  "displayName": "AI-BOM and System Card",
+  "description": "Inventory the models, datasets, providers and limits of an AI system from repo files and write an auditable AI-BOM and system card. Reads files only and never reads secrets. Use when listing the models and providers a project uses or drafting its system card.",
+  "version": "0.1.0",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/agent-skills",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "ai-bom",
+    "system-card",
+    "governance"
+  ],
+  "documentationUrl": "https://github.com/Trysac/agent-skills/blob/main/plugins-directorio/ai-bom-system-card/README.md",
+  "supportUrl": "https://github.com/Trysac/agent-skills/issues",
+  "privacyPolicyUrl": "https://github.com/Trysac/agent-skills/blob/main/PRIVACY.md"
+}

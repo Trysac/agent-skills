@@ -1,0 +1,21 @@
+{
+  "name": "analytics-tracking-plan",
+  "displayName": "Analytics Tracking Plan",
+  "description": "Create a product analytics tracking plan (events, properties, naming convention) and audit source code against it for unknown events, naming drift and missing or mistyped properties. Use when defining product analytics events or auditing tracking calls in code.",
+  "version": "0.1.0",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/agent-skills",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "analytics",
+    "tracking",
+    "events"
+  ],
+  "documentationUrl": "https://github.com/Trysac/agent-skills/blob/main/plugins-directorio/analytics-tracking-plan/README.md",
+  "supportUrl": "https://github.com/Trysac/agent-skills/issues",
+  "privacyPolicyUrl": "https://github.com/Trysac/agent-skills/blob/main/PRIVACY.md"
+}
