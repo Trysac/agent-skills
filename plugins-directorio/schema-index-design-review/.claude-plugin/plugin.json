@@ -1,0 +1,22 @@
+{
+  "name": "schema-index-design-review",
+  "displayName": "Schema and Index Design Review",
+  "description": "Review relational schemas (DDL files) and indexes against the queries you provide: missing keys and constraints, redundant or unusable indexes and type choices. Use when reviewing DDL or choosing indexes for a set of queries.",
+  "version": "0.1.0",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/agent-skills",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "schema",
+    "indexes",
+    "sql",
+    "ddl"
+  ],
+  "documentationUrl": "https://github.com/Trysac/agent-skills/blob/main/plugins-directorio/schema-index-design-review/README.md",
+  "supportUrl": "https://github.com/Trysac/agent-skills/issues",
+  "privacyPolicyUrl": "https://github.com/Trysac/agent-skills/blob/main/PRIVACY.md"
+}

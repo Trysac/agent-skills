@@ -1,0 +1,21 @@
+{
+  "name": "redis-cache-design-review",
+  "displayName": "Redis Cache Design Review",
+  "description": "Review source code that uses Redis as a cache: key naming, missing TTLs, invalidation on writes, stampede risk and unbounded keys. Use when adding Redis caching or chasing stale cached data.",
+  "version": "0.1.0",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/agent-skills",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "redis",
+    "cache",
+    "review"
+  ],
+  "documentationUrl": "https://github.com/Trysac/agent-skills/blob/main/plugins-directorio/redis-cache-design-review/README.md",
+  "supportUrl": "https://github.com/Trysac/agent-skills/issues",
+  "privacyPolicyUrl": "https://github.com/Trysac/agent-skills/blob/main/PRIVACY.md"
+}
