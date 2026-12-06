@@ -1,0 +1,21 @@
+{
+  "name": "go-deps-review",
+  "displayName": "Go Dependencies Review",
+  "description": "Review Go dependencies from go.mod and go.sum: replace directives, vanity imports, pseudo-versions, retracted or deprecated modules and licenses, producing a risk report. Use when auditing Go module dependencies.",
+  "version": "0.1.0",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/agent-skills",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "go",
+    "dependencies",
+    "supply-chain"
+  ],
+  "documentationUrl": "https://github.com/Trysac/agent-skills/blob/main/plugins-directorio/go-deps-review/README.md",
+  "supportUrl": "https://github.com/Trysac/agent-skills/issues",
+  "privacyPolicyUrl": "https://github.com/Trysac/agent-skills/blob/main/PRIVACY.md"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "go-service-patterns",
+  "displayName": "Go Service Patterns",
+  "description": "Review and write production Go services: context propagation, errgroup, graceful shutdown, slog and HTTP timeouts. Use when editing Go servers, workers or main.go wiring.",
+  "version": "0.1.0",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/agent-skills",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "go",
+    "services",
+    "production"
+  ],
+  "documentationUrl": "https://github.com/Trysac/agent-skills/blob/main/plugins-directorio/go-service-patterns/README.md",
+  "supportUrl": "https://github.com/Trysac/agent-skills/issues",
+  "privacyPolicyUrl": "https://github.com/Trysac/agent-skills/blob/main/PRIVACY.md"
+}

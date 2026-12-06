@@ -1,0 +1,20 @@
+{
+  "name": "i18n-extraction-audit",
+  "displayName": "i18n Extraction Audit",
+  "description": "Audit i18n readiness: hardcoded UI strings, concatenation, manual plurals, fixed date and currency formats, and missing or mismatched translation keys. Use when preparing an app for translation or before sending strings to translators.",
+  "version": "0.1.0",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/agent-skills",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "i18n",
+    "localization"
+  ],
+  "documentationUrl": "https://github.com/Trysac/agent-skills/blob/main/plugins-directorio/i18n-extraction-audit/README.md",
+  "supportUrl": "https://github.com/Trysac/agent-skills/issues",
+  "privacyPolicyUrl": "https://github.com/Trysac/agent-skills/blob/main/PRIVACY.md"
+}
