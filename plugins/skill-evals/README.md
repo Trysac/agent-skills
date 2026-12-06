@@ -1,8 +1,8 @@
 # skill-evals
 
-Design golden-case evals for a skill or agent, define rubrics, and compare runs of two versions to detect regressions. Provider-neutral; works on exported result files.
+Design golden-case evals for a skill or agent, define rubrics, and compare runs of two versions to detect regressions. Provider-neutral; works on exported result files. Use when changing a skill or agent prompt and needing proof it did not regress.
 
-This plugin packages one Claude Code skill, `skill-evals`, with its reference notes and bundled helper scripts. It is a "lite" edition: the checks it performs are the ones listed below and in the skill's `references/` folder, nothing more. Version 0.1.1, by José Miguel Gómez.
+This plugin packages one Claude Code skill, `skill-evals`, with its reference notes and bundled helper scripts. It is a "lite" edition: the checks it performs are the ones listed below and in the skill's `references/` folder, nothing more. Version 0.1.2, by José Miguel Gómez.
 
 ## What it does
 

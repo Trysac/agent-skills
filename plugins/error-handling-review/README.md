@@ -2,7 +2,7 @@
 
 Review error handling in Go (errors.Is/As, wrapping), Rust (Result, thiserror, anyhow, unwrap) and Kotlin (Result, exceptions, coroutines). Use when reviewing or writing error paths, or removing panics.
 
-This plugin packages one Claude Code skill, `error-handling-review`, with its reference notes and bundled helper scripts. It is a "lite" edition: the checks it performs are the ones listed below and in the skill's `references/` folder, nothing more. Version 0.1.1, by José Miguel Gómez.
+This plugin packages one Claude Code skill, `error-handling-review`, with its reference notes and bundled helper scripts. It is a "lite" edition: the checks it performs are the ones listed below and in the skill's `references/` folder, nothing more. Version 0.1.2, by José Miguel Gómez.
 
 ## What it does
 

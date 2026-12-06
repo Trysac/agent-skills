@@ -1,0 +1,18 @@
+{
+  "name": "mysql-explain-tuning",
+  "description": "Interpret exported MySQL/MariaDB EXPLAIN output (tabular or JSON): full scans, filesort, temporary tables, poor key use; propose indexes and rewrites. Offline. Use when a MySQL or MariaDB query is slow and its EXPLAIN output is available.",
+  "version": "0.1.0",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/sk076-mysql-explain-tuning",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "mysql",
+    "mariadb",
+    "explain",
+    "indexes"
+  ]
+}

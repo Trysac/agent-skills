@@ -1,0 +1,18 @@
+{
+  "name": "subagent-contracts",
+  "description": "Define and validate subagent contracts: inputs, outputs, when to delegate, acceptance criteria and context budget. Use when designing delegation, writing subagent definitions or reviewing multi-agent workflows.",
+  "version": "0.1.0",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/sk026-subagent-contracts",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "subagents",
+    "contracts",
+    "delegation",
+    "multi-agent"
+  ]
+}

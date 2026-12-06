@@ -1,0 +1,18 @@
+{
+  "name": "strangler-refactor-plan",
+  "description": "Break a large legacy refactor into small verifiable steps using the strangler pattern: seams, facades, parallel runs and rollback points. Reads Java sources to rank coupling. Use when planning a large legacy refactor or splitting a giant class.",
+  "version": "0.1.0",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/sk089-strangler-refactor-plan",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "refactoring",
+    "strangler",
+    "legacy",
+    "java"
+  ]
+}

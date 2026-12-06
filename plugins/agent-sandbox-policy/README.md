@@ -1,8 +1,8 @@
 # agent-sandbox-policy
 
-Design and validate a sandbox policy for an autonomous agent: allowed paths, commands and network by risk tier, with templates and a validator. Decides isolation level; does not build containers.
+Design and validate a sandbox policy for an autonomous agent: allowed paths, commands and network by risk tier, with templates and a validator. Decides isolation level; does not build containers. Use when letting an agent run unattended or choosing its isolation level.
 
-This plugin packages one Claude Code skill, `agent-sandbox-policy`, with its reference notes and bundled helper scripts. It is a "lite" edition: the checks it performs are the ones listed below and in the skill's `references/` folder, nothing more. Version 0.1.1, by José Miguel Gómez.
+This plugin packages one Claude Code skill, `agent-sandbox-policy`, with its reference notes and bundled helper scripts. It is a "lite" edition: the checks it performs are the ones listed below and in the skill's `references/` folder, nothing more. Version 0.1.2, by José Miguel Gómez.
 
 ## What it does
 

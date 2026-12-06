@@ -1,6 +1,8 @@
 ---
 name: agent-config-audit
-description: "Audit .claude/settings*.json, Codex and Cursor agent configs for broad allow rules, missing deny rules and secrets in approved commands; propose a minimal patch. Use before sharing a repo or after a leak."
+description: "Audit .claude/settings*.json, Codex and Cursor agent configs for broad allow rules, missing deny rules and secrets in approved commands; propose a minimal patch. Use when sharing a repo, after a leak, or when reviewing agent permission settings."
+metadata:
+  version: "1.0.0"
 ---
 
 # Agent config audit (lite)
@@ -14,6 +16,14 @@ Review the permission configuration of a coding agent and propose the smallest p
 - "Harden the permissions of this repo before I share it."
 
 Use it only on configuration you own. It is a static check: it never runs the commands it reads.
+
+## When NOT to use
+
+- Auditing a third-party skill folder before installing it: use skill-supply-guard, which looks at SKILL.md and scripts rather than permission rules.
+- Reviewing `.mcp.json` or an MCP server's design: use mcp-security-review; MCP servers are not covered by rules R01 to R05.
+- Hunting for secrets in git history, CI variables or cloud provider configuration: use a dedicated secret scanner such as gitleaks or trufflehog.
+- Codex or Cursor configs with the lite edition: the script reads Claude Code settings only, so a clean run on those files means nothing.
+- Deciding which tools an agent should have in the first place: build a threat model (agent-threat-model) before tightening rules.
 
 ## Flow
 
@@ -54,5 +64,5 @@ Output is tab separated: `SK001-R01<TAB>high<TAB>4<TAB>Bash(*)`. Exit code 0 mea
 ## Limits
 
 - Lite checks Claude Code only and assumes one entry per line style JSON; minified single-line files are read less precisely.
-- It does not scan version control history, cloud provider configuration or the Codex and Cursor files. The pro edition covers Codex and Cursor.
+- It does not scan version control history, cloud provider configuration or the Codex and Cursor files. The script reads Claude Code settings files only; Codex and Cursor files are reviewed by reading them with the rules in `references/`.
 - A clean result means these five rules passed, not that the setup is safe.

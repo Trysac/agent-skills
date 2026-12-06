@@ -1,8 +1,8 @@
 # agent-ci-hardening
 
-Harden CI workflows used by coding agents: GITHUB_TOKEN permissions, action pinning by SHA, pull_request_target risks, untrusted inputs in run steps. Covers GitHub Actions, GitLab CI and Azure Pipelines.
+Harden CI workflows used by coding agents: GITHUB_TOKEN permissions, action pinning by SHA, pull_request_target risks, untrusted inputs in run steps. Covers GitHub Actions, GitLab CI and Azure Pipelines. Use when an agent edits or runs CI workflows, or before enabling agent-driven pull requests.
 
-This plugin packages one Claude Code skill, `agent-ci-hardening`, with its reference notes and bundled helper scripts. It is a "lite" edition: the checks it performs are the ones listed below and in the skill's `references/` folder, nothing more. Version 0.1.1, by José Miguel Gómez.
+This plugin packages one Claude Code skill, `agent-ci-hardening`, with its reference notes and bundled helper scripts. It is a "lite" edition: the checks it performs are the ones listed below and in the skill's `references/` folder, nothing more. Version 0.1.2, by José Miguel Gómez.
 
 ## What it does
 

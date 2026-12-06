@@ -1,8 +1,8 @@
 # agent-threat-model
 
-Build a threat model for an AI agent: assets, tools, trust boundaries, permissions, blast radius, STRIDE adapted to agents. Produces a Markdown report with ranked threats and mitigations.
+Build a threat model for an AI agent: assets, tools, trust boundaries, permissions, blast radius, STRIDE adapted to agents. Produces a Markdown report with ranked threats and mitigations. Use when designing a new agent, granting it tools, or preparing a security review.
 
-This plugin packages one Claude Code skill, `agent-threat-model`, with its reference notes and bundled helper scripts. It is a "lite" edition: the checks it performs are the ones listed below and in the skill's `references/` folder, nothing more. Version 0.1.1, by José Miguel Gómez.
+This plugin packages one Claude Code skill, `agent-threat-model`, with its reference notes and bundled helper scripts. It is a "lite" edition: the checks it performs are the ones listed below and in the skill's `references/` folder, nothing more. Version 0.1.2, by José Miguel Gómez.
 
 ## What it does
 

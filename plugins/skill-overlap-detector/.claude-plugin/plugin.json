@@ -1,0 +1,18 @@
+{
+  "name": "skill-overlap-detector",
+  "description": "Detect installed skills that overlap or contradict: duplicate triggers, near-identical descriptions and opposing instructions. Use when many skills are installed or the agent picks the wrong one.",
+  "version": "0.1.0",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/sk025-skill-overlap-detector",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "triggers",
+    "overlap",
+    "audit"
+  ]
+}

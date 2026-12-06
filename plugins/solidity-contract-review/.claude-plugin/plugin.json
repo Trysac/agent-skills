@@ -1,0 +1,18 @@
+{
+  "name": "solidity-contract-review",
+  "description": "Defensive static review of your own Solidity contracts: reentrancy, access control, unchecked arithmetic and unsafe calls. Reads .sol files only; never deploys or touches a chain. Use when reviewing your own Solidity contracts before a deployment or audit.",
+  "version": "0.1.0",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/sk086-solidity-contract-review",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "solidity",
+    "smart-contracts",
+    "security",
+    "static-analysis"
+  ]
+}

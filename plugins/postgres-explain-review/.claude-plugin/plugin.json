@@ -1,0 +1,18 @@
+{
+  "name": "postgres-explain-review",
+  "description": "Review Postgres SQL and exported EXPLAIN (ANALYZE, JSON/text) plans: seq scans, bad row estimates, missing indexes, sorts and join choices. Works on files only; never connects to a database.",
+  "version": "0.1.0",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/sk040-postgres-explain-review",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "postgres",
+    "explain",
+    "indexes",
+    "query-tuning"
+  ]
+}

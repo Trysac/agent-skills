@@ -2,7 +2,7 @@
 
 Compress SKILL.md, AGENTS.md and CLAUDE.md without losing instructions: find redundancy, move rare detail into references/ with progressive disclosure, and produce a verifiable diff. Use when context files are long.
 
-This plugin packages one Claude Code skill, `agent-docs-compressor`, with its reference notes and bundled helper scripts. It is a "lite" edition: the checks it performs are the ones listed below and in the skill's `references/` folder, nothing more. Version 0.1.1, by José Miguel Gómez.
+This plugin packages one Claude Code skill, `agent-docs-compressor`, with its reference notes and bundled helper scripts. It is a "lite" edition: the checks it performs are the ones listed below and in the skill's `references/` folder, nothing more. Version 0.1.2, by José Miguel Gómez.
 
 ## What it does
 

@@ -1,0 +1,18 @@
+{
+  "name": "java21-modernize",
+  "description": "Modernize Java 8/11/17 code to Java 21+ safely: records, sealed types, pattern matching, switch expressions, virtual threads. Flags semantic risks before changing code. Use when upgrading a Java codebase to Java 21 or reviewing modernization changes.",
+  "version": "0.1.0",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/sk034-java21-modernize",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "java",
+    "java21",
+    "records",
+    "virtual-threads"
+  ]
+}

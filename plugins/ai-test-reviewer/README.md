@@ -2,7 +2,7 @@
 
 Review AI-generated tests for empty assertions, tautologies, tests that only verify mocks and fake coverage. Use when auditing JUnit, Kotest, MockK, Mockito or Go tests before merging.
 
-This plugin packages one Claude Code skill, `ai-test-reviewer`, with its reference notes and bundled helper scripts. It is a "lite" edition: the checks it performs are the ones listed below and in the skill's `references/` folder, nothing more. Version 0.1.1, by José Miguel Gómez.
+This plugin packages one Claude Code skill, `ai-test-reviewer`, with its reference notes and bundled helper scripts. It is a "lite" edition: the checks it performs are the ones listed below and in the skill's `references/` folder, nothing more. Version 0.1.2, by José Miguel Gómez.
 
 ## What it does
 

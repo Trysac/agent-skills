@@ -1,0 +1,18 @@
+{
+  "name": "risk-based-test-strategy",
+  "description": "Build a risk-based test strategy: score modules by impact and likelihood, compare with existing tests and rank what to test first instead of chasing a coverage percentage. Use when deciding what to test first or setting a test strategy.",
+  "version": "0.1.0",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/sk093-risk-based-test-strategy",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "test-strategy",
+    "risk",
+    "prioritization",
+    "coverage"
+  ]
+}

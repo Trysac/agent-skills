@@ -1,0 +1,18 @@
+{
+  "name": "backup-dr-restore-runbook",
+  "description": "Write and validate backup and disaster recovery runbooks from an inventory file: RPO/RTO per system, restore steps, test cadence, gaps between backup frequency and RPO. Offline. Use when writing a disaster recovery plan or checking backups against RPO and RTO.",
+  "version": "0.1.0",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/sk081-backup-dr-restore-runbook",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "backup",
+    "disaster-recovery",
+    "rpo-rto",
+    "runbook"
+  ]
+}

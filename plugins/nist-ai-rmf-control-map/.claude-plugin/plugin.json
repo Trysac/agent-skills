@@ -1,0 +1,18 @@
+{
+  "name": "nist-ai-rmf-control-map",
+  "description": "Map an AI project to NIST AI RMF functions (Govern, Map, Measure, Manage) with controls and repo evidence, and list gaps. Not legal advice; framework data carries a verification date. Use when mapping a project to the NIST AI RMF or answering a customer's AI questionnaire.",
+  "version": "0.1.0",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/sk057-nist-ai-rmf-control-map",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "nist",
+    "ai-rmf",
+    "controls",
+    "governance"
+  ]
+}

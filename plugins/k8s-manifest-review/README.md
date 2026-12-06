@@ -1,8 +1,8 @@
 # k8s-manifest-review
 
-Review rendered Kubernetes manifests for resources, probes, securityContext, PDB and RBAC; explain each finding and propose a minimal YAML patch. Works on files only, never on a cluster.
+Review rendered Kubernetes manifests for resources, probes, securityContext, PDB and RBAC; explain each finding and propose a minimal YAML patch. Works on files only, never on a cluster. Use when reviewing Helm or Kustomize output or raw Kubernetes YAML before deploy.
 
-This plugin packages one Claude Code skill, `k8s-manifest-review`, with its reference notes and bundled helper scripts. It is a "lite" edition: the checks it performs are the ones listed below and in the skill's `references/` folder, nothing more. Version 0.1.1, by José Miguel Gómez.
+This plugin packages one Claude Code skill, `k8s-manifest-review`, with its reference notes and bundled helper scripts. It is a "lite" edition: the checks it performs are the ones listed below and in the skill's `references/` folder, nothing more. Version 0.1.2, by José Miguel Gómez.
 
 ## What it does
 

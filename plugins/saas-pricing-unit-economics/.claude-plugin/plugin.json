@@ -1,0 +1,18 @@
+{
+  "name": "saas-pricing-unit-economics",
+  "description": "Compute gross margin, CAC/LTV and plan structure for a technical product from real infra and LLM costs in a costs file. Exact decimal math; all assumptions listed in the output. Use when pricing a technical product or checking its margin, CAC and LTV.",
+  "version": "0.1.0",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/sk061-saas-pricing-unit-economics",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "pricing",
+    "unit-economics",
+    "margin",
+    "ltv"
+  ]
+}

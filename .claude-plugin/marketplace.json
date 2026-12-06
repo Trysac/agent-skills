@@ -1,6 +1,6 @@
 {
   "name": "trysac-skills",
-  "description": "Lite Agent Skills by José Miguel Gómez: security reviews for agents, skill and MCP authoring, code quality, supply chain, API linting and infrastructure review. One plugin per skill.",
+  "description": "Lite Agent Skills by José Miguel Gómez: 121 skills for agent and LLM security, skill and MCP authoring, code quality and testing, supply chain, privacy and AI compliance, databases, mobile and frontend, cloud cost and infrastructure review, and engineering management. One plugin per skill.",
   "owner": {
     "name": "José Miguel Gómez",
     "url": "https://josemiguelgomez.dev"
@@ -9,7 +9,7 @@
     {
       "name": "agent-config-audit",
       "source": "./plugins/agent-config-audit",
-      "description": "Audit .claude/settings*.json, Codex and Cursor agent configs for broad allow rules, missing deny rules and secrets in approved commands; propose a minimal patch. Use before sharing a repo or after a leak.",
+      "description": "Audit .claude/settings*.json, Codex and Cursor agent configs for broad allow rules, missing deny rules and secrets in approved commands; propose a minimal patch. Use when sharing a repo, after a leak, or when reviewing agent permission settings.",
       "category": "Agent and LLM security",
       "tags": [
         "security",
@@ -21,7 +21,7 @@
     {
       "name": "skill-supply-guard",
       "source": "./plugins/skill-supply-guard",
-      "description": "Audit a third-party SKILL.md folder before installing: prompt injection, exfiltration, env reads, network plus local files, obfuscation, dangerous scripts. Returns install/review/reject verdict with line evidence.",
+      "description": "Audit a third-party SKILL.md folder before installing: prompt injection, exfiltration, env reads, network plus local files, obfuscation, dangerous scripts. Returns install/review/reject verdict with line evidence. Use when installing a third-party skill or reviewing a downloaded skill folder.",
       "category": "Agent and LLM security",
       "tags": [
         "security",
@@ -33,7 +33,7 @@
     {
       "name": "agent-instructions-injection-review",
       "source": "./plugins/agent-instructions-injection-review",
-      "description": "Review AGENTS.md, CLAUDE.md and your own skills for indirect prompt injection surfaces and dangerous instructions: hidden text, unbounded autonomy, untrusted content paths. Reports findings with line evidence.",
+      "description": "Review AGENTS.md, CLAUDE.md and your own skills for indirect prompt injection surfaces and dangerous instructions: hidden text, unbounded autonomy, untrusted content paths. Reports findings with line evidence. Use when editing agent instruction files or auditing a repo's skills for injection risk.",
       "category": "Agent and LLM security",
       "tags": [
         "security",
@@ -45,7 +45,7 @@
     {
       "name": "agent-threat-model",
       "source": "./plugins/agent-threat-model",
-      "description": "Build a threat model for an AI agent: assets, tools, trust boundaries, permissions, blast radius, STRIDE adapted to agents. Produces a Markdown report with ranked threats and mitigations.",
+      "description": "Build a threat model for an AI agent: assets, tools, trust boundaries, permissions, blast radius, STRIDE adapted to agents. Produces a Markdown report with ranked threats and mitigations. Use when designing a new agent, granting it tools, or preparing a security review.",
       "category": "Agent and LLM security",
       "tags": [
         "security",
@@ -57,7 +57,7 @@
     {
       "name": "mcp-security-review",
       "source": "./plugins/mcp-security-review",
-      "description": "Review an MCP server's design and a client's .mcp.json for tool poisoning, confused deputy, SSRF, excessive scopes, token handling and unsafe origins. Produces findings with evidence and fixes.",
+      "description": "Review an MCP server's design and a client's .mcp.json for tool poisoning, confused deputy, SSRF, excessive scopes, token handling and unsafe origins. Produces findings with evidence and fixes. Use when building or adding an MCP server or reviewing a .mcp.json config.",
       "category": "Agent and LLM security",
       "tags": [
         "security",
@@ -69,7 +69,7 @@
     {
       "name": "agent-ci-hardening",
       "source": "./plugins/agent-ci-hardening",
-      "description": "Harden CI workflows used by coding agents: GITHUB_TOKEN permissions, action pinning by SHA, pull_request_target risks, untrusted inputs in run steps. Covers GitHub Actions, GitLab CI and Azure Pipelines.",
+      "description": "Harden CI workflows used by coding agents: GITHUB_TOKEN permissions, action pinning by SHA, pull_request_target risks, untrusted inputs in run steps. Covers GitHub Actions, GitLab CI and Azure Pipelines. Use when an agent edits or runs CI workflows, or before enabling agent-driven pull requests.",
       "category": "Agent and LLM security",
       "tags": [
         "security",
@@ -81,7 +81,7 @@
     {
       "name": "agent-sandbox-policy",
       "source": "./plugins/agent-sandbox-policy",
-      "description": "Design and validate a sandbox policy for an autonomous agent: allowed paths, commands and network by risk tier, with templates and a validator. Decides isolation level; does not build containers.",
+      "description": "Design and validate a sandbox policy for an autonomous agent: allowed paths, commands and network by risk tier, with templates and a validator. Decides isolation level; does not build containers. Use when letting an agent run unattended or choosing its isolation level.",
       "category": "Agent and LLM security",
       "tags": [
         "security",
@@ -141,7 +141,7 @@
     {
       "name": "skill-evals",
       "source": "./plugins/skill-evals",
-      "description": "Design golden-case evals for a skill or agent, define rubrics, and compare runs of two versions to detect regressions. Provider-neutral; works on exported result files.",
+      "description": "Design golden-case evals for a skill or agent, define rubrics, and compare runs of two versions to detect regressions. Provider-neutral; works on exported result files. Use when changing a skill or agent prompt and needing proof it did not regress.",
       "category": "Skills, MCP and context",
       "tags": [
         "skills",
@@ -441,7 +441,7 @@
     {
       "name": "spring-boot3-review",
       "source": "./plugins/spring-boot3-review",
-      "description": "Review Spring Boot 3 backends: @Transactional pitfalls, JPA N+1, Spring Security config, application properties, auth, idempotency and request limits. Use on Spring controllers, services, entities.",
+      "description": "Review Spring Boot 3 backends: @Transactional pitfalls, JPA N+1, Spring Security config, application properties, auth, idempotency and request limits. Use when reviewing Spring controllers, services or entities.",
       "category": "Backend and infrastructure",
       "tags": [
         "spring-boot",
@@ -453,7 +453,7 @@
     {
       "name": "zero-downtime-migrations",
       "source": "./plugins/zero-downtime-migrations",
-      "description": "Review SQL migration files (Flyway, Liquibase, goose, sqlx) for blocking operations and plan expand/contract changes with no downtime. Works on files only, never on a live database.",
+      "description": "Review SQL migration files (Flyway, Liquibase, goose, sqlx) for blocking operations and plan expand/contract changes with no downtime. Works on files only, never on a live database. Use when a pull request adds or changes database migration files.",
       "category": "Backend and infrastructure",
       "tags": [
         "sql",
@@ -465,7 +465,7 @@
     {
       "name": "k8s-manifest-review",
       "source": "./plugins/k8s-manifest-review",
-      "description": "Review rendered Kubernetes manifests for resources, probes, securityContext, PDB and RBAC; explain each finding and propose a minimal YAML patch. Works on files only, never on a cluster.",
+      "description": "Review rendered Kubernetes manifests for resources, probes, securityContext, PDB and RBAC; explain each finding and propose a minimal YAML patch. Works on files only, never on a cluster. Use when reviewing Helm or Kustomize output or raw Kubernetes YAML before deploy.",
       "category": "Backend and infrastructure",
       "tags": [
         "kubernetes",
@@ -477,13 +477,985 @@
     {
       "name": "terraform-plan-review",
       "source": "./plugins/terraform-plan-review",
-      "description": "Review a terraform show -json plan: flag deletes and replacements, estimate rough monthly cost delta by resource type, surface drift, and give a go/no-go summary. File-only, no cloud access.",
+      "description": "Review a terraform show -json plan: flag deletes and replacements, estimate rough monthly cost delta by resource type, surface drift, and give a go/no-go summary. File-only, no cloud access. Use when a Terraform plan is ready for review before apply.",
       "category": "Backend and infrastructure",
       "tags": [
         "terraform",
         "review",
         "cost",
         "iac"
+      ]
+    },
+    {
+      "name": "go-deps-review",
+      "source": "./plugins/go-deps-review",
+      "description": "Review Go dependencies offline from go.mod and go.sum: replace directives, vanity imports, pseudo-versions, retracted or deprecated modules, licenses. Produces a risk report; govulncheck is suggested, not run.",
+      "category": "Application security and supply chain",
+      "tags": [
+        "go",
+        "dependencies",
+        "supply-chain",
+        "go-mod"
+      ]
+    },
+    {
+      "name": "jvm-dotnet-deps-review",
+      "source": "./plugins/jvm-dotnet-deps-review",
+      "description": "Review Maven, Gradle and NuGet dependency files offline: floating versions, untrusted or HTTP repositories, typosquatting-like names, missing checksums, license hints. Produces a risk report.",
+      "category": "Application security and supply chain",
+      "tags": [
+        "maven",
+        "gradle",
+        "nuget",
+        "dependencies"
+      ]
+    },
+    {
+      "name": "agentic-top10-review",
+      "source": "./plugins/agentic-top10-review",
+      "description": "Review agent application code against the OWASP Agentic AI Top 10 (not the LLM Top 10): tool misuse, memory poisoning, privilege, goal hijack, inter-agent trust. Maps findings to repo locations.",
+      "category": "Agent and LLM security",
+      "tags": [
+        "owasp",
+        "agents",
+        "tool-misuse",
+        "code-review"
+      ]
+    },
+    {
+      "name": "concurrency-review",
+      "source": "./plugins/concurrency-review",
+      "description": "Review concurrency in Go, Java/JVM and C# async: goroutine leaks, deadlocks, data races, async void, blocking calls and pinned virtual threads. Use when reviewing concurrent code or debugging hangs.",
+      "category": "Code quality and testing",
+      "tags": [
+        "concurrency",
+        "go",
+        "java",
+        "csharp"
+      ]
+    },
+    {
+      "name": "pr-risk-rollback",
+      "source": "./plugins/pr-risk-rollback",
+      "description": "Classify a pull request by risk from its diff (migrations, config, auth, public API, dependencies) and write a rollback plan. Use before merging or releasing, or when asked about blast radius.",
+      "category": "Code quality and testing",
+      "tags": [
+        "pull-request",
+        "risk",
+        "rollback",
+        "release"
+      ]
+    },
+    {
+      "name": "characterization-tests",
+      "source": "./plugins/characterization-tests",
+      "description": "Create characterization (golden master) tests for legacy Java code before refactoring: find seams, record current behavior, detect nondeterminism and verify it is unchanged. Use before refactoring untested code.",
+      "category": "Code quality and testing",
+      "tags": [
+        "legacy",
+        "golden-master",
+        "java",
+        "refactoring"
+      ]
+    },
+    {
+      "name": "api-hallucination-check",
+      "source": "./plugins/api-hallucination-check",
+      "description": "Verify that APIs used in changed Go, Rust or Java code exist with the same signature in the project and its local dependency sources, offline. Use before trusting generated calls to libraries.",
+      "category": "Code quality and testing",
+      "tags": [
+        "hallucination",
+        "go",
+        "rust",
+        "java"
+      ]
+    },
+    {
+      "name": "property-mutation-testing",
+      "source": "./plugins/property-mutation-testing",
+      "description": "Guide property-based testing (jqwik, rapid, FsCheck) and mutation testing (PIT, Stryker.NET, go-mutesting): derive properties, configure tools and triage surviving mutants. Use to strengthen weak tests.",
+      "category": "Code quality and testing",
+      "tags": [
+        "property-testing",
+        "mutation-testing",
+        "jqwik",
+        "pit"
+      ]
+    },
+    {
+      "name": "skill-portability",
+      "source": "./plugins/skill-portability",
+      "description": "Convert and validate a skill across Claude Code, Codex and Cursor: paths, frontmatter fields and rule formats, with a compatibility matrix. Use when publishing one skill for several agents or fixing cross-platform layout.",
+      "category": "Skills, MCP and context",
+      "tags": [
+        "skills",
+        "portability",
+        "codex",
+        "cursor"
+      ]
+    },
+    {
+      "name": "agents-md-by-stack",
+      "source": "./plugins/agents-md-by-stack",
+      "description": "Generate a minimal, verified AGENTS.md for Go, Rust, JVM or .NET repos by reading the project: real build, test and lint commands, no generic filler. Use when creating or auditing agent context files.",
+      "category": "Skills, MCP and context",
+      "tags": [
+        "agents-md",
+        "context",
+        "go",
+        "jvm"
+      ]
+    },
+    {
+      "name": "skill-overlap-detector",
+      "source": "./plugins/skill-overlap-detector",
+      "description": "Detect installed skills that overlap or contradict: duplicate triggers, near-identical descriptions and opposing instructions. Use when many skills are installed or the agent picks the wrong one.",
+      "category": "Skills, MCP and context",
+      "tags": [
+        "skills",
+        "triggers",
+        "overlap",
+        "audit"
+      ]
+    },
+    {
+      "name": "subagent-contracts",
+      "source": "./plugins/subagent-contracts",
+      "description": "Define and validate subagent contracts: inputs, outputs, when to delegate, acceptance criteria and context budget. Use when designing delegation, writing subagent definitions or reviewing multi-agent workflows.",
+      "category": "Skills, MCP and context",
+      "tags": [
+        "subagents",
+        "contracts",
+        "delegation",
+        "multi-agent"
+      ]
+    },
+    {
+      "name": "agent-trajectory-evals",
+      "source": "./plugins/agent-trajectory-evals",
+      "description": "Evaluate agent trajectories from exported transcripts: tool-call sequence, redundant steps, loops and policy violations, with a deterministic report and rubric for the final outcome.",
+      "category": "AI evaluation and LLMOps",
+      "tags": [
+        "agents",
+        "evals",
+        "trajectories",
+        "transcripts"
+      ]
+    },
+    {
+      "name": "llm-judge-calibration",
+      "source": "./plugins/llm-judge-calibration",
+      "description": "Design LLM-as-judge rubrics and calibrate them against human labels: agreement (kappa), position and length bias checks, and guidance to revise criteria.",
+      "category": "AI evaluation and LLMOps",
+      "tags": [
+        "llm-judge",
+        "kappa",
+        "calibration",
+        "rubrics"
+      ]
+    },
+    {
+      "name": "genai-otel-instrumentation",
+      "source": "./plugins/genai-otel-instrumentation",
+      "description": "Instrument LLM calls and tool calls with OpenTelemetry GenAI semantic conventions, and validate span names and attributes from exported OTLP JSON.",
+      "category": "AI evaluation and LLMOps",
+      "tags": [
+        "opentelemetry",
+        "genai",
+        "observability",
+        "tracing"
+      ]
+    },
+    {
+      "name": "llm-incident-runbook",
+      "source": "./plugins/llm-incident-runbook",
+      "description": "Triage LLM app incidents with a runbook (hallucination, cost spike, rate limit, stuck agent) and write a post-mortem of a failed agent run: timeline, root cause, actions. Use when an LLM feature misbehaves in production or an agent run fails.",
+      "category": "AI evaluation and LLMOps",
+      "tags": [
+        "incident",
+        "llm",
+        "postmortem",
+        "runbook"
+      ]
+    },
+    {
+      "name": "llm-finops",
+      "source": "./plugins/llm-finops",
+      "description": "Analyze LLM usage and cost from exported logs: cache hit rate, batch candidates, model-per-task fit, budgets and alert thresholds, with exact decimal arithmetic. Use when a team needs to cut or forecast LLM API spend from exported usage logs.",
+      "category": "AI evaluation and LLMOps",
+      "tags": [
+        "finops",
+        "llm",
+        "cost",
+        "tokens"
+      ]
+    },
+    {
+      "name": "go-service-patterns",
+      "source": "./plugins/go-service-patterns",
+      "description": "Review and write production Go services: context propagation, errgroup, graceful shutdown, slog, HTTP timeouts. Use when editing Go servers, workers or main.go wiring.",
+      "category": "Languages and frameworks",
+      "tags": [
+        "go",
+        "services",
+        "context",
+        "slog"
+      ]
+    },
+    {
+      "name": "java21-modernize",
+      "source": "./plugins/java21-modernize",
+      "description": "Modernize Java 8/11/17 code to Java 21+ safely: records, sealed types, pattern matching, switch expressions, virtual threads. Flags semantic risks before changing code. Use when upgrading a Java codebase to Java 21 or reviewing modernization changes.",
+      "category": "Languages and frameworks",
+      "tags": [
+        "java",
+        "java21",
+        "records",
+        "virtual-threads"
+      ]
+    },
+    {
+      "name": "spring-boot-2to3-migration",
+      "source": "./plugins/spring-boot-2to3-migration",
+      "description": "Plan and verify Spring Boot 2 to 3 migrations: javax to jakarta, Java 17, Spring Security 6, Hibernate 6, property renames. Phased plan with checks after each phase. Use when upgrading a Spring Boot 2 application to Spring Boot 3.",
+      "category": "Languages and frameworks",
+      "tags": [
+        "spring-boot",
+        "migration",
+        "jakarta",
+        "java17"
+      ]
+    },
+    {
+      "name": "kotlin-server",
+      "source": "./plugins/kotlin-server",
+      "description": "Write and review server-side Kotlin: structured concurrency, cancellation, Flow, dispatchers, Ktor and Spring coroutines. Use when editing suspend functions, scopes or Flow pipelines.",
+      "category": "Languages and frameworks",
+      "tags": [
+        "kotlin",
+        "coroutines",
+        "flow",
+        "ktor"
+      ]
+    },
+    {
+      "name": "dotnet-modern",
+      "source": "./plugins/dotnet-modern",
+      "description": "Review and modernize C#/.NET 8-10 services: minimal APIs, async/await, DI lifetimes, options pattern, EF Core migrations and N+1 queries. Use on .cs, csproj and EF migrations.",
+      "category": "Languages and frameworks",
+      "tags": [
+        "dotnet",
+        "csharp",
+        "ef-core",
+        "minimal-apis"
+      ]
+    },
+    {
+      "name": "postgres-explain-review",
+      "source": "./plugins/postgres-explain-review",
+      "description": "Review Postgres SQL and exported EXPLAIN (ANALYZE, JSON/text) plans: seq scans, bad row estimates, missing indexes, sorts and join choices. Works on files only; never connects to a database.",
+      "category": "Data and databases",
+      "tags": [
+        "postgres",
+        "explain",
+        "indexes",
+        "query-tuning"
+      ]
+    },
+    {
+      "name": "oauth-oidc-review",
+      "source": "./plugins/oauth-oidc-review",
+      "description": "Review OAuth2/OIDC implementations in code and config: PKCE, state/nonce, JWT validation, redirect URI matching, token storage and scopes. Provider-neutral; works on files only.",
+      "category": "Application security and supply chain",
+      "tags": [
+        "oauth",
+        "oidc",
+        "jwt",
+        "pkce"
+      ]
+    },
+    {
+      "name": "rust-async-tokio",
+      "source": "./plugins/rust-async-tokio",
+      "description": "Review async Rust with tokio: blocking calls in the runtime, cancellation safety in select!, locks across await, unbounded channels, backpressure and shutdown. Use on async fn and tokio tasks.",
+      "category": "Languages and frameworks",
+      "tags": [
+        "rust",
+        "tokio",
+        "async",
+        "backpressure"
+      ]
+    },
+    {
+      "name": "outbox-idempotency",
+      "source": "./plugins/outbox-idempotency",
+      "description": "Review messaging code and config for the transactional outbox, idempotent consumers, retries, DLQ and offset commits (Kafka and similar). Works on Kotlin/Java sources and properties files.",
+      "category": "Backend and infrastructure",
+      "tags": [
+        "outbox",
+        "kafka",
+        "idempotency",
+        "messaging"
+      ]
+    },
+    {
+      "name": "resilience-review",
+      "source": "./plugins/resilience-review",
+      "description": "Audit remote-call resilience in .NET, Java and Go: timeouts, retries with backoff and jitter, circuit breakers, bulkheads, retry amplification and idempotency of retried calls.",
+      "category": "Backend and infrastructure",
+      "tags": [
+        "resilience",
+        "retries",
+        "circuit-breaker",
+        "timeouts"
+      ]
+    },
+    {
+      "name": "dockerfile-hardening",
+      "source": "./plugins/dockerfile-hardening",
+      "description": "Harden and slim Dockerfiles for Go, Rust, JVM and .NET: multi-stage builds, minimal base, non-root user, pinned versions, layer cache order. Rewrites with explanations. File-only.",
+      "category": "Backend and infrastructure",
+      "tags": [
+        "docker",
+        "containers",
+        "security",
+        "multi-stage"
+      ]
+    },
+    {
+      "name": "deploy-plan-rollback",
+      "source": "./plugins/deploy-plan-rollback",
+      "description": "Generate and validate canary or blue/green deployment plans with traffic steps, metric gates, bake times and explicit rollback criteria, including database migration order. File-only.",
+      "category": "Cloud, FinOps and delivery",
+      "tags": [
+        "deployment",
+        "canary",
+        "blue-green",
+        "rollback"
+      ]
+    },
+    {
+      "name": "sre-runbooks-slo",
+      "source": "./plugins/sre-runbooks-slo",
+      "description": "Write incident runbooks and define SLOs; generate Prometheus multi-window burn-rate alert and recording rules from a YAML SLO, with runbook links and validation. File-only, no metrics access.",
+      "category": "Cloud, FinOps and delivery",
+      "tags": [
+        "sre",
+        "slo",
+        "prometheus",
+        "runbooks"
+      ]
+    },
+    {
+      "name": "iac-secrets-review",
+      "source": "./plugins/iac-secrets-review",
+      "description": "Find secrets in Terraform, Helm and Kustomize files and plan migration to SOPS, Vault or external-secrets. Reports locations and rule IDs only; never prints, copies or logs a secret value.",
+      "category": "Application security and supply chain",
+      "tags": [
+        "secrets",
+        "terraform",
+        "helm",
+        "sops"
+      ]
+    },
+    {
+      "name": "eu-ai-act-classification-dossier",
+      "source": "./plugins/eu-ai-act-classification-dossier",
+      "description": "Classify an AI system under the EU AI Act (role, Annex III area, transparency duties) and build an evidence dossier of obligations and gaps. Not legal advice; rules file carries its verification date. Use when asking whether an AI system is high-risk under the EU AI Act or preparing its evidence dossier.",
+      "category": "Privacy and compliance",
+      "tags": [
+        "eu-ai-act",
+        "compliance",
+        "classification",
+        "dossier"
+      ]
+    },
+    {
+      "name": "soc2-evidence-map",
+      "source": "./plugins/soc2-evidence-map",
+      "description": "Map SOC 2 trust criteria to evidence found in a repo, IaC and CI config, and list gaps with suggested owners. File-only, no cloud access. Not legal or audit advice; criteria data carries a verification date. Use when preparing for a SOC 2 audit or checking which evidence a repo already holds.",
+      "category": "Privacy and compliance",
+      "tags": [
+        "soc2",
+        "compliance",
+        "evidence",
+        "audit"
+      ]
+    },
+    {
+      "name": "dpia-privacy-by-design",
+      "source": "./plugins/dpia-privacy-by-design",
+      "description": "Draft a data protection impact assessment (GDPR, Peru Law 29733) from a processing description: purpose, lawful basis, risks, measures, residual risk. Not legal advice; rules carry a verification date. Use when a data flow needs a DPIA or a privacy-by-design write-up.",
+      "category": "Privacy and compliance",
+      "tags": [
+        "dpia",
+        "gdpr",
+        "privacy",
+        "peru-law-29733"
+      ]
+    },
+    {
+      "name": "api-docs-diataxis",
+      "source": "./plugins/api-docs-diataxis",
+      "description": "Structure API docs into Diataxis quadrants (tutorial, how-to, reference, explanation) and check that every example matches the OpenAPI spec or code. File-only, no network. Use when documenting an API or reorganizing existing API docs.",
+      "category": "APIs, docs and configuration",
+      "tags": [
+        "documentation",
+        "diataxis",
+        "openapi",
+        "api-docs"
+      ]
+    },
+    {
+      "name": "iso42001-evidence-pack",
+      "source": "./plugins/iso42001-evidence-pack",
+      "description": "Build an ISO/IEC 42001 AI management system pack: scope, AI policy and an evidence register mapped to clauses, with gaps. Not legal or certification advice; clause data carries a verification date. Use when drafting an ISO/IEC 42001 AI policy, scope or evidence register.",
+      "category": "Privacy and compliance",
+      "tags": [
+        "iso-42001",
+        "ai-governance",
+        "evidence",
+        "policy"
+      ]
+    },
+    {
+      "name": "ai-bom-system-card",
+      "source": "./plugins/ai-bom-system-card",
+      "description": "Inventory models, datasets, providers and limits of an AI system from repo files and write an auditable AI-BOM and system card. Reads files only; never reads environment variables or secrets. Use when listing the models and providers a project uses or drafting its system card.",
+      "category": "Privacy and compliance",
+      "tags": [
+        "ai-bom",
+        "system-card",
+        "models",
+        "inventory"
+      ]
+    },
+    {
+      "name": "nist-ai-rmf-control-map",
+      "source": "./plugins/nist-ai-rmf-control-map",
+      "description": "Map an AI project to NIST AI RMF functions (Govern, Map, Measure, Manage) with controls and repo evidence, and list gaps. Not legal advice; framework data carries a verification date. Use when mapping a project to the NIST AI RMF or answering a customer's AI questionnaire.",
+      "category": "Privacy and compliance",
+      "tags": [
+        "nist",
+        "ai-rmf",
+        "controls",
+        "governance"
+      ]
+    },
+    {
+      "name": "ai-usage-policy-provenance",
+      "source": "./plugins/ai-usage-policy-provenance",
+      "description": "Draft a team AI usage policy and a provenance convention for AI-generated code (commit trailers, PR labels, review rules), and check a repo against it. File-only, no network. Use when writing a team AI usage policy or deciding how to trace AI-generated code.",
+      "category": "Privacy and compliance",
+      "tags": [
+        "ai-policy",
+        "provenance",
+        "commits",
+        "governance"
+      ]
+    },
+    {
+      "name": "technical-due-diligence",
+      "source": "./plugins/technical-due-diligence",
+      "description": "Run an offline technical due diligence on a local repo: debt hotspots, dependency and test health, bus factor from git history, and a continuity cost range with stated assumptions. Use when inheriting or acquiring a codebase and its technical risk must be assessed.",
+      "category": "Product and engineering management",
+      "tags": [
+        "due-diligence",
+        "tech-debt",
+        "bus-factor",
+        "risk"
+      ]
+    },
+    {
+      "name": "build-vs-buy-decision",
+      "source": "./plugins/build-vs-buy-decision",
+      "description": "Compare build, buy and open-source options with 3-year TCO, risks and exit criteria from an options file, and write a decision memo. Arithmetic is deterministic with stated assumptions. Use when deciding whether to build, buy or adopt open source for a capability.",
+      "category": "Product and engineering management",
+      "tags": [
+        "build-vs-buy",
+        "tco",
+        "decision",
+        "open-source"
+      ]
+    },
+    {
+      "name": "saas-pricing-unit-economics",
+      "source": "./plugins/saas-pricing-unit-economics",
+      "description": "Compute gross margin, CAC/LTV and plan structure for a technical product from real infra and LLM costs in a costs file. Exact decimal math; all assumptions listed in the output. Use when pricing a technical product or checking its margin, CAC and LTV.",
+      "category": "Product and engineering management",
+      "tags": [
+        "pricing",
+        "unit-economics",
+        "margin",
+        "ltv"
+      ]
+    },
+    {
+      "name": "design-doc-rfc-review",
+      "source": "./plugins/design-doc-rfc-review",
+      "description": "Review a design doc or RFC in Markdown: alternatives, risks, migration and rollback plan, success criteria, open questions and ownership. Reports gaps with section references. File-only. Use when reviewing a design doc or RFC before it is approved.",
+      "category": "Product and engineering management",
+      "tags": [
+        "design-doc",
+        "rfc",
+        "review",
+        "architecture"
+      ]
+    },
+    {
+      "name": "dora-delivery-metrics-review",
+      "source": "./plugins/dora-delivery-metrics-review",
+      "description": "Compute DORA metrics (lead time, deploy frequency, change failure rate, recovery time) from provided CSV files, interpret the bands and propose actions. Offline; the user exports the data. Use when measuring DORA metrics or explaining a change in delivery performance.",
+      "category": "Product and engineering management",
+      "tags": [
+        "dora",
+        "delivery",
+        "metrics",
+        "engineering"
+      ]
+    },
+    {
+      "name": "release-notes-for-stakeholders",
+      "source": "./plugins/release-notes-for-stakeholders",
+      "description": "Turn a git log and ticket export into customer-facing release notes and an executive summary, grouped by impact with plain language and flagged breaking changes. File-only. Use when writing release notes or a sprint summary for customers or leadership.",
+      "category": "Product and engineering management",
+      "tags": [
+        "release-notes",
+        "changelog",
+        "communication",
+        "git"
+      ]
+    },
+    {
+      "name": "prd-acceptance-criteria-verifiable",
+      "source": "./plugins/prd-acceptance-criteria-verifiable",
+      "description": "Convert a PRD into user stories with Given/When/Then acceptance criteria, flagging vague terms and untestable requirements. Each criterion is checked for an observable outcome. File-only. Use when turning a PRD into user stories or checking that requirements are testable.",
+      "category": "Product and engineering management",
+      "tags": [
+        "prd",
+        "user-stories",
+        "acceptance-criteria",
+        "requirements"
+      ]
+    },
+    {
+      "name": "eaa-wcag-conformance-report",
+      "source": "./plugins/eaa-wcag-conformance-report",
+      "description": "Audit HTML and templates against WCAG 2.2 AA and produce a per-criterion conformance report plus an accessibility statement draft for EAA. Not legal advice. Use when preparing an EU release that falls under the European Accessibility Act.",
+      "category": "Mobile and frontend",
+      "tags": [
+        "accessibility",
+        "wcag",
+        "eaa",
+        "html"
+      ]
+    },
+    {
+      "name": "i18n-extraction-audit",
+      "source": "./plugins/i18n-extraction-audit",
+      "description": "Audit i18n readiness: hardcoded UI strings, concatenation, manual plurals, fixed date/currency formats, missing or mismatched translation keys. Use when preparing an app for translation or before sending strings to translators.",
+      "category": "Mobile and frontend",
+      "tags": [
+        "i18n",
+        "localization",
+        "translations",
+        "audit"
+      ]
+    },
+    {
+      "name": "android-compose-review",
+      "source": "./plugins/android-compose-review",
+      "description": "Review Jetpack Compose code: recomposition, state hoisting, side effects, lifecycle-aware collection, lazy lists and accessibility. Use on .kt composables and ViewModels. Use when reviewing Jetpack Compose composables and ViewModels in .kt files.",
+      "category": "Mobile and frontend",
+      "tags": [
+        "android",
+        "jetpack-compose",
+        "kotlin",
+        "state"
+      ]
+    },
+    {
+      "name": "swiftui-ios-review",
+      "source": "./plugins/swiftui-ios-review",
+      "description": "Review SwiftUI/iOS code: property wrappers and state, Swift 6 concurrency (MainActor, Sendable), view body performance and list identity. Use on .swift views and view models.",
+      "category": "Mobile and frontend",
+      "tags": [
+        "swiftui",
+        "ios",
+        "swift6",
+        "concurrency"
+      ]
+    },
+    {
+      "name": "mobile-store-release-gate",
+      "source": "./plugins/mobile-store-release-gate",
+      "description": "Pre-submission gate for App Store and Google Play: privacy manifest, permission strings, manifest flags, listing metadata limits and policy checklist. Not legal advice. Use before submitting a build.",
+      "category": "Mobile and frontend",
+      "tags": [
+        "app-store",
+        "google-play",
+        "release",
+        "privacy"
+      ]
+    },
+    {
+      "name": "flutter-app-review",
+      "source": "./plugins/flutter-app-review",
+      "description": "Review Flutter code: widget composition, setState scope, lazy lists, controller disposal, async context safety and Semantics. Use when reviewing Flutter widgets and State classes in Dart.",
+      "category": "Mobile and frontend",
+      "tags": [
+        "flutter",
+        "dart",
+        "widgets",
+        "performance"
+      ]
+    },
+    {
+      "name": "web-perf-budget-review",
+      "source": "./plugins/web-perf-budget-review",
+      "description": "Review web performance from an exported Lighthouse JSON and page HTML: page weight, images, fonts, render-blocking resources, LCP candidates, and propose a performance budget. Use when a page loads slowly or a performance budget is needed from a Lighthouse report.",
+      "category": "Mobile and frontend",
+      "tags": [
+        "performance",
+        "lighthouse",
+        "web-vitals",
+        "budget"
+      ]
+    },
+    {
+      "name": "schema-index-design-review",
+      "source": "./plugins/schema-index-design-review",
+      "description": "Review relational schemas (DDL files) and indexes against the queries you provide: missing keys and constraints, redundant or unusable indexes, type choices. Offline, file-based. Use when reviewing DDL or choosing indexes for a set of queries.",
+      "category": "Data and databases",
+      "tags": [
+        "schema",
+        "indexes",
+        "ddl",
+        "sql"
+      ]
+    },
+    {
+      "name": "ef-core-migrations-review",
+      "source": "./plugins/ef-core-migrations-review",
+      "description": "Review EF Core migrations and LINQ queries in source files: destructive operations, N+1 patterns, client-side evaluation, missing indexes and AsNoTracking. Static, offline. Use when adding an EF Core migration or a LINQ query is slow.",
+      "category": "Data and databases",
+      "tags": [
+        "ef-core",
+        "migrations",
+        "linq",
+        "dotnet"
+      ]
+    },
+    {
+      "name": "dbt-sql-model-review",
+      "source": "./plugins/dbt-sql-model-review",
+      "description": "Review dbt projects from files: layering, missing tests and docs, incremental config, SELECT *, costly joins. Offline static check of models and schema.yml. Use when reviewing dbt models or schema.yml before a merge.",
+      "category": "Data and databases",
+      "tags": [
+        "dbt",
+        "sql",
+        "analytics-engineering",
+        "models"
+      ]
+    },
+    {
+      "name": "mysql-explain-tuning",
+      "source": "./plugins/mysql-explain-tuning",
+      "description": "Interpret exported MySQL/MariaDB EXPLAIN output (tabular or JSON): full scans, filesort, temporary tables, poor key use; propose indexes and rewrites. Offline. Use when a MySQL or MariaDB query is slow and its EXPLAIN output is available.",
+      "category": "Data and databases",
+      "tags": [
+        "mysql",
+        "mariadb",
+        "explain",
+        "indexes"
+      ]
+    },
+    {
+      "name": "redis-cache-design-review",
+      "source": "./plugins/redis-cache-design-review",
+      "description": "Review source code that uses Redis as a cache: key naming, missing TTLs, invalidation on writes, stampede risk, unbounded keys. Static, offline; no Redis connection. Use when adding Redis caching or chasing stale cached data.",
+      "category": "Data and databases",
+      "tags": [
+        "redis",
+        "caching",
+        "ttl",
+        "invalidation"
+      ]
+    },
+    {
+      "name": "analytics-tracking-plan",
+      "source": "./plugins/analytics-tracking-plan",
+      "description": "Create a product analytics tracking plan (events, properties, naming convention) and audit source code against it: unknown events, naming drift, missing or mistyped properties. Use when defining product analytics events or auditing tracking calls in code.",
+      "category": "Data and databases",
+      "tags": [
+        "analytics",
+        "tracking-plan",
+        "events",
+        "naming"
+      ]
+    },
+    {
+      "name": "finops-savings-plan",
+      "source": "./plugins/finops-savings-plan",
+      "description": "Turn a cloud billing CSV export and a resource inventory file into a prioritized savings plan: rightsizing, reservations, scheduled shutdown, idle resources, with monthly savings estimates. Offline. Use when reducing a cloud bill from a billing export and resource inventory.",
+      "category": "Cloud, FinOps and delivery",
+      "tags": [
+        "finops",
+        "cloud-cost",
+        "savings",
+        "rightsizing"
+      ]
+    },
+    {
+      "name": "iac-cost-impact-review",
+      "source": "./plugins/iac-cost-impact-review",
+      "description": "Estimate the monthly cost impact of a Terraform plan JSON (terraform show -json) using a local price table: added, changed, removed resources and costly items. Offline. Use when a Terraform plan changes resources and its monthly cost impact is needed.",
+      "category": "Cloud, FinOps and delivery",
+      "tags": [
+        "terraform",
+        "cost",
+        "iac",
+        "finops"
+      ]
+    },
+    {
+      "name": "backup-dr-restore-runbook",
+      "source": "./plugins/backup-dr-restore-runbook",
+      "description": "Write and validate backup and disaster recovery runbooks from an inventory file: RPO/RTO per system, restore steps, test cadence, gaps between backup frequency and RPO. Offline. Use when writing a disaster recovery plan or checking backups against RPO and RTO.",
+      "category": "Cloud, FinOps and delivery",
+      "tags": [
+        "backup",
+        "disaster-recovery",
+        "rpo-rto",
+        "runbook"
+      ]
+    },
+    {
+      "name": "well-architected-iac-review",
+      "source": "./plugins/well-architected-iac-review",
+      "description": "Review Terraform and Bicep files against reliability, security and cost pillars: single points of failure, missing backups, public exposure, unencrypted storage, oversized resources. Offline. Use when reviewing Terraform or Bicep architecture before production.",
+      "category": "Cloud, FinOps and delivery",
+      "tags": [
+        "terraform",
+        "bicep",
+        "well-architected",
+        "iac"
+      ]
+    },
+    {
+      "name": "helm-chart-review",
+      "source": "./plugins/helm-chart-review",
+      "description": "Review Helm charts from files or rendered output: values design, template hygiene, resource limits, security context, probes, image tags. Offline; no cluster access. Use when reviewing a Helm chart or its rendered templates.",
+      "category": "Cloud, FinOps and delivery",
+      "tags": [
+        "helm",
+        "kubernetes",
+        "charts",
+        "review"
+      ]
+    },
+    {
+      "name": "gitlab-azure-pipelines-optimizer",
+      "source": "./plugins/gitlab-azure-pipelines-optimizer",
+      "description": "Optimize GitLab CI and Azure Pipelines YAML: add caching, parallel jobs, rules/path filters, interruptible runs and shallow clones. Static review of pipeline files, offline. Use when a GitLab CI or Azure Pipelines run is slow or uses too many CI minutes.",
+      "category": "Cloud, FinOps and delivery",
+      "tags": [
+        "gitlab-ci",
+        "azure-pipelines",
+        "ci",
+        "caching"
+      ]
+    },
+    {
+      "name": "dotnet-framework-to-net8-migration",
+      "source": "./plugins/dotnet-framework-to-net8-migration",
+      "description": "Plan a .NET Framework 4.x to .NET 8 migration project by project: dependency order, package compatibility, API blockers and test gates. Reads csproj, packages.config and sources. Use when planning a .NET Framework 4.x solution's move to .NET 8.",
+      "category": "Languages and frameworks",
+      "tags": [
+        "dotnet",
+        "migration",
+        "net8",
+        "legacy"
+      ]
+    },
+    {
+      "name": "solidity-contract-review",
+      "source": "./plugins/solidity-contract-review",
+      "description": "Defensive static review of your own Solidity contracts: reentrancy, access control, unchecked arithmetic and unsafe calls. Reads .sol files only; never deploys or touches a chain. Use when reviewing your own Solidity contracts before a deployment or audit.",
+      "category": "Application security and supply chain",
+      "tags": [
+        "solidity",
+        "smart-contracts",
+        "security",
+        "static-analysis"
+      ]
+    },
+    {
+      "name": "multitenant-saas-isolation-review",
+      "source": "./plugins/multitenant-saas-isolation-review",
+      "description": "Review a Java multi-tenant SaaS for cross-tenant leaks in queries, caches, queues and file paths. Reads Java sources and SQL; reports rule IDs with file and line. Use when checking a multi-tenant Java SaaS for data leaks between tenants.",
+      "category": "Application security and supply chain",
+      "tags": [
+        "multi-tenant",
+        "saas",
+        "java",
+        "isolation"
+      ]
+    },
+    {
+      "name": "webhook-payment-idempotency-review",
+      "source": "./plugins/webhook-payment-idempotency-review",
+      "description": "Review payment webhook receivers and payment calls in Kotlin for signature checks, retries, duplicate events and reconciliation. Reads Kotlin/Java sources; provider-neutral. Use when reviewing payment webhooks or preventing duplicate charges.",
+      "category": "Application security and supply chain",
+      "tags": [
+        "payments",
+        "webhooks",
+        "idempotency",
+        "kotlin"
+      ]
+    },
+    {
+      "name": "strangler-refactor-plan",
+      "source": "./plugins/strangler-refactor-plan",
+      "description": "Break a large legacy refactor into small verifiable steps using the strangler pattern: seams, facades, parallel runs and rollback points. Reads Java sources to rank coupling. Use when planning a large legacy refactor or splitting a giant class.",
+      "category": "Product and engineering management",
+      "tags": [
+        "refactoring",
+        "strangler",
+        "legacy",
+        "java"
+      ]
+    },
+    {
+      "name": "api-breaking-change-policy",
+      "source": "./plugins/api-breaking-change-policy",
+      "description": "Classify API contract changes as breaking, risky or safe and define a deprecation and versioning policy. Reads a change list or OpenAPI snippets; outputs a policy and per-change verdicts. Use when an API contract changes or a deprecation and versioning policy is needed.",
+      "category": "APIs, docs and configuration",
+      "tags": [
+        "api",
+        "breaking-changes",
+        "versioning",
+        "deprecation"
+      ]
+    },
+    {
+      "name": "flaky-test-triage",
+      "source": "./plugins/flaky-test-triage",
+      "description": "Diagnose flaky Java tests by cause: timing, shared state, ordering, randomness, time and I/O. Reads test sources and returns causes with minimal fixes. Does not run tests. Use when a Java test fails intermittently.",
+      "category": "Code quality and testing",
+      "tags": [
+        "flaky-tests",
+        "java",
+        "testing",
+        "triage"
+      ]
+    },
+    {
+      "name": "contract-testing-pact",
+      "source": "./plugins/contract-testing-pact",
+      "description": "Write and review consumer-provider contract tests (Pact style) for Kotlin/Java services: interactions, matchers, provider states and verification. Reads sources and pact JSON files. Use when writing consumer contracts or verifying a provider against them.",
+      "category": "Code quality and testing",
+      "tags": [
+        "pact",
+        "contract-testing",
+        "kotlin",
+        "java"
+      ]
+    },
+    {
+      "name": "risk-based-test-strategy",
+      "source": "./plugins/risk-based-test-strategy",
+      "description": "Build a risk-based test strategy: score modules by impact and likelihood, compare with existing tests and rank what to test first instead of chasing a coverage percentage. Use when deciding what to test first or setting a test strategy.",
+      "category": "Code quality and testing",
+      "tags": [
+        "test-strategy",
+        "risk",
+        "prioritization",
+        "coverage"
+      ]
+    },
+    {
+      "name": "pii-in-logs-review",
+      "source": "./plugins/pii-in-logs-review",
+      "description": "Review C# logging code for personal data and secrets leaking into logs: interpolated values, whole-object logging, headers and exceptions. Never prints the matched value, only file, line and rule. Use when auditing C# logging for personal data or secrets.",
+      "category": "Privacy and compliance",
+      "tags": [
+        "logging",
+        "pii",
+        "csharp",
+        "secrets"
+      ]
+    },
+    {
+      "name": "hallucinated-dependency-check",
+      "source": "./plugins/hallucinated-dependency-check",
+      "description": "Check dependency manifests offline and flag package names that look hallucinated or suspicious before installing. Uses local heuristics and a bundled data file only; makes no network calls. Use when an agent added dependencies or a package name looks unfamiliar.",
+      "category": "Application security and supply chain",
+      "tags": [
+        "dependencies",
+        "hallucination",
+        "supply-chain",
+        "slopsquatting"
+      ]
+    },
+    {
+      "name": "jvm-enterprise-pack",
+      "source": "./plugins/jvm-enterprise-pack",
+      "description": "Orchestrates a full JVM backend review: schema and indexes, tenant isolation, payment webhooks, consumer contracts and an incremental refactor plan. Use for end-to-end review of Spring, Java or Kotlin services.",
+      "category": "Backend and infrastructure",
+      "tags": [
+        "jvm",
+        "orchestrator",
+        "spring",
+        "review"
+      ]
+    },
+    {
+      "name": "ai-compliance-pack",
+      "source": "./plugins/ai-compliance-pack",
+      "description": "Orchestrates AI compliance work: EU AI Act classification, DPIA, AI-BOM and system card, ISO 42001 evidence and team AI usage policy, from one shared system profile. Use before audits or enterprise sales.",
+      "category": "Privacy and compliance",
+      "tags": [
+        "ai-compliance",
+        "orchestrator",
+        "eu-ai-act",
+        "iso-42001"
+      ]
+    },
+    {
+      "name": "mobile-launch-pack",
+      "source": "./plugins/mobile-launch-pack",
+      "description": "Routes mobile app work: reviews Compose, SwiftUI or Flutter code, then runs a store release gate for privacy, permissions and metadata. Use before submitting to App Store or Google Play.",
+      "category": "Mobile and frontend",
+      "tags": [
+        "mobile",
+        "launch",
+        "orchestrator",
+        "store"
+      ]
+    },
+    {
+      "name": "a11y-i18n-pack",
+      "source": "./plugins/a11y-i18n-pack",
+      "description": "Orchestrates frontend release readiness: i18n extraction audit, WCAG 2.2 and European Accessibility Act conformance report, and web performance budget, ordered so fixes do not conflict.",
+      "category": "Mobile and frontend",
+      "tags": [
+        "accessibility",
+        "i18n",
+        "orchestrator",
+        "frontend"
+      ]
+    },
+    {
+      "name": "cloud-finops-iac-pack",
+      "source": "./plugins/cloud-finops-iac-pack",
+      "description": "Orchestrates a cloud cost and infrastructure review: savings plan, IaC cost impact, backup and DR runbook, Well-Architected IaC review and Helm chart review. Use when the user asks for an integral review of cloud spend and infrastructure-as-code together.",
+      "category": "Cloud, FinOps and delivery",
+      "tags": [
+        "finops",
+        "iac",
+        "orchestrator",
+        "cloud"
       ]
     }
   ]

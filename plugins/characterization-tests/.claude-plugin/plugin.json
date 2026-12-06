@@ -1,0 +1,18 @@
+{
+  "name": "characterization-tests",
+  "description": "Create characterization (golden master) tests for legacy Java code before refactoring: find seams, record current behavior, detect nondeterminism and verify it is unchanged. Use before refactoring untested code.",
+  "version": "0.1.0",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/sk015-characterization-tests",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "legacy",
+    "golden-master",
+    "java",
+    "refactoring"
+  ]
+}

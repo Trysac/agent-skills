@@ -1,0 +1,18 @@
+{
+  "name": "api-docs-diataxis",
+  "description": "Structure API docs into Diataxis quadrants (tutorial, how-to, reference, explanation) and check that every example matches the OpenAPI spec or code. File-only, no network. Use when documenting an API or reorganizing existing API docs.",
+  "version": "0.1.0",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/sk054-api-docs-diataxis",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "documentation",
+    "diataxis",
+    "openapi",
+    "api-docs"
+  ]
+}

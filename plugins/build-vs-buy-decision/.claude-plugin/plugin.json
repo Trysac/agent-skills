@@ -1,0 +1,18 @@
+{
+  "name": "build-vs-buy-decision",
+  "description": "Compare build, buy and open-source options with 3-year TCO, risks and exit criteria from an options file, and write a decision memo. Arithmetic is deterministic with stated assumptions. Use when deciding whether to build, buy or adopt open source for a capability.",
+  "version": "0.1.0",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/sk060-build-vs-buy-decision",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "build-vs-buy",
+    "tco",
+    "decision",
+    "open-source"
+  ]
+}

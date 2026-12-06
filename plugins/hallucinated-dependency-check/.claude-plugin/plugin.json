@@ -1,0 +1,18 @@
+{
+  "name": "hallucinated-dependency-check",
+  "description": "Check dependency manifests offline and flag package names that look hallucinated or suspicious before installing. Uses local heuristics and a bundled data file only; makes no network calls. Use when an agent added dependencies or a package name looks unfamiliar.",
+  "version": "0.1.0",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/sk095-hallucinated-dependency-check",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "dependencies",
+    "hallucination",
+    "supply-chain",
+    "slopsquatting"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "property-mutation-testing",
+  "description": "Guide property-based testing (jqwik, rapid, FsCheck) and mutation testing (PIT, Stryker.NET, go-mutesting): derive properties, configure tools and triage surviving mutants. Use to strengthen weak tests.",
+  "version": "0.1.0",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/sk017-property-mutation-testing",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "property-testing",
+    "mutation-testing",
+    "jqwik",
+    "pit"
+  ]
+}

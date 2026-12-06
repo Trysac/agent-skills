@@ -1,7 +1,7 @@
 {
   "name": "k8s-manifest-review",
-  "description": "Review rendered Kubernetes manifests for resources, probes, securityContext, PDB and RBAC; explain each finding and propose a minimal YAML patch. Works on files only, never on a cluster.",
-  "version": "0.1.1",
+  "description": "Review rendered Kubernetes manifests for resources, probes, securityContext, PDB and RBAC; explain each finding and propose a minimal YAML patch. Works on files only, never on a cluster. Use when reviewing Helm or Kustomize output or raw Kubernetes YAML before deploy.",
+  "version": "0.1.2",
   "author": {
     "name": "José Miguel Gómez",
     "url": "https://github.com/Trysac"

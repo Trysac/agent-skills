@@ -1,0 +1,18 @@
+{
+  "name": "android-compose-review",
+  "description": "Review Jetpack Compose code: recomposition, state hoisting, side effects, lifecycle-aware collection, lazy lists and accessibility. Use on .kt composables and ViewModels. Use when reviewing Jetpack Compose composables and ViewModels in .kt files.",
+  "version": "0.1.0",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/sk068-android-compose-review",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "android",
+    "jetpack-compose",
+    "kotlin",
+    "state"
+  ]
+}

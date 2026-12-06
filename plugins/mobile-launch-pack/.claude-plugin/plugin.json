@@ -1,0 +1,18 @@
+{
+  "name": "mobile-launch-pack",
+  "description": "Routes mobile app work: reviews Compose, SwiftUI or Flutter code, then runs a store release gate for privacy, permissions and metadata. Use before submitting to App Store or Google Play.",
+  "version": "0.1.0",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/sk098-mobile-launch-pack",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "mobile",
+    "launch",
+    "orchestrator",
+    "store"
+  ]
+}

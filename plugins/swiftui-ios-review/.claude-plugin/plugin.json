@@ -1,0 +1,18 @@
+{
+  "name": "swiftui-ios-review",
+  "description": "Review SwiftUI/iOS code: property wrappers and state, Swift 6 concurrency (MainActor, Sendable), view body performance and list identity. Use on .swift views and view models.",
+  "version": "0.1.0",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/sk069-swiftui-ios-review",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "swiftui",
+    "ios",
+    "swift6",
+    "concurrency"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "deploy-plan-rollback",
+  "description": "Generate and validate canary or blue/green deployment plans with traffic steps, metric gates, bake times and explicit rollback criteria, including database migration order. File-only.",
+  "version": "0.1.0",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/sk048-deploy-plan-rollback",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "deployment",
+    "canary",
+    "blue-green",
+    "rollback"
+  ]
+}

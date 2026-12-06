@@ -1,7 +1,7 @@
 {
   "name": "skill-supply-guard",
-  "description": "Audit a third-party SKILL.md folder before installing: prompt injection, exfiltration, env reads, network plus local files, obfuscation, dangerous scripts. Returns install/review/reject verdict with line evidence.",
-  "version": "0.1.1",
+  "description": "Audit a third-party SKILL.md folder before installing: prompt injection, exfiltration, env reads, network plus local files, obfuscation, dangerous scripts. Returns install/review/reject verdict with line evidence. Use when installing a third-party skill or reviewing a downloaded skill folder.",
+  "version": "0.1.2",
   "author": {
     "name": "José Miguel Gómez",
     "url": "https://github.com/Trysac"

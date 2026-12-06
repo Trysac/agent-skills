@@ -1,6 +1,8 @@
 ---
 name: k8s-manifest-review
-description: "Review rendered Kubernetes manifests for resources, probes, securityContext, PDB and RBAC; explain each finding and propose a minimal YAML patch. Works on files only, never on a cluster."
+description: "Review rendered Kubernetes manifests for resources, probes, securityContext, PDB and RBAC; explain each finding and propose a minimal YAML patch. Works on files only, never on a cluster. Use when reviewing Helm or Kustomize output or raw Kubernetes YAML before deploy."
+metadata:
+  version: "1.0.0"
 ---
 
 # Kubernetes manifest review
@@ -14,6 +16,14 @@ Work on files only. Never connect to a cluster, never run `kubectl apply`.
 - A manifest has no `resources`, no probes, a `:latest` image or a loose `securityContext`.
 - A Role or ClusterRole uses `*` for verbs or resources.
 - A Deployment runs more than one replica and the repo has no PodDisruptionBudget.
+
+## When NOT to use
+
+- Reviewing a Helm chart's templates and values before rendering: use helm-chart-review.
+- Live cluster state or drift: the review reads rendered files only; use kubectl or a cluster scanner.
+- Secrets embedded in manifests or values: use iac-secrets-review.
+- Rollout strategy and rollback criteria: use deploy-plan-rollback.
+- Container image hardening: use dockerfile-hardening.
 
 ## Flow
 
@@ -58,4 +68,4 @@ End with a one-line summary: counts by severity and what was left for the owner 
 
 - Static review only: it cannot know the real probe endpoints, resource sizes or which pods a PDB should protect. Patches use placeholders; say so.
 - Admission controllers, Pod Security labels and policy engines may enforce more than the manifest shows.
-- The full tool with all rules, `fix --suggest` patches and exceptions is the `k8srev` CLI and the pro package.
+- The full tool with all rules, `fix --suggest` patches and exceptions is the `k8srev` CLI.

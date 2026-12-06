@@ -1,0 +1,18 @@
+{
+  "name": "dpia-privacy-by-design",
+  "description": "Draft a data protection impact assessment (GDPR, Peru Law 29733) from a processing description: purpose, lawful basis, risks, measures, residual risk. Not legal advice; rules carry a verification date. Use when a data flow needs a DPIA or a privacy-by-design write-up.",
+  "version": "0.1.0",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/sk053-dpia-privacy-by-design",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "dpia",
+    "gdpr",
+    "privacy",
+    "peru-law-29733"
+  ]
+}

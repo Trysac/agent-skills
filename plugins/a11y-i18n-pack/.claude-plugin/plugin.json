@@ -1,0 +1,18 @@
+{
+  "name": "a11y-i18n-pack",
+  "description": "Orchestrates frontend release readiness: i18n extraction audit, WCAG 2.2 and European Accessibility Act conformance report, and web performance budget, ordered so fixes do not conflict.",
+  "version": "0.1.0",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/sk099-a11y-i18n-pack",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "accessibility",
+    "i18n",
+    "orchestrator",
+    "frontend"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "mobile-store-release-gate",
+  "description": "Pre-submission gate for App Store and Google Play: privacy manifest, permission strings, manifest flags, listing metadata limits and policy checklist. Not legal advice. Use before submitting a build.",
+  "version": "0.1.0",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/sk070-mobile-store-release-gate",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "app-store",
+    "google-play",
+    "release",
+    "privacy"
+  ]
+}

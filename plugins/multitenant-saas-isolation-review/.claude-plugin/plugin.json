@@ -1,0 +1,18 @@
+{
+  "name": "multitenant-saas-isolation-review",
+  "description": "Review a Java multi-tenant SaaS for cross-tenant leaks in queries, caches, queues and file paths. Reads Java sources and SQL; reports rule IDs with file and line. Use when checking a multi-tenant Java SaaS for data leaks between tenants.",
+  "version": "0.1.0",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/sk087-multitenant-saas-isolation-review",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "multi-tenant",
+    "saas",
+    "java",
+    "isolation"
+  ]
+}

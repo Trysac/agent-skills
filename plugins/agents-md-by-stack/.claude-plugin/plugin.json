@@ -1,0 +1,18 @@
+{
+  "name": "agents-md-by-stack",
+  "description": "Generate a minimal, verified AGENTS.md for Go, Rust, JVM or .NET repos by reading the project: real build, test and lint commands, no generic filler. Use when creating or auditing agent context files.",
+  "version": "0.1.0",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/sk024-agents-md-by-stack",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "agents-md",
+    "context",
+    "go",
+    "jvm"
+  ]
+}

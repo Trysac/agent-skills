@@ -1,0 +1,18 @@
+{
+  "name": "iac-cost-impact-review",
+  "description": "Estimate the monthly cost impact of a Terraform plan JSON (terraform show -json) using a local price table: added, changed, removed resources and costly items. Offline. Use when a Terraform plan changes resources and its monthly cost impact is needed.",
+  "version": "0.1.0",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/sk080-iac-cost-impact-review",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "terraform",
+    "cost",
+    "iac",
+    "finops"
+  ]
+}

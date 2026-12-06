@@ -1,0 +1,18 @@
+{
+  "name": "oauth-oidc-review",
+  "description": "Review OAuth2/OIDC implementations in code and config: PKCE, state/nonce, JWT validation, redirect URI matching, token storage and scopes. Provider-neutral; works on files only.",
+  "version": "0.1.0",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/sk041-oauth-oidc-review",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "oauth",
+    "oidc",
+    "jwt",
+    "pkce"
+  ]
+}

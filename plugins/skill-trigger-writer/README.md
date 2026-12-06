@@ -2,7 +2,7 @@
 
 Write and test skill descriptions that actually trigger: draft the frontmatter description, build positive and negative activation cases, and score them. Use when a skill is not invoked or before publishing.
 
-This plugin packages one Claude Code skill, `skill-trigger-writer`, with its reference notes and bundled helper scripts. It is a "lite" edition: the checks it performs are the ones listed below and in the skill's `references/` folder, nothing more. Version 0.1.1, by José Miguel Gómez.
+This plugin packages one Claude Code skill, `skill-trigger-writer`, with its reference notes and bundled helper scripts. It is a "lite" edition: the checks it performs are the ones listed below and in the skill's `references/` folder, nothing more. Version 0.1.2, by José Miguel Gómez.
 
 ## What it does
 

@@ -1,0 +1,18 @@
+{
+  "name": "jvm-enterprise-pack",
+  "description": "Orchestrates a full JVM backend review: schema and indexes, tenant isolation, payment webhooks, consumer contracts and an incremental refactor plan. Use for end-to-end review of Spring, Java or Kotlin services.",
+  "version": "0.1.0",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/sk096-jvm-enterprise-pack",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "jvm",
+    "orchestrator",
+    "spring",
+    "review"
+  ]
+}

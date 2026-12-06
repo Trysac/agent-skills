@@ -1,0 +1,18 @@
+{
+  "name": "dbt-sql-model-review",
+  "description": "Review dbt projects from files: layering, missing tests and docs, incremental config, SELECT *, costly joins. Offline static check of models and schema.yml. Use when reviewing dbt models or schema.yml before a merge.",
+  "version": "0.1.0",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/sk075-dbt-sql-model-review",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "dbt",
+    "sql",
+    "analytics-engineering",
+    "models"
+  ]
+}

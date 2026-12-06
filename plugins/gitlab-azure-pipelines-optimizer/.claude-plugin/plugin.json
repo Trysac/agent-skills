@@ -1,0 +1,18 @@
+{
+  "name": "gitlab-azure-pipelines-optimizer",
+  "description": "Optimize GitLab CI and Azure Pipelines YAML: add caching, parallel jobs, rules/path filters, interruptible runs and shallow clones. Static review of pipeline files, offline. Use when a GitLab CI or Azure Pipelines run is slow or uses too many CI minutes.",
+  "version": "0.1.0",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/sk084-gitlab-azure-pipelines-optimizer",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "gitlab-ci",
+    "azure-pipelines",
+    "ci",
+    "caching"
+  ]
+}

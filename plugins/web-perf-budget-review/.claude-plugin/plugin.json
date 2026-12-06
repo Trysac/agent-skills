@@ -1,0 +1,18 @@
+{
+  "name": "web-perf-budget-review",
+  "description": "Review web performance from an exported Lighthouse JSON and page HTML: page weight, images, fonts, render-blocking resources, LCP candidates, and propose a performance budget. Use when a page loads slowly or a performance budget is needed from a Lighthouse report.",
+  "version": "0.1.0",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/sk072-web-perf-budget-review",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "performance",
+    "lighthouse",
+    "web-vitals",
+    "budget"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "technical-due-diligence",
+  "description": "Run an offline technical due diligence on a local repo: debt hotspots, dependency and test health, bus factor from git history, and a continuity cost range with stated assumptions. Use when inheriting or acquiring a codebase and its technical risk must be assessed.",
+  "version": "0.1.0",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/sk059-technical-due-diligence",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "due-diligence",
+    "tech-debt",
+    "bus-factor",
+    "risk"
+  ]
+}

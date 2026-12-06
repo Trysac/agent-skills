@@ -1,0 +1,18 @@
+{
+  "name": "dotnet-framework-to-net8-migration",
+  "description": "Plan a .NET Framework 4.x to .NET 8 migration project by project: dependency order, package compatibility, API blockers and test gates. Reads csproj, packages.config and sources. Use when planning a .NET Framework 4.x solution's move to .NET 8.",
+  "version": "0.1.0",
+  "author": {
+    "name": "José Miguel Gómez",
+    "url": "https://github.com/Trysac"
+  },
+  "homepage": "https://github.com/Trysac/sk085-dotnet-framework-to-net8-migration",
+  "repository": "https://github.com/Trysac/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "dotnet",
+    "migration",
+    "net8",
+    "legacy"
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "name": "skill-context-budget",
   "description": "Measure per-turn token cost of installed skills, CLAUDE.md/AGENTS.md and MCP tool definitions, then rank what to trim. Use when context fills fast, before installing many skills, or when auditing context overhead.",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "author": {
     "name": "José Miguel Gómez",
     "url": "https://github.com/Trysac"
