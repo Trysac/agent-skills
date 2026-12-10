@@ -15,7 +15,7 @@ Name-based whole-program review of Python source. Claude reads the files and sea
 
 ## Procedure
 
-1. Pick the paths to review (a package directory or `.py` files). Scan tests together with the source so test-only usage counts as a reference. Skip `.venv`, `.git`, `__pycache__`. State clearly what was not covered if the tree is very large.
+1. Pick the paths to review (a package directory or `.py` files). Scan tests together with the source so test-only usage counts as a reference. Skip virtual environments, `.git`, `__pycache__`. State clearly what was not covered if the tree is very large.
 2. Collect definitions with Glob and Grep (`^def `, `^class `, `    def `, module-level assignments `^[A-Za-z_][A-Za-z0-9_]* *=`, `^import `, `^from .* import `). Read files that look suspicious in full.
 3. For each definition decide, with the rules in [references/rules.md](references/rules.md):
    - `unused_import` (confidence 90): the imported name is never loaded elsewhere in the same file and is not in that module's `__all__`.

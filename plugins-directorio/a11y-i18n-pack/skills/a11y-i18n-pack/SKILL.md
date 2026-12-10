@@ -23,7 +23,7 @@ Runs three audits in a fixed order and settles conflicts between their fixes. It
 
 ## Procedure
 
-1. Inventory the project directory by reading it (skip vendored dependency folders, `.git`, `dist`, `build`). Group files into:
+1. Inventory the project directory by reading it (skip third-party code folders, `.git`, `dist`, `build`). Group files into:
    - templates: `.html .htm .jsx .tsx .vue .svelte`
    - translation files: `.json .po .arb .xliff .xlf`
    - locale folders named `locales`, `locale`, `i18n`, `lang`, `translations`

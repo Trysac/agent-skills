@@ -23,7 +23,7 @@ Offline review of dependency manifests before `install`. Claude reads manifests 
 
 ## Procedure
 
-1. Find the manifests: `package.json`, `requirements*.txt`, `Cargo.toml` (skip vendored dependency folders).
+1. Find the manifests: `package.json`, `requirements*.txt`, `Cargo.toml` (skip third-party code folders).
 2. Extract dependency names with their line numbers:
    - package.json: keys inside `dependencies`, `devDependencies`, `optionalDependencies`, `peerDependencies` (one dependency per line).
    - requirements: each non-comment line; the name ends at the first of space, `=`, `<`, `>`, `!`, `~`, `;`, `[`, `@`; skip lines starting with `-`.

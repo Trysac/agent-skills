@@ -26,7 +26,7 @@ Trim the always-loaded part first: it is paid on every turn whether or not it is
 ## Procedure
 
 1. Locate the roots: `~/.claude/skills`, `.claude/skills`, `.agents/skills`, CLAUDE.md, AGENTS.md. Ask the user for any path you cannot see. If the user has MCP servers, ask them to save the `tools/list` result as JSON by hand (never connect to a server yourself).
-2. Find every `SKILL.md`, `CLAUDE.md` and `AGENTS.md` under the roots (Glob; skip `.git` and vendored dependency folders) and get each file's size in bytes (a file listing, or `wc -c` if the user allows shell use).
+2. Find every `SKILL.md`, `CLAUDE.md` and `AGENTS.md` under the roots (Glob; skip `.git` and third-party code folders) and get each file's size in bytes (a file listing, or `wc -c` if the user allows shell use).
 3. Count with the rules in [references/rules.md](references/rules.md): tokens = ceil(bytes / 4). For a skill, always-loaded cost = bytes of the `name` and `description` frontmatter fields (including continuation lines); on-demand cost = the rest of the file (plus `references/*.md` if you want the full triggered cost). CLAUDE.md and AGENTS.md count in full as always loaded. If frontmatter cannot be read, count the whole file as on demand and ask the user to fix it.
 4. Show a ranking, biggest first, one line per file: `tokens | always | on demand | kind | path`, then `TOTAL N tokens (always A, on demand D), F files`. Show the ten biggest consumers with their share of the total.
 5. Apply the thresholds below (R01 to R05) and propose trims ordered by estimated saving per effort ([references/trim-playbook.md](references/trim-playbook.md)).

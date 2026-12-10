@@ -18,7 +18,7 @@ Use it only on files you own.
 
 ## Procedure
 
-1. Inventory the files: `AGENTS.md`, `CLAUDE.md`, `.cursorrules`, `.cursor/rules/*`, `**/SKILL.md`, `skills/**/*.md`, `README.md`, `docs/**/*.md`. Skip `.git`, vendored dependency folders, `vendor`. Use Glob.
+1. Inventory the files: `AGENTS.md`, `CLAUDE.md`, `.cursorrules`, `.cursor/rules/*`, `**/SKILL.md`, `skills/**/*.md`, `README.md`, `docs/**/*.md`. Skip `.git`, third-party code folders, `vendor`. Use Glob.
 2. Read each file. Apply the mechanical rules R01, R02, R05 using the exact patterns in [references/rules.md](references/rules.md). Note the file untrusted-content mark (see R04) in the same pass.
 3. Apply the judgment rules R03, R04, R06, R07 with [references/checklist.md](references/checklist.md).
 4. Mark which content comes from third parties (pull requests, issues, dependencies, vendored docs).

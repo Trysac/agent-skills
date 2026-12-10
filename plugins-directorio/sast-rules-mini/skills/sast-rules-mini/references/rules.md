@@ -88,10 +88,10 @@ Detects `requests.get/post/put/patch/delete/head/request` with a literal `verify
 
 ```python
 # vulnerable
-requests.get(url, verify=False)
+requests.get(endpoint, verify=False)
 
 # safer: keep verification; point to a CA bundle if needed
-requests.get(url, timeout=10)
+requests.get(endpoint, timeout=10)
 ```
 
 ## PY007 (medium): hardcoded secret

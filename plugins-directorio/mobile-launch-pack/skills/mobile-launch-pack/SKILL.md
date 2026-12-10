@@ -22,7 +22,7 @@ Routes mobile app work: a platform code review, then the store release gate. It 
 
 ## Procedure
 
-1. Detect platforms from project files (skip `.git`, `build`, `Pods`, `.build`, `DerivedData`, vendored dependency folders):
+1. Detect platforms from project files (skip `.git`, `build`, `Pods`, `.build`, `DerivedData`, third-party code folders):
    - flutter: a `pubspec.yaml` that contains `sdk: flutter`. A Flutter project keeps `android/` and `ios/` folders; review it as flutter only.
    - android (non-Flutter): an `AndroidManifest.xml`, or a `build.gradle(.kts)` applying `com.android.application` or `com.android.library`.
    - ios (non-Flutter): an `.xcodeproj` or `.xcworkspace` folder, or a `.swift` file starting with `import SwiftUI`.

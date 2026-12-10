@@ -23,7 +23,7 @@ Inventory models, datasets and providers from repo files and write an auditable 
 
 ## Procedure
 
-1. Search the files the user points at (skip `.git`, vendored dependency folders, `.env*` and `aibom.yaml`; read `.py .js .ts .json .md .yaml .yml .txt`) for model identifiers matching `gpt-<digit>...`, `claude-...`, `gemini-...`, `mistral-...` (case-insensitive).
+1. Search the files the user points at (skip `.git`, third-party code folders, `.env*` and `aibom.yaml`; read `.py .js .ts .json .md .yaml .yml .txt`) for model identifiers matching `gpt-<digit>...`, `claude-...`, `gemini-...`, `mistral-...` (case-insensitive).
 2. SK056-R01: a model identifier is unversioned when it contains neither an 8-digit date (`20250101`), an ISO date (`2025-01-01`) nor a trailing `v<number>`. Report `file:line: SK056-R01 model X has no version`.
 3. SK056-R03: every Python `load_dataset(` call is a dataset; report it as having no recorded license until the user supplies one.
 4. Ask the user for what files do not reveal: licenses, versions, training data, provider data region, owner.

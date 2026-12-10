@@ -32,6 +32,6 @@ Decorated functions and methods are exempt by default; if the user asks, report 
 
 ## Limits
 
-- Skip the directories `.venv`, `.git`, `__pycache__`. For very large trees (thousands of files) or files over about 1 MB, say what was not covered instead of guessing.
+- Skip the directories virtual environments, `.git`, `__pycache__`. For very large trees (thousands of files) or files over about 1 MB, say what was not covered instead of guessing.
 - Per-file problems (syntax errors, undecodable or oversized files) are listed as skipped, not guessed at.
 - Sort findings by module, then line, then name. Module names are paths relative to the scanned directory, or the file name for a single file.

@@ -25,7 +25,7 @@ Create a product analytics tracking plan and audit source code against it. Claud
 
 1. Agree the convention with the user: lowercase snake_case `object_action` (see [references/convention.md](references/convention.md)).
 2. Write `tracking-plan.yaml` from the template below (events at two-space indentation).
-3. Read the code (`.ts .tsx .js .jsx .py .rb .go .ex .exs .java .kt .php`; skip vendored dependency folders, `_build`, `deps`, `vendor`, `.git`). Find every call of the form `track("name"...)` or `capture("name"...)` whose first argument is a string literal.
+3. Read the code (`.ts .tsx .js .jsx .py .rb .go .ex .exs .java .kt .php`; skip third-party code folders, `_build`, `deps`, `vendor`, `.git`). Find every call of the form `track("name"...)` or `capture("name"...)` whose first argument is a string literal.
 4. For each event name apply:
    - SK078-R01: the name is absent from the plan's `events` list. Report `file:line: SK078-R01 event X is not in the tracking plan`.
    - SK078-R02: the name does not match `^[a-z][a-z0-9]*(_[a-z0-9]+)+$` (two or more lowercase segments joined by underscores). Report `file:line: SK078-R02 event X does not follow the object_action convention`.

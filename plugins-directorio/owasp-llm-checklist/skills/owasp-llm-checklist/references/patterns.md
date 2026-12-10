@@ -30,7 +30,7 @@ Apply these ten patterns line by line to `*.py`, `*.ts` and `*.js` files (Grep w
 | P09 | `\bauto_approve\s*[=:]\s*(?:True\|true)\b` or a flag whose name contains `dangerous` set to true (not names containing `deserialization`) |
 | P10 | `\ballow_dangerous_deserialization\s*[=:]\s*(?:True\|true)\b` |
 
-Skip `.git`, vendored dependency folders, `.venv`, `dist`, `build` and symlinks. A line ending with `# owasp-llm: ignore P01` (a reviewed false positive) is not reported for that rule. In the table the pipe character is escaped (`\|`) only for Markdown; in Grep it is a plain alternation `|`.
+Skip `.git`, third-party code folders, virtual environments, `dist`, `build` and symlinks. A line ending with `# owasp-llm: ignore P01` (a reviewed false positive) is not reported for that rule. In the table the pipe character is escaped (`\|`) only for Markdown; in Grep it is a plain alternation `|`.
 
 ## How to triage and fix
 

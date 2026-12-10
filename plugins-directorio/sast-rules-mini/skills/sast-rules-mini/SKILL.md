@@ -16,7 +16,7 @@ It covers Python only and does not follow data flow across functions or files. F
 
 ## Procedure
 
-1. List the `*.py` files in scope (Glob). Skip `.git`, `.venv`, `venv`, vendored dependency folders and symlinked directories. Files over about 1 MiB, non-UTF-8 files and files with syntax errors are reported as PY000 and not analysed.
+1. List the `*.py` files in scope (Glob). Skip `.git`, virtual environments, third-party code folders and symlinked directories. Files over about 1 MiB, non-UTF-8 files and files with syntax errors are reported as PY000 and not analysed.
 2. For each rule, search with Grep for the candidate expressions below, then read the lines around each hit (and the file's `import` lines, to resolve aliases).
 3. Decide per hit using [references/rules.md](references/rules.md) (exact detection conditions, vulnerable and safe examples).
 4. A line carrying `# nosast: PY00X` (or `# nosast` for every rule) is a reviewed suppression: do not report that rule on that line, but mention suppressions you honored.
