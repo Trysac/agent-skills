@@ -35,7 +35,7 @@ anywhere are rejected.
 
 - `int`: optional sign and decimal digits that fit in 64 bits.
 - `bool`: exactly `true`, `false`, `1` or `0`.
-- `url`: has a scheme and a host (`https://example.test/path`); no spaces or control characters.
+- `url`: has a scheme and a host (a scheme, then `://`, then a host and an optional path); no spaces or control characters.
 - `duration`: Go duration syntax such as `30s`, `1h30m`, `250ms`, `1.5s`, or `0`; units `ns`,
   `us`, `ms`, `s`, `m`, `h`.
 - `enum`: exactly one of `values`, case-sensitive.

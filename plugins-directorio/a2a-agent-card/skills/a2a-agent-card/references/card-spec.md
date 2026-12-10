@@ -9,7 +9,7 @@ A JSON object using the same camelCase names as the card. Required: `name`, `des
   "description": "Finds documents and code",
   "version": "1.0.0",
   "interfaces": [
-    {"url": "https://agent.example.com/a2a", "protocolBinding": "JSONRPC", "protocolVersion": "1.0"}
+    {"url": "<agent endpoint URL>", "protocolBinding": "JSONRPC", "protocolVersion": "1.0"}
   ],
   "skills": [
     {"id": "search", "name": "Search", "description": "Search docs", "tags": ["docs", "kb"]}
@@ -17,7 +17,7 @@ A JSON object using the same camelCase names as the card. Required: `name`, `des
   "capabilities": {"streaming": true},
   "defaultInputModes": ["text/plain"],
   "defaultOutputModes": ["text/plain"],
-  "provider": {"organization": "Example Org", "url": "https://example.com"}
+  "provider": {"organization": "Example Org", "url": "<provider website URL>"}
 }
 ```
 

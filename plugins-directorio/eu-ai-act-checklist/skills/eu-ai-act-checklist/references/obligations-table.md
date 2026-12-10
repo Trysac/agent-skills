@@ -57,5 +57,5 @@ amendment may move them.
   Art. 50(2) by 2026-12-02.
 - Art. 6(3): an Annex III system that performs profiling of natural persons is always high-risk.
 
-Official texts: https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng and
-https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng
+Official texts: Regulation (EU) 2024/1689 and Regulation (EU) 2026/1744, as published in the
+Official Journal of the European Union.
