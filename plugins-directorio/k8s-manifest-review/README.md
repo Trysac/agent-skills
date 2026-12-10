@@ -13,7 +13,7 @@ This plugin packages one Claude skill, `k8s-manifest-review`, as a set of instru
 
 ## How to use
 
-Install the plugin, then ask Claude in plain language. Claude loads the skill when the request matches its description. Example prompts:
+Ask Claude in plain language. Claude loads the skill when the request matches its description. Example prompts:
 
 - "Review deployment.yaml for security and reliability gaps."
 - "Harden this Deployment: no limits, :latest image."
@@ -29,16 +29,6 @@ You can also invoke it directly as `/k8s-manifest-review:k8s-manifest-review`. T
 - Writes nothing unless you ask for it (for example, saving a corrected file or a report to a path you choose).
 - No hooks, no MCP servers and no background processes.
 
-## Install
-
-From the Claude plugin directory:
-
-```
-/plugin install k8s-manifest-review
-```
-
-A version of this plugin with a deterministic Python checker is available in the full marketplace: https://github.com/Trysac/agent-skills
-
 ## License
 
-License: MIT (see plugin.json). The full text is in the `LICENSE` file in this folder.
+License: MIT. The full text is in the `LICENSE` file in this folder.

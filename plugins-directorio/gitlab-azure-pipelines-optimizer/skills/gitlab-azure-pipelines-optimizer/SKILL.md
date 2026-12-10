@@ -36,4 +36,3 @@ Output format: `file:line: RULE message`.
 
 Qualitative savings only; measure real runs.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

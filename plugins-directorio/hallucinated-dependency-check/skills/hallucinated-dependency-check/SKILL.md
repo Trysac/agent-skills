@@ -1,6 +1,6 @@
 ---
 name: hallucinated-dependency-check
-description: "Check dependency manifests and flag package names that look hallucinated or suspicious before installing, using written heuristics only. Use when an agent added dependencies or a package name looks unfamiliar."
+description: "Check dependency manifests and flag package names that look hallucinated or suspicious before adding them, using written heuristics only. Use when an agent added dependencies or a package name looks unfamiliar."
 ---
 
 # Hallucinated dependency check
@@ -23,7 +23,7 @@ Offline review of dependency manifests before `install`. Claude reads manifests 
 
 ## Procedure
 
-1. Find the manifests: `package.json`, `requirements*.txt`, `Cargo.toml` (skip `node_modules`).
+1. Find the manifests: `package.json`, `requirements*.txt`, `Cargo.toml` (skip vendored dependency folders).
 2. Extract dependency names with their line numbers:
    - package.json: keys inside `dependencies`, `devDependencies`, `optionalDependencies`, `peerDependencies` (one dependency per line).
    - requirements: each non-comment line; the name ends at the first of space, `=`, `<`, `>`, `!`, `~`, `;`, `[`, `@`; skip lines starting with `-`.
@@ -38,4 +38,3 @@ Offline review of dependency manifests before `install`. Claude reads manifests 
 
 Short known list and two rules only; names outside the list are not automatically suspicious. Suggest searching the registry yourself and checking the publisher.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

@@ -35,4 +35,3 @@ Audit remote-call resilience in .NET, Java/Kotlin and Go: timeouts, retries with
 
 File-level heuristics: a timeout configured in another file is not seen.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

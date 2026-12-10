@@ -37,4 +37,3 @@ Compute gross margin, LTV, CAC payback and plan structure for a technical produc
 
 No market research, competitor prices, taxes or accounting. Use only on your own product data.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

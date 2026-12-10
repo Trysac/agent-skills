@@ -50,4 +50,3 @@ Failure rate: 1 failed of 5 deploys = 1 / 5 = 20% (low band, above 15%).
 
 Report teams, never individuals. Small samples and a single team limit the conclusions.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

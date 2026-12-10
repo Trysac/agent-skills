@@ -56,4 +56,3 @@ Routes an end-to-end review of a JVM backend to five component skills and merges
 
 Executive summary (top 3 risks); Scope and omissions; Findings table (id, source skill, severity, effort, evidence file:line); Dependency map between findings; Plan by waves (quick, structural); Recommended contract tests; Assumptions and limits.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

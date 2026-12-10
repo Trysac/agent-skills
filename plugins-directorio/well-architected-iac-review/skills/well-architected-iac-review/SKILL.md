@@ -30,4 +30,3 @@ Review Terraform and Bicep files you own against reliability, security and cost 
 5. Write a Markdown report with a score per pillar: 100 minus 20 per error, 10 per warning (floor at 0). Show the arithmetic: for example 1 error and 2 warnings give 100 - 20 - 20 = 60.
 6. Report findings as `file:line: RULE message`. Findings are prompts to look, not verdicts.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

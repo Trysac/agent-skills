@@ -34,4 +34,3 @@ Turn a cloud billing export and a resource inventory into a prioritized savings 
 
 Cost and utilization averages hide peaks; confirm with owners before any change.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

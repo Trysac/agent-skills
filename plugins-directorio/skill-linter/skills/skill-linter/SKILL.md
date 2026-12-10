@@ -25,4 +25,3 @@ S000 unreadable file (not a regular UTF-8 file, over 1 MiB, or a symlink); S001 
 - Only inline Markdown links are checked, not reference-style links; links with a scheme, starting with `#` or `/`, are ignored; fenced code blocks and inline code are skipped; query strings and fragments are stripped before checking a file.
 - Rules checked against the Agent Skills format on 2026-11-05.
 
-A version with a deterministic Python checker is available in the full marketplace: https://github.com/Trysac/agent-skills

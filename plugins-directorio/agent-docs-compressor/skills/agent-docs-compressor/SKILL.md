@@ -40,4 +40,3 @@ Use `RESULT clean` when R01 and R03 find nothing.
 
 Reading-based detection. Near duplicates (R02), filler (R04), changed code (R05) and lost instructions (R06) depend on Claude's judgment and the inventory; a clean result does not mean the file is minimal. Never apply a rewrite without approval.
 
-A version with a deterministic Python checker is available in the full marketplace: https://github.com/Trysac/agent-skills

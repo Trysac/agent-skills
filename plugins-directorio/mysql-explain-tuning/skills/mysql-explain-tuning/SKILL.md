@@ -38,4 +38,3 @@ Interpret exported MySQL or MariaDB EXPLAIN output (tabular or `FORMAT=JSON`) an
 
 Rules R04 to R06 (for example join order and key length) are judgement calls from the reading guide.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

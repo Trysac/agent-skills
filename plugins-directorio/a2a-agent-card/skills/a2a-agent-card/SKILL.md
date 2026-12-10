@@ -53,4 +53,3 @@ Warnings: `unknown_field`, `unknown_binding`. Errors mean the card is invalid; w
 - The contents of `securitySchemes`, `securityRequirements` and `signatures` are checked only for
   being an object or a list.
 
-A version with a deterministic Python checker is available in the full marketplace: https://github.com/Trysac/agent-skills

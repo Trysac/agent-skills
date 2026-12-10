@@ -35,4 +35,3 @@ Review messaging code and configuration for the transactional outbox, idempotent
 
 File-level pattern matching; a write and a send in different classes are not paired.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

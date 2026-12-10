@@ -28,4 +28,3 @@ Combine SARIF 2.1.0 files from different scanners into one log, and compare a sc
 - Results without a resolvable rule id are reported as invalid.
 - Producing a merged JSON file by hand is reliable only for small and medium logs; for large logs, give the summary counts and the rules, and recommend a deterministic tool.
 
-A version with a deterministic Python checker is available in the full marketplace: https://github.com/Trysac/agent-skills

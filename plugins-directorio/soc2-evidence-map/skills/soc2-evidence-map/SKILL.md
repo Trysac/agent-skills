@@ -35,4 +35,3 @@ Map SOC 2 trust criteria to evidence found in a repository, IaC and CI configura
 
 Heuristics only. Commented lines do not count as evidence. Settings made in a cloud console are invisible. Stale criteria data (R07) needs a manual re-check against the current criteria.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

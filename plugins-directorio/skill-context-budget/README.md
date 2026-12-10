@@ -1,6 +1,6 @@
 # skill-context-budget
 
-Estimate the per-turn token cost of installed skills, CLAUDE.md/AGENTS.md and MCP tool definitions from file sizes, then rank what to trim. Claude measures by listing and reading files. Use when context fills fast, before installing many skills, or when auditing context overhead.
+Estimate the per-turn token cost of the skills in use, CLAUDE.md/AGENTS.md and MCP tool definitions from file sizes, then rank what to trim. Claude measures by listing and reading files. Use when context fills fast, before installing many skills, or when auditing context overhead.
 
 This plugin packages one Claude skill, `skill-context-budget`, as a set of instructions and reference notes. Claude performs the work by reading the files you point it at and applying the written rules; there is no bundled program. Version 0.1.1, by José Miguel Gómez.
 
@@ -13,9 +13,9 @@ This plugin packages one Claude skill, `skill-context-budget`, as a set of instr
 
 ## How to use
 
-Install the plugin, then ask Claude in plain language. Claude loads the skill when the request matches its description. Example prompts:
+Ask Claude in plain language. Claude loads the skill when the request matches its description. Example prompts:
 
-- "How many tokens do my installed skills cost per turn?"
+- "How many tokens do my skills cost per turn?"
 - "My context fills very fast, what should I cut first?"
 - "Audit my CLAUDE.md and AGENTS.md by cost."
 
@@ -29,16 +29,6 @@ You can also invoke it directly as `/skill-context-budget:skill-context-budget`.
 - Writes nothing unless you ask for it (for example, saving a corrected file or a report to a path you choose).
 - No hooks, no MCP servers and no background processes.
 
-## Install
-
-From the Claude plugin directory:
-
-```
-/plugin install skill-context-budget
-```
-
-A version of this plugin with a deterministic Python checker is available in the full marketplace: https://github.com/Trysac/agent-skills
-
 ## License
 
-License: MIT (see plugin.json). The full text is in the `LICENSE` file in this folder.
+License: MIT. The full text is in the `LICENSE` file in this folder.

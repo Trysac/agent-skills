@@ -1,6 +1,6 @@
 ---
 name: skill-supply-guard
-description: "Audit a third-party skill folder before installing it: instruction overrides, hidden text, credential reads, network plus local reads, obfuscation, download-and-execute, writes outside the project and wide tool permissions. Claude reads the files and gives an install, review or reject verdict with evidence lines. Use before copying any downloaded skill into a skills folder."
+description: "Audit a third-party skill folder before adding it: instruction overrides, hidden text, credential reads, network plus local reads, obfuscation, download-and-execute, writes outside the project and wide tool permissions. Claude reads the files and gives an install, review or reject verdict with evidence lines. Use before copying any downloaded skill into a skills folder."
 ---
 
 # Skill Supply Guard
@@ -9,7 +9,7 @@ Check a skill you did not write before it goes into your skills folder. Claude r
 
 ## When to use
 
-- "Is this skill safe to install?"
+- "Is this skill safe to add?"
 - "Audit this skill folder I downloaded."
 - Before copying any third-party skill into `~/.claude/skills` or `.claude/skills`.
 
@@ -40,4 +40,3 @@ R01 instruction override text, R02 hidden comments or zero-width characters, R03
 
 Pattern matching can miss novel tricks and can flag harmless text. A clean result is not proof of safety.
 
-A version with a deterministic Python checker is available in the full marketplace: https://github.com/Trysac/agent-skills

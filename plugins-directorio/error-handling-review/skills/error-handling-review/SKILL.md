@@ -50,4 +50,3 @@ Review Go, Rust and Kotlin source files to eliminate swallowed errors, broken er
 
 Line-based matching can miss multi-line constructs and can flag intentional decisions; check each finding in context. This review does not run tests or compile the code.
 
-A version with a deterministic Python checker is available in the full marketplace: https://github.com/Trysac/agent-skills

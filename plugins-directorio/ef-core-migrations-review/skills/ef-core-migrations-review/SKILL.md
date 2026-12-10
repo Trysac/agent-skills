@@ -38,4 +38,3 @@ Review EF Core migrations and LINQ queries in source files, statically. Claude r
 
 Heuristic; read every finding in context.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

@@ -11,7 +11,7 @@ This plugin packages one Claude skill, `ef-core-migrations-review`, as a set of 
 
 ## How to use
 
-Install the plugin, then ask Claude in plain language. Claude loads the skill when the request matches its description. Example prompts:
+Ask Claude in plain language. Claude loads the skill when the request matches its description. Example prompts:
 
 - "I added or generated a migration (files under Migrations/)."
 - "A query is slow or the logs show N+1."
@@ -27,16 +27,6 @@ You can also invoke it directly as `/ef-core-migrations-review:ef-core-migration
 - Writes nothing unless you ask for it (for example, saving a report or a corrected file to a path you choose).
 - No hooks, no MCP servers and no background processes.
 
-## Install
-
-From the Claude plugin directory:
-
-```
-/plugin install ef-core-migrations-review
-```
-
-A version of this plugin with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills
-
 ## License
 
-License: MIT (see plugin.json). The full text is in the `LICENSE` file in this folder.
+License: MIT. The full text is in the `LICENSE` file in this folder.

@@ -53,4 +53,3 @@ Plan: create 1 NAT gateway; update an instance small to large; delete one 100 GB
 
 Estimates exclude usage-based charges (traffic, requests) unless the price table includes them.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

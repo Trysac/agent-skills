@@ -48,4 +48,3 @@ Apply only these, in order, and only if the result passes every rule: map an ali
 
 Only the header, footers and blank-line structure are checked; the quality of the description and body is a human judgement. Input over about 64 KiB is not reviewed.
 
-A version with a deterministic Python checker is available in the full marketplace: https://github.com/Trysac/agent-skills

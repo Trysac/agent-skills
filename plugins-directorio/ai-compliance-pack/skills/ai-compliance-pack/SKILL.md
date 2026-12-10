@@ -45,4 +45,3 @@ Findings as `<file>: <message>`, or `<file>: profile ok`, then the consolidated 
 
 Checks that fields are filled and that a few fields agree; does not judge legal merit.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

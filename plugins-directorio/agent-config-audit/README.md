@@ -14,7 +14,7 @@ This plugin packages one Claude skill, `agent-config-audit`, as a set of instruc
 
 ## How to use
 
-Install the plugin, then ask Claude in plain language. Claude loads the skill when the request matches its description. Example prompts:
+Ask Claude in plain language. Claude loads the skill when the request matches its description. Example prompts:
 
 - "Review my .claude/settings.json: are my permissions too broad?"
 - "I pasted a token into an approved command, what should I do?"
@@ -30,16 +30,6 @@ You can also invoke it directly as `/agent-config-audit:agent-config-audit`. The
 - Writes nothing unless you ask for it (for example, saving a corrected file or a report to a path you choose).
 - No hooks, no MCP servers and no background processes.
 
-## Install
-
-From the Claude plugin directory:
-
-```
-/plugin install agent-config-audit
-```
-
-A version of this plugin with a deterministic Python checker is available in the full marketplace: https://github.com/Trysac/agent-skills
-
 ## License
 
-License: MIT (see plugin.json). The full text is in the `LICENSE` file in this folder.
+License: MIT. The full text is in the `LICENSE` file in this folder.

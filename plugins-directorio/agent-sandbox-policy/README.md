@@ -13,7 +13,7 @@ This plugin packages one Claude skill, `agent-sandbox-policy`, as a set of instr
 
 ## How to use
 
-Install the plugin, then ask Claude in plain language. Claude loads the skill when the request matches its description. Example prompts:
+Ask Claude in plain language. Claude loads the skill when the request matches its description. Example prompts:
 
 - "What sandbox do I need for this agent?"
 - "Validate my policy.yaml."
@@ -29,16 +29,6 @@ You can also invoke it directly as `/agent-sandbox-policy:agent-sandbox-policy`.
 - Writes nothing unless you ask for it (for example, saving a corrected file or a report to a path you choose).
 - No hooks, no MCP servers and no background processes.
 
-## Install
-
-From the Claude plugin directory:
-
-```
-/plugin install agent-sandbox-policy
-```
-
-A version of this plugin with a deterministic Python checker is available in the full marketplace: https://github.com/Trysac/agent-skills
-
 ## License
 
-License: MIT (see plugin.json). The full text is in the `LICENSE` file in this folder.
+License: MIT. The full text is in the `LICENSE` file in this folder.

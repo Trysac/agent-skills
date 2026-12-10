@@ -29,4 +29,3 @@ Review SwiftUI and iOS code before delivery: property wrappers and state, Swift 
 5. Check actor isolation of every model the views observe.
 6. Report findings by severity: errors, then warnings, then info, as `file:line: RULE message`.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

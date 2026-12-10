@@ -35,4 +35,3 @@ Review OAuth2 and OpenID Connect implementations in code and configuration: PKCE
 
 Static review; a clean scan is not a security guarantee.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

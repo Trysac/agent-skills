@@ -47,4 +47,3 @@ Never fix automatically; propose wording and ask the user: OAS001, OAS003 (renam
 - OpenAPI 3.0.x and 3.1.x only; `$ref` is not resolved (rules look at the document as written).
 - Ten fixed rules, no custom rules and no style-guide files.
 
-A version with a deterministic Python checker is available in the full marketplace: https://github.com/Trysac/agent-skills

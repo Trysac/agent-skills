@@ -27,7 +27,7 @@ Check candidate package names against a list of popular packages and report whic
    | `distance` | exactly one edit (insert, delete, substitute, adjacent swap) from the target, both names at least 4 characters |
 
 4. Print each finding as `candidate: rule -> target`, sorted by target. No findings means none of the rules matched.
-5. A finding is a reason to look closer, not proof of malice: tell the user to verify the package on the registry (publisher, age, downloads, repository) before installing, and never install the flagged name just to test it.
+5. A finding is a reason to look closer, not proof of malice: tell the user to verify the package on the registry (publisher, age, downloads, repository) before adding them, and never install the flagged name just to test it.
 
 ## Limits
 
@@ -36,4 +36,3 @@ Check candidate package names against a list of popular packages and report whic
 - ASCII only: Unicode confusables, dependency confusion with private indexes and malicious code inside correctly named packages are out of scope.
 - Edit distance by reading is reliable for short names; double-check borderline cases.
 
-A version with a deterministic Python checker is available in the full marketplace: https://github.com/Trysac/agent-skills

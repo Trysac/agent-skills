@@ -18,7 +18,7 @@ Design verifiable contracts before delegating work to subagents: a clear purpose
 
 - A single agent with no delegation: tighten its instructions with agents-md-by-stack or agent-docs-compressor.
 - Evaluating how a delegated run went: use agent-trajectory-evals.
-- Designing the tool surface: use mcp-tool-design.
+- Designing the tool surface: use mcp-tool-surface-review.
 - Isolation and permissions of unattended subagents: use agent-sandbox-policy.
 - Running or orchestrating the agents.
 
@@ -30,4 +30,3 @@ Design verifiable contracts before delegating work to subagents: a clear purpose
 4. Compare purposes across all contracts for duplicates (R06).
 5. Fix findings and re-check until none remain. Report `file:line: RULE message`; use line 1 when the key is absent.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

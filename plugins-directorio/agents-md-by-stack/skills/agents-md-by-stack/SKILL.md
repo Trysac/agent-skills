@@ -56,4 +56,3 @@ Generate and verify a minimal `AGENTS.md` (at most 40 lines) backed by real repo
 
 Heuristic detection. Command text is checked for existence in sources, not by execution.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

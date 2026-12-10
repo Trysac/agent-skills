@@ -34,4 +34,3 @@ Audit HTML and templates against WCAG 2.2 AA and produce a per-criterion report 
 
 No legal advice, no certification, no real screen readers, no contrast on compiled CSS, no browsers. A pass means only that the line checks found nothing.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

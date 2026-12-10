@@ -41,4 +41,3 @@ Decide from key names, file types and shapes. When you read a file, do not repea
 
 Key-name heuristics: a secret under an innocuous key name is not found, and a placeholder can be flagged.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

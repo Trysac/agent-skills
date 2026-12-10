@@ -35,4 +35,3 @@ Find likely cross-tenant leaks in a Java and Spring code base: queries, caches, 
 
 Covers SK087-R01 and SK087-R03 by pattern; the rest by checklist. A tenant condition applied elsewhere (filter, RLS) is not seen by the pattern.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

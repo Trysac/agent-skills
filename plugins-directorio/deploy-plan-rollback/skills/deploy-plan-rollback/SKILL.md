@@ -36,4 +36,3 @@ Generate and validate canary or blue/green deployment plans with traffic steps, 
 
 Validates structure, not whether the thresholds are sensible for the service.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

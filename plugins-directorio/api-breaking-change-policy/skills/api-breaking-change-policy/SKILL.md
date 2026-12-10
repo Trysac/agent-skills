@@ -18,7 +18,7 @@ Classify contract changes that were already detected and draft a deprecation pol
 - Writing API documentation: use api-docs-diataxis.
 - Verifying consumers against a provider: use contract-testing-pact.
 - Producing the diff itself from two specs: run a diff tool and feed its change list here.
-- Agent tool schemas: use mcp-tool-design.
+- Agent tool schemas: use mcp-tool-surface-review.
 - Customer release notes: use release-notes-for-stakeholders.
 
 ## Procedure
@@ -34,4 +34,3 @@ Classify contract changes that were already detected and draft a deprecation pol
 
 Classifies changes given to it; it does not detect them. Judgement on "risky" changes depends on client behaviour you may not know.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

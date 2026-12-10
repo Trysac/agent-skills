@@ -18,7 +18,7 @@ Validate and prepare an agent skill so it works across Claude Code, Codex and Cu
 
 - Writing the skill content or its description: use skill-trigger-writer.
 - Agents other than Claude Code, Codex and Cursor: the matrix does not cover them.
-- Checking a third-party skill before installing it: use skill-supply-guard.
+- Checking a third-party skill before adding it: use skill-supply-guard.
 - Measuring whether the converted skill behaves the same on each agent: run skill-evals per platform.
 - Repo-wide agent context files: use agents-md-by-stack.
 
@@ -36,4 +36,3 @@ Validate and prepare an agent skill so it works across Claude Code, Codex and Cu
 
 The matrix was verified at one point in time; confirm against current agent documentation.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

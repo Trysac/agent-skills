@@ -34,4 +34,3 @@ Never copy a secret into your reply, a commit message or a report; quote the rul
 
 Secrets in history, encoded (base64, hex) or split across lines are not found; a match can be a false positive; anyone who can edit the allowlist or add the allow marker can suppress findings. Automatic checks on every commit are outside this skill.
 
-A version with a deterministic Python checker is available in the full marketplace: https://github.com/Trysac/agent-skills

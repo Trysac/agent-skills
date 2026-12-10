@@ -37,4 +37,3 @@ Create a reproducible golden master safety net before touching legacy Java class
 
 Detects nondeterminism patterns in recorded files only; it cannot prove the recorded outputs cover all behaviours.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

@@ -33,4 +33,3 @@ Offline review of Maven, Gradle and NuGet dependency files for floating versions
 
 Declared files only. A clean result does not mean the dependencies are safe.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

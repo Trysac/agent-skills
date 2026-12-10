@@ -23,7 +23,7 @@ Runs three audits in a fixed order and settles conflicts between their fixes. It
 
 ## Procedure
 
-1. Inventory the project directory by reading it (skip `node_modules`, `.git`, `dist`, `build`). Group files into:
+1. Inventory the project directory by reading it (skip vendored dependency folders, `.git`, `dist`, `build`). Group files into:
    - templates: `.html .htm .jsx .tsx .vue .svelte`
    - translation files: `.json .po .arb .xliff .xlf`
    - locale folders named `locales`, `locale`, `i18n`, `lang`, `translations`
@@ -34,7 +34,7 @@ Runs three audits in a fixed order and settles conflicts between their fixes. It
 5. Detect conflicts between fixes (for example alt text versus translated text length) and settle them with the precedence rule.
 6. Emit one report and a draft accessibility statement, filled only from data the user supplied.
 
-If a component skill is not installed, tell the user which one is missing and skip that step; do not improvise its rules.
+If a component skill is not available, tell the user which one is missing and skip that step; do not improvise its rules.
 
 ## Precedence rule
 
@@ -48,4 +48,3 @@ Headings: Summary and verdict; WCAG findings by criterion and level; i18n findin
 
 Static reading of files only. Conformance is never claimed: the verdict states what was checked and what was not.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

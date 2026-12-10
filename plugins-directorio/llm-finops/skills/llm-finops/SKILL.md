@@ -56,4 +56,3 @@ A feature with 5000 input tokens, 0 cached and a repeated prefix has a hit rate 
 
 Only as accurate as the exported logs and the dated prices. Report cost ranges when assumptions are used.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

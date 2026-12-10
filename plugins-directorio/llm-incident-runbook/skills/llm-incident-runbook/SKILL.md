@@ -37,4 +37,3 @@ Triage LLM application incidents (hallucination, cost spike, rate limit, stuck a
 
 Reads exported logs only. Root cause is a hypothesis until confirmed with the team.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

@@ -56,4 +56,3 @@ Use `RESULT clean` when there are no findings. Add one sentence of fix per findi
 
 Covers GitHub Actions and rules R01 to R04 only. Detection is by reading text, so unusual YAML (anchors, reusable-workflow inputs) can hide a hit. GitLab CI, Azure Pipelines and Jenkins are not covered by these rules; say so rather than guessing.
 
-A version with a deterministic Python checker is available in the full marketplace: https://github.com/Trysac/agent-skills

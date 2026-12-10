@@ -35,4 +35,3 @@ Modernize Java 8, 11 and 17 code to Java 21+ safely: boilerplate syntax is upgra
 
 Pattern based; each candidate must be confirmed in context.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

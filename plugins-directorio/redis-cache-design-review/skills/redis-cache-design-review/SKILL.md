@@ -23,7 +23,7 @@ Review the user's source code that uses Redis as a cache: key naming, missing TT
 
 ## Procedure
 
-1. Locate cache usage (identifiers containing redis, cache, jedis, rdb) in `.go .java .js .jsx .ts .tsx .cs .rs` files (skip `node_modules`, `vendor`, `target`, hidden folders).
+1. Locate cache usage (identifiers containing redis, cache, jedis, rdb) in `.go .java .js .jsx .ts .tsx .cs .rs` files (skip vendored dependency folders, `vendor`, `target`, hidden folders).
 2. Apply the six rules in [references/rules.md](references/rules.md); R01, R02 and R06 are line checks.
 3. Group findings by key or key pattern.
 4. Propose a TTL with jitter, locking or stale-while-revalidate.
@@ -34,4 +34,3 @@ Review the user's source code that uses Redis as a cache: key naming, missing TT
 
 Line based: a SET split over several lines is not checked.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

@@ -34,4 +34,3 @@ Classify an AI system under the EU AI Act (role, Annex III area, transparency du
 
 The keyword checks are heuristics, not a classification.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

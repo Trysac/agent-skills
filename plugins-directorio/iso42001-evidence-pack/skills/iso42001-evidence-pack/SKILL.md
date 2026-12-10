@@ -41,4 +41,3 @@ Build an ISO/IEC 42001 AI management system pack: scope, AI policy and an eviden
 
 No audit, no certification and no text of the standard: only structure and own summaries.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

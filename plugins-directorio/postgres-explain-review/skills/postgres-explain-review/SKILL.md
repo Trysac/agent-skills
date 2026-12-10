@@ -35,4 +35,3 @@ Offline review of PostgreSQL 14-17 `EXPLAIN` plans (JSON or text) and `.sql` que
 
 An unreadable plan (no nodes found) is an input error: say so.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

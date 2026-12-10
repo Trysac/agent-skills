@@ -34,4 +34,3 @@ Offline, read-only review of a dbt project folder. Claude never runs dbt, never 
 
 Line-based heuristics; SQL is not parsed.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

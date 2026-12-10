@@ -37,4 +37,3 @@ Review and modernize C# and .NET 8-10 services. Claude reads the code and propos
 
 Line-based heuristics; confirm each candidate in context.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

@@ -33,4 +33,3 @@ Name-based whole-program review of Python source. Claude reads the files and sea
 
 Python source files only. The review is by name across the scanned set: any attribute access `x.m` keeps every method called `m`. Reference counting by reading is approximate on large codebases; say so when files were sampled. Files that cannot be parsed or decoded are listed as skipped.
 
-A version with a deterministic Python checker is available in the full marketplace: https://github.com/Trysac/agent-skills

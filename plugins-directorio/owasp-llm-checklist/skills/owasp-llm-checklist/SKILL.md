@@ -11,7 +11,7 @@ Review the user's own code base for the ten risks of the OWASP Top 10 for LLM Ap
 ## Procedure
 
 1. **Scope.** Confirm the root directory to review. If the user did not give one, use the project root. Do not read anything outside it.
-2. **Search.** With Grep, apply the ten patterns P01 to P10 from [references/patterns.md](references/patterns.md) to `*.py`, `*.ts` and `*.js` files, skipping `.git`, `node_modules`, `.venv`, `dist`, `build` and symlinks. A line ending with `# owasp-llm: ignore P01` is a reviewed false positive; skip it.
+2. **Search.** With Grep, apply the ten patterns P01 to P10 from [references/patterns.md](references/patterns.md) to `*.py`, `*.ts` and `*.js` files, skipping `.git`, vendored dependency folders, `.venv`, `dist`, `build` and symlinks. A line ending with `# owasp-llm: ignore P01` is a reviewed false positive; skip it.
 3. **Triage.** Open each hit at its file and line. Mark it as confirmed, false positive or needs a human. The patterns and their usual false positives are in the patterns reference. A hit is a hint, never proof.
 4. **Answer the ten questions.** For each risk, read the relevant code and answer `yes` (mitigated), `no` (not mitigated), `na` (not applicable) or `unknown` (no evidence found). Cite file and line. The questions and what to look for are in [references/questions.md](references/questions.md).
 5. **Report.** Write the report with the layout in [references/report-template.md](references/report-template.md). Give each risk one status:
@@ -44,4 +44,3 @@ Review the user's own code base for the ten risks of the OWASP Top 10 for LLM Ap
 - Do not send code or findings to any outside service.
 - The pattern searches cover Python, TypeScript and JavaScript line patterns only. Say so in the report; other languages and data flows need a manual review.
 
-A version with a deterministic Python checker is available in the full marketplace: https://github.com/Trysac/agent-skills

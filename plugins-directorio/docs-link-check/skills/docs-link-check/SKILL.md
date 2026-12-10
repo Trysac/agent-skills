@@ -34,4 +34,3 @@ Offline check of the internal links of a Markdown documentation tree. Claude rea
 
 Markdown files only. Setext headings and HTML anchors are not recognized, and generated sites may use different slugs. For very large trees, work folder by folder and state what was covered.
 
-A version with a deterministic Python checker is available in the full marketplace: https://github.com/Trysac/agent-skills

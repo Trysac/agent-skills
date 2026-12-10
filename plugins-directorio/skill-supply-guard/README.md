@@ -1,6 +1,6 @@
 # skill-supply-guard
 
-Audit a third-party skill folder before installing it: instruction overrides, hidden text, credential reads, network plus local reads, obfuscation, download-and-execute, writes outside the project and wide tool permissions. Claude reads the files and gives an install, review or reject verdict with evidence lines. Use before copying any downloaded skill into a skills folder.
+Audit a third-party skill folder before adding it: instruction overrides, hidden text, credential reads, network plus local reads, obfuscation, download-and-execute, writes outside the project and wide tool permissions. Claude reads the files and gives an install, review or reject verdict with evidence lines. Use before copying any downloaded skill into a skills folder.
 
 This plugin packages one Claude skill, `skill-supply-guard`, as a set of instructions and reference notes. Claude performs the work by reading the files you point it at and applying the written rules; there is no bundled program. Version 0.1.1, by José Miguel Gómez.
 
@@ -13,9 +13,9 @@ This plugin packages one Claude skill, `skill-supply-guard`, as a set of instruc
 
 ## How to use
 
-Install the plugin, then ask Claude in plain language. Claude loads the skill when the request matches its description. Example prompts:
+Ask Claude in plain language. Claude loads the skill when the request matches its description. Example prompts:
 
-- "Is this skill safe to install? I unzipped it to ~/Downloads/some-skill."
+- "Is this skill safe to add? I unzipped it to ~/Downloads/some-skill."
 - "Audit this skill folder I downloaded before I copy it to .claude/skills."
 - "Review the scripts in this third-party skill."
 
@@ -29,16 +29,6 @@ You can also invoke it directly as `/skill-supply-guard:skill-supply-guard`. The
 - Writes nothing unless you ask for it (for example, saving a corrected file or a report to a path you choose).
 - No hooks, no MCP servers and no background processes.
 
-## Install
-
-From the Claude plugin directory:
-
-```
-/plugin install skill-supply-guard
-```
-
-A version of this plugin with a deterministic Python checker is available in the full marketplace: https://github.com/Trysac/agent-skills
-
 ## License
 
-License: MIT (see plugin.json). The full text is in the `LICENSE` file in this folder.
+License: MIT. The full text is in the `LICENSE` file in this folder.

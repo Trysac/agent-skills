@@ -33,4 +33,3 @@ Review Helm charts from files or `helm template` output. Offline: Claude never r
 
 Heuristic, file-based review.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

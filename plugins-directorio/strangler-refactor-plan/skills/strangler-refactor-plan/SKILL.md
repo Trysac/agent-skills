@@ -31,4 +31,3 @@ Break a large legacy refactor into small verifiable steps with the strangler pat
 6. Define the routing switch (defaults to the old path) and a parallel run comparing outputs.
 7. Check every step against the checklist in the template file and deliver the plan.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

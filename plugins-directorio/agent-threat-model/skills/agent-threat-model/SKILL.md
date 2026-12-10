@@ -43,4 +43,3 @@ A Markdown report with: summary, trust boundaries, a blast radius table, ranked 
 
 Manual scoring from the tables; results depend on the accuracy of the description. Worked models and a mitigation catalog are not included.
 
-A version with a deterministic Python checker is available in the full marketplace: https://github.com/Trysac/agent-skills

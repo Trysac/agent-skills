@@ -53,4 +53,3 @@ Report each finding as `file:line: SK039-Rnn message (class)` followed by a one-
 - Dialect rules differ. The rules assume Postgres; check MySQL behavior by hand (see the operations reference).
 - Liquibase XML or YAML is read by hand with the same table.
 
-A version with a deterministic Python checker is available in the full marketplace: https://github.com/Trysac/agent-skills

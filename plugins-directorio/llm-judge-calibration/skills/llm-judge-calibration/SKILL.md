@@ -60,4 +60,3 @@ Result: kappa below 0.60 gives SK029-R01; n = 10 is below 30 gives SK029-R04.
 
 Kappa depends on the label distribution; for high-stakes release gates aim for 0.75 or more.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

@@ -54,4 +54,3 @@ Findings sorted by tool, then path, then rule. End with `N errors, M warnings` a
 - The token figure is an approximation, not a tokenizer count. A clean report does not prove the server behaves correctly.
 - Use it on definitions you are allowed to review; it only reads and reports.
 
-A version with a deterministic Python checker is available in the full marketplace: https://github.com/Trysac/agent-skills

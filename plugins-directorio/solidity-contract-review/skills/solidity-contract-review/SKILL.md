@@ -30,4 +30,3 @@ Defensive static review of your own Solidity contracts: reentrancy, access contr
 5. Propose minimal fixes with a short example.
 6. Report `file:line: RULE message` and remind the user the report does not replace an audit.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

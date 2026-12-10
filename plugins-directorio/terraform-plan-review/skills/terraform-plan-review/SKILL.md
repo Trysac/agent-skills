@@ -36,4 +36,3 @@ Review a plan file before anyone runs `terraform apply`. Claude works on the JSO
 - The plan shows what Terraform will do, not whether the change is safe for the application.
 - Never claim a plan is safe; say what the file shows and what it cannot show.
 
-A version with a deterministic Python checker is available in the full marketplace: https://github.com/Trysac/agent-skills

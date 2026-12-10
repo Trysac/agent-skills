@@ -40,4 +40,3 @@ Check that a `.env` file has the variables an application expects, with the righ
 - A `pattern` is a regular expression searched anywhere in the value; anchor with `^` and `$` for a full match.
 - Only `.env` syntax as described: no shell semantics, no `${VAR}` expansion, no multi-line values.
 
-A version with a deterministic Python checker is available in the full marketplace: https://github.com/Trysac/agent-skills

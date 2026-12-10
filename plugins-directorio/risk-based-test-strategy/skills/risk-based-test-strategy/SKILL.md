@@ -52,4 +52,3 @@ Findings: payments has impact 5 and 0 tests (R01); payments has 6 changes (at le
 
 Scores are only as good as the impact and likelihood judgments.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

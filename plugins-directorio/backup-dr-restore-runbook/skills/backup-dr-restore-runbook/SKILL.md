@@ -33,4 +33,3 @@ Write and validate backup and disaster recovery runbooks from an inventory file.
 
 Reads declared values only; it cannot verify that backups actually restore.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

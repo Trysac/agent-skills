@@ -35,4 +35,3 @@ Systematic static review of concurrent code in Go, Java/Kotlin (JVM) and C#. Cla
 
 Static and heuristic: it can miss races and over-report. Comments are ignored.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

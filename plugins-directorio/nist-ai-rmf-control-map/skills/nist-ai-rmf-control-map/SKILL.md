@@ -41,4 +41,3 @@ Map an AI project to the NIST AI RMF functions (Govern, Map, Measure, Manage) wi
 
 Only six structural checks; category labels are indicative.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

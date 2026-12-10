@@ -43,4 +43,3 @@ mutation score = floor(killed x 100 / total), where total is every mutation in t
 
 Guidance and triage only. An empty or corrupt report is an input error.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

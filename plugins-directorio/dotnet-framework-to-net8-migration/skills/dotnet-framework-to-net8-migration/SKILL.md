@@ -42,4 +42,3 @@ The ordered project list, the findings, the strategy per project and the phased 
 
 Text-based detection; package compatibility must be checked against package metadata by the team.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

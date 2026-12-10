@@ -36,4 +36,3 @@ Draft a team AI usage policy and a provenance convention for AI-generated code, 
 
 Keyword heuristic; it cannot judge quality, does not detect AI-generated code and gives no legal or IP advice.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

@@ -49,4 +49,3 @@ One block per workload: findings ordered by severity, each with the path, the re
 - Admission controllers, Pod Security labels and policy engines may enforce more than the manifest shows.
 - Anchors, aliases and templated files (Helm templates with `{{ }}`) are not reviewed; ask for rendered output.
 
-A version with a deterministic Python checker is available in the full marketplace: https://github.com/Trysac/agent-skills

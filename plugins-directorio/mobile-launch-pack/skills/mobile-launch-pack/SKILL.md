@@ -22,12 +22,12 @@ Routes mobile app work: a platform code review, then the store release gate. It 
 
 ## Procedure
 
-1. Detect platforms from project files (skip `.git`, `build`, `Pods`, `.build`, `DerivedData`, `node_modules`):
+1. Detect platforms from project files (skip `.git`, `build`, `Pods`, `.build`, `DerivedData`, vendored dependency folders):
    - flutter: a `pubspec.yaml` that contains `sdk: flutter`. A Flutter project keeps `android/` and `ios/` folders; review it as flutter only.
    - android (non-Flutter): an `AndroidManifest.xml`, or a `build.gradle(.kts)` applying `com.android.application` or `com.android.library`.
    - ios (non-Flutter): an `.xcodeproj` or `.xcworkspace` folder, or a `.swift` file starting with `import SwiftUI`.
    - none: stop and tell the user no mobile platform was found.
-2. For each detected platform run only that platform's review: android uses android-compose-review, ios uses swiftui-ios-review, flutter uses flutter-app-review. If a skill is not installed, say so and skip it. Never invoke a skill for a platform that was not detected.
+2. For each detected platform run only that platform's review: android uses android-compose-review, ios uses swiftui-ios-review, flutter uses flutter-app-review. If a skill is not available, say so and skip it. Never invoke a skill for a platform that was not detected.
 3. Run mobile-store-release-gate on the project with the platform mapping: android to android, ios to ios, flutter to both, android plus ios to both.
 4. From the manifests and code, list the permissions, SDKs and data collected, and pass that list to the gate.
 5. Report store blockers separately from non-blocking improvements, then give a submission checklist.
@@ -36,4 +36,3 @@ Routes mobile app work: a platform code review, then the store release gate. It 
 
 Detection uses file names and a few markers. This skill gives no consolidated verdict; each component skill reports its own findings.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

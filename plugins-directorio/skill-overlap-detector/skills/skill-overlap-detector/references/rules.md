@@ -23,4 +23,4 @@ Intersection: review, pull, requests, security, style = 5. Union = 6 + 6 - 5 = 7
 ## Resolution options
 1. Narrow the description: add file extensions, framework names or explicit "Use when" boundaries.
 2. Merge skills: combine complementary checklists and remove the duplicate.
-3. Remove the shadowed copy when the same skill is installed twice.
+3. Remove the shadowed copy when the same skill is present twice.

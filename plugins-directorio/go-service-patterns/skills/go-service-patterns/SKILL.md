@@ -35,4 +35,3 @@ Review and write production Go services: timeouts, goroutine ownership, graceful
 
 Heuristic reading; confirm each finding in context.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

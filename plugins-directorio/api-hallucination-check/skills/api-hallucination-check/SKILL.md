@@ -42,4 +42,3 @@ Verify that functions, methods and imports introduced in Go, Rust or Java code e
 
 Name-based search; it does not compare full signatures semantically or resolve overloads.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

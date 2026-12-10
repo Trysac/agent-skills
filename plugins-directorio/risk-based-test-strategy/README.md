@@ -11,7 +11,7 @@ This plugin packages one Claude skill, `risk-based-test-strategy`, as a set of i
 
 ## How to use
 
-Install the plugin, then ask Claude in plain language. Claude loads the skill when the request matches its description. Example prompts:
+Ask Claude in plain language. Claude loads the skill when the request matches its description. Example prompts:
 
 - "What should I test first?" or "we need a test strategy."
 - "A minimum coverage target is being demanded."
@@ -27,16 +27,6 @@ You can also invoke it directly as `/risk-based-test-strategy:risk-based-test-st
 - Writes nothing unless you ask for it (for example, saving a report or a corrected file to a path you choose).
 - No hooks, no MCP servers and no background processes.
 
-## Install
-
-From the Claude plugin directory:
-
-```
-/plugin install risk-based-test-strategy
-```
-
-A version of this plugin with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills
-
 ## License
 
-License: MIT (see plugin.json). The full text is in the `LICENSE` file in this folder.
+License: MIT. The full text is in the `LICENSE` file in this folder.

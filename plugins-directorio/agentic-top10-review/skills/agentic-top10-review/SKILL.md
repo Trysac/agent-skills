@@ -40,4 +40,3 @@ Review autonomous agent source code and configuration against the OWASP Agentic 
 
 Pattern based and heuristic; the questionnaire covers what patterns cannot. Static reading only.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

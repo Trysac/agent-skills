@@ -64,4 +64,3 @@ Report line format: `file:line: SK011-Rnn severity message`, sorted by file, lin
 
 Reading-based review that expects gofmt-formatted code. The skill does not measure coverage and does not generate mocks.
 
-A version with a deterministic Python checker is available in the full marketplace: https://github.com/Trysac/agent-skills

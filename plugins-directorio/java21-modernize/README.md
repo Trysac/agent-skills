@@ -11,7 +11,7 @@ This plugin packages one Claude skill, `java21-modernize`, as a set of instructi
 
 ## How to use
 
-Install the plugin, then ask Claude in plain language. Claude loads the skill when the request matches its description. Example prompts:
+Ask Claude in plain language. Claude loads the skill when the request matches its description. Example prompts:
 
 - "Modernize this Java class or module to Java 17 or 21."
 - Immutable DTOs with manual getters, `equals` and `hashCode`.
@@ -27,16 +27,6 @@ You can also invoke it directly as `/java21-modernize:java21-modernize`.
 - Writes nothing unless you ask for it (for example, saving a report or a corrected file to a path you choose).
 - No hooks, no MCP servers and no background processes.
 
-## Install
-
-From the Claude plugin directory:
-
-```
-/plugin install java21-modernize
-```
-
-A version of this plugin with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills
-
 ## License
 
-License: MIT (see plugin.json). The full text is in the `LICENSE` file in this folder.
+License: MIT. The full text is in the `LICENSE` file in this folder.

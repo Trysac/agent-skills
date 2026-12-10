@@ -1,9 +1,9 @@
 ---
-name: mcp-tool-design
+name: mcp-tool-surface-review
 description: "Review and design the tool surface of an MCP server: verb_object names, descriptions that say when to use the tool, paginated listing tools, tool count, consolidation by intent and error messages an agent can recover from. Claude reads a saved tools/list JSON and applies written rules. Use when an MCP server has too many tools or agents pick the wrong one."
 ---
 
-# MCP Tool Design
+# MCP tool surface review
 
 An agent chooses tools from their names and descriptions and pays tokens for every definition on every turn. A server with many overlapping tools is expensive and gets misused. Design the surface around what the user wants done, not around the API endpoints. Claude applies the rules by reading a saved tool list; it never connects to a server.
 
@@ -39,4 +39,3 @@ An agent chooses tools from their names and descriptions and pays tokens for eve
 
 Line-level checks on names and descriptions are heuristics and can flag acceptable choices. Token counts are approximate (characters divided by 4).
 
-A version with a deterministic Python checker is available in the full marketplace: https://github.com/Trysac/agent-skills

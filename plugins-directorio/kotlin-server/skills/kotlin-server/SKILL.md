@@ -34,4 +34,3 @@ Write and review server-side Kotlin (Ktor or Spring coroutines): structured conc
 
 Line-based heuristics; confirm each finding in context.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

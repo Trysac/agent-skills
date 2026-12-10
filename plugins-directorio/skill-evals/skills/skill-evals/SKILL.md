@@ -33,4 +33,3 @@ A skill without evals regresses silently. Keep a small set of golden cases, scor
 
 Comparison by reading is reliable for suites of up to a few dozen cases; for larger ones, work in batches and say so. Claude does not run the skill's cases for you and does not measure judge noise.
 
-A version with a deterministic Python checker is available in the full marketplace: https://github.com/Trysac/agent-skills

@@ -1,6 +1,6 @@
 ---
 name: skill-context-budget
-description: "Estimate the per-turn token cost of installed skills, CLAUDE.md/AGENTS.md and MCP tool definitions from file sizes, then rank what to trim. Claude measures by listing and reading files. Use when context fills fast, before installing many skills, or when auditing context overhead."
+description: "Estimate the per-turn token cost of the skills in use, CLAUDE.md/AGENTS.md and MCP tool definitions from file sizes, then rank what to trim. Claude measures by listing and reading files. Use when context fills fast, before installing many skills, or when auditing context overhead."
 ---
 
 # Skill Context Budget
@@ -12,7 +12,7 @@ Find out what your setup costs in tokens on every turn, then decide what to trim
 - "How many tokens do my skills cost per turn?"
 - "My context fills very fast, what should I cut?"
 - "Audit my CLAUDE.md and my MCP servers by cost."
-- "I have too many skills installed."
+- "I have too many skills."
 
 ## Always loaded vs on demand
 
@@ -26,7 +26,7 @@ Trim the always-loaded part first: it is paid on every turn whether or not it is
 ## Procedure
 
 1. Locate the roots: `~/.claude/skills`, `.claude/skills`, `.agents/skills`, CLAUDE.md, AGENTS.md. Ask the user for any path you cannot see. If the user has MCP servers, ask them to save the `tools/list` result as JSON by hand (never connect to a server yourself).
-2. Find every `SKILL.md`, `CLAUDE.md` and `AGENTS.md` under the roots (Glob; skip `.git` and `node_modules`) and get each file's size in bytes (a file listing, or `wc -c` if the user allows shell use).
+2. Find every `SKILL.md`, `CLAUDE.md` and `AGENTS.md` under the roots (Glob; skip `.git` and vendored dependency folders) and get each file's size in bytes (a file listing, or `wc -c` if the user allows shell use).
 3. Count with the rules in [references/rules.md](references/rules.md): tokens = ceil(bytes / 4). For a skill, always-loaded cost = bytes of the `name` and `description` frontmatter fields (including continuation lines); on-demand cost = the rest of the file (plus `references/*.md` if you want the full triggered cost). CLAUDE.md and AGENTS.md count in full as always loaded. If frontmatter cannot be read, count the whole file as on demand and ask the user to fix it.
 4. Show a ranking, biggest first, one line per file: `tokens | always | on demand | kind | path`, then `TOTAL N tokens (always A, on demand D), F files`. Show the ten biggest consumers with their share of the total.
 5. Apply the thresholds below (R01 to R05) and propose trims ordered by estimated saving per effort ([references/trim-playbook.md](references/trim-playbook.md)).
@@ -49,4 +49,3 @@ Tokens are bytes divided by 4. The margin is about +-15% for English prose and u
 
 Does not count exact model tokens, does not connect to MCP servers, does not edit files on its own.
 
-A version with a deterministic Python checker is available in the full marketplace: https://github.com/Trysac/agent-skills

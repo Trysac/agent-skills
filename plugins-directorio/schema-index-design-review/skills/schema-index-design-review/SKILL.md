@@ -34,4 +34,3 @@ Review relational schemas (DDL) and indexes against the queries you provide: mis
 
 Line-based reading of text. It never runs the analysed SQL. Use only on your own code.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

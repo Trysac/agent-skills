@@ -40,4 +40,3 @@ Audit and harden `Dockerfile` definitions for Go, Rust, JVM and .NET projects us
 
 Static analysis only; no image build, no CVE scan.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

@@ -35,4 +35,3 @@ Review a design doc or RFC written in Markdown (`design.md`, `rfc-*.md`, `docs/r
 
 Technical correctness of the design is out of scope; the review checks structure and completeness.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

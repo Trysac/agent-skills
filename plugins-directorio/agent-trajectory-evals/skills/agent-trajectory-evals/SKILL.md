@@ -49,4 +49,3 @@ One line per finding: `step N | SK028-R02 | tool X repeated 3 times` or `step N 
 
 Reads exported transcripts only. Matching is on exact signatures, so near-duplicate calls with different arguments are not flagged.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

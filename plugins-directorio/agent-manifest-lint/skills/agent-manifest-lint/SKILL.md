@@ -40,4 +40,3 @@ Permission syntax, sensitive-path test and fixes are in [references/rules.md](re
 
 Structure and least privilege only. This does not prove that a tool behaves safely and it does not run the agent.
 
-A version with a deterministic Python checker is available in the full marketplace: https://github.com/Trysac/agent-skills

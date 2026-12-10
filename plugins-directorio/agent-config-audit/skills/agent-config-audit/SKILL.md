@@ -48,4 +48,3 @@ Then give: a short table of findings, a diff proposal per finding marked as a pr
 - Does not scan version control history or cloud provider configuration.
 - A clean result means these five rules passed, not that the setup is safe.
 
-A version with a deterministic Python checker is available in the full marketplace: https://github.com/Trysac/agent-skills

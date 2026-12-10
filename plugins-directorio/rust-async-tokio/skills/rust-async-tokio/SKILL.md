@@ -33,4 +33,3 @@ Review async Rust code that uses tokio: blocking calls inside async code, std mu
 
 Heuristics over text: macros and code generated elsewhere are not seen. Apply fixes and run `cargo check` only if the user permits.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

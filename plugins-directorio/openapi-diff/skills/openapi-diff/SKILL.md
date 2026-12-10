@@ -37,4 +37,3 @@ State these when they matter to the answer:
 - Response status codes, security schemes, examples and descriptions are not compared.
 - Large specs are compared section by section; say which sections were covered.
 
-A version with a deterministic Python checker is available in the full marketplace: https://github.com/Trysac/agent-skills

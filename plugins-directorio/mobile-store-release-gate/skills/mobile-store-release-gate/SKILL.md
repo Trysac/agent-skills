@@ -24,7 +24,7 @@ Run before uploading a build to App Store Connect or Play Console. Claude reads 
 ## Procedure
 
 1. Choose the platform: ios, android or both.
-2. Locate `Info.plist`, `PrivacyInfo.xcprivacy`, `AndroidManifest.xml`, `build.gradle(.kts)`, `store-metadata.json` (skip hidden folders, `Pods`, `build`, `DerivedData`, `Packages`, `node_modules`).
+2. Locate `Info.plist`, `PrivacyInfo.xcprivacy`, `AndroidManifest.xml`, `build.gradle(.kts)`, `store-metadata.json` (skip hidden folders, `Pods`, `build`, `DerivedData`, `Packages`, vendored dependency folders).
 3. Get the store limits from the user: `minTargetSdk` and the listing limits (iOS title and subtitle; Android title and short description). Ask the user to confirm them against the current store pages and record the date; never rely on remembered values.
 4. Apply rules SK070-R01 to R08 from [references/rules.md](references/rules.md). Report `file:1: RULE message`.
 5. Cross-check each declared permission with the APIs used in the code.
@@ -35,4 +35,3 @@ Run before uploading a build to App Store Connect or Play Console. Claude reads 
 
 Text analysis, not a compiler or store validator. Policy values change between submissions.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

@@ -46,4 +46,3 @@ Review a Spring Boot 3 backend from its source files and `application*.yml|prope
 
 Line-based and approximate; it does not see everything a compiler would. A clean result is not proof of safety.
 
-A version with a deterministic Python checker is available in the full marketplace: https://github.com/Trysac/agent-skills

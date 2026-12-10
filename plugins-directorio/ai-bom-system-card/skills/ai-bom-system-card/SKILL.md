@@ -23,7 +23,7 @@ Inventory models, datasets and providers from repo files and write an auditable 
 
 ## Procedure
 
-1. Search the files the user points at (skip `.git`, `node_modules`, `.env*` and `aibom.yaml`; read `.py .js .ts .json .md .yaml .yml .txt`) for model identifiers matching `gpt-<digit>...`, `claude-...`, `gemini-...`, `mistral-...` (case-insensitive).
+1. Search the files the user points at (skip `.git`, vendored dependency folders, `.env*` and `aibom.yaml`; read `.py .js .ts .json .md .yaml .yml .txt`) for model identifiers matching `gpt-<digit>...`, `claude-...`, `gemini-...`, `mistral-...` (case-insensitive).
 2. SK056-R01: a model identifier is unversioned when it contains neither an 8-digit date (`20250101`), an ISO date (`2025-01-01`) nor a trailing `v<number>`. Report `file:line: SK056-R01 model X has no version`.
 3. SK056-R03: every Python `load_dataset(` call is a dataset; report it as having no recorded license until the user supplies one.
 4. Ask the user for what files do not reveal: licenses, versions, training data, provider data region, owner.
@@ -39,4 +39,3 @@ Findings as `file:line: RULE message`, the component table (name, kind, version,
 
 Name matching is a regex heuristic and misses models set through variables. No evaluation of model quality, no legal conclusion.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

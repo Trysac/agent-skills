@@ -29,4 +29,3 @@ State the counted lines, ignored lines, status and thresholds used, and whether 
 
 Directory grouping does not know about code dependencies; check that each part builds and passes tests on its own. Very large diffs should be counted file by file from the numstat.
 
-A version with a deterministic Python checker is available in the full marketplace: https://github.com/Trysac/agent-skills

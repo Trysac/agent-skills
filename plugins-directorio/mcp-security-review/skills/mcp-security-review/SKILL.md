@@ -40,4 +40,3 @@ Use `RESULT clean` when nothing is found.
 
 Pattern matching can miss novel tricks and flag harmless text. A clean result is not proof of safety. R05 to R08 (SSRF, scopes, confused deputy, name shadowing) rely on the checklist and your judgement.
 
-A version with a deterministic Python checker is available in the full marketplace: https://github.com/Trysac/agent-skills

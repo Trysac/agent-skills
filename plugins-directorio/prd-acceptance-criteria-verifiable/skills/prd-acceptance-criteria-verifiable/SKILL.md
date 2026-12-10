@@ -35,4 +35,3 @@ Convert a PRD into user stories with Given/When/Then acceptance criteria, flaggi
 
 The vague-term list is finite; read for other ambiguity too.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

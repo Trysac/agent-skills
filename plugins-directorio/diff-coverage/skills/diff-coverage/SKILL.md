@@ -45,4 +45,3 @@ One line per file: `path covered/executable` plus missing line numbers as ranges
 - Counting by reading is reliable for small and medium diffs; for very large diffs or reports, work file by file and say which files were covered.
 - Check that the report was produced from the same checkout as the diff when files are unmeasured.
 
-A version with a deterministic Python checker is available in the full marketplace: https://github.com/Trysac/agent-skills

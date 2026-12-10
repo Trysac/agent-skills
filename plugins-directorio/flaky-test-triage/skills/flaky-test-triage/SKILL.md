@@ -39,4 +39,3 @@ Find why a Java test fails at random by reading its source. Claude never runs or
 
 Line based; it does not know which tests are flaky; that comes from you.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

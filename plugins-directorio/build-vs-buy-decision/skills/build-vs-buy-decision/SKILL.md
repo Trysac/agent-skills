@@ -88,4 +88,3 @@ options:
 
 Cost and risk only. Results are as good as the inputs; list every assumption in the memo.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

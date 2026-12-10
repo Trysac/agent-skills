@@ -37,4 +37,3 @@ Review C# logging code for personal data and secrets leaking into logs: interpol
 
 Heuristic and call-based; custom wrappers with unusual names are missed.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

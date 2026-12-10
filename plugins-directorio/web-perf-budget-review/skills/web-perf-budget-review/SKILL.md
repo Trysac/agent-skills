@@ -33,4 +33,3 @@ Review web performance from an exported Lighthouse JSON report and the page HTML
 
 Report `file:line: RULE message`.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

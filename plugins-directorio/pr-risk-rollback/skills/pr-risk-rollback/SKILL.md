@@ -35,4 +35,3 @@ Classify a pull request's blast radius from its unified diff and prepare a concr
 
 Path and keyword heuristics. A test or flag elsewhere in the repository is not seen.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

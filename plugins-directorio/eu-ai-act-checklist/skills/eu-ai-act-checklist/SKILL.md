@@ -28,4 +28,3 @@ Turns a few answers about an AI system into the list of EU AI Act obligations th
 
 An aid for orientation built on one verified snapshot of the text. It cannot replace review by counsel.
 
-A version with a deterministic Python checker is available in the full marketplace: https://github.com/Trysac/agent-skills

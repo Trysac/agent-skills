@@ -42,4 +42,3 @@ The score is lexical overlap, not a model of the router. It can pass a descripti
 
 Does not call any model, does not edit your SKILL.md unless asked, does not guarantee activation.
 
-A version with a deterministic Python checker is available in the full marketplace: https://github.com/Trysac/agent-skills

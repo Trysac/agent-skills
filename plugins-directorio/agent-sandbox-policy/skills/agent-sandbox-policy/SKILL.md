@@ -43,4 +43,3 @@ Then apply, ignoring `#` comments and surrounding quotes on items:
 
 This version covers Tiers 1 and 2 and these three rules; it does not check network domains, limits values or tiers 3 and 4. A clean result means these rules passed, not that the sandbox is sufficient.
 
-A version with a deterministic Python checker is available in the full marketplace: https://github.com/Trysac/agent-skills

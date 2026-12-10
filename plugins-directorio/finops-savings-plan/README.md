@@ -11,7 +11,7 @@ This plugin packages one Claude skill, `finops-savings-plan`, as a set of instru
 
 ## How to use
 
-Install the plugin, then ask Claude in plain language. Claude loads the skill when the request matches its description. Example prompts:
+Ask Claude in plain language. Claude loads the skill when the request matches its description. Example prompts:
 
 - "Help me reduce our cloud bill" with a cost export or inventory attached.
 - "Should we buy reserved instances or a savings plan?"
@@ -27,16 +27,6 @@ You can also invoke it directly as `/finops-savings-plan:finops-savings-plan`.
 - Writes nothing unless you ask for it (for example, saving a report or a corrected file to a path you choose).
 - No hooks, no MCP servers and no background processes.
 
-## Install
-
-From the Claude plugin directory:
-
-```
-/plugin install finops-savings-plan
-```
-
-A version of this plugin with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills
-
 ## License
 
-License: MIT (see plugin.json). The full text is in the `LICENSE` file in this folder.
+License: MIT. The full text is in the `LICENSE` file in this folder.

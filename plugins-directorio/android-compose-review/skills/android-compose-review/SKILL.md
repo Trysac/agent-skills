@@ -39,4 +39,3 @@ SK068-R01 `mutableStateOf` without `remember`; R02 unstable `List`/`Map`/`Set` p
 
 Static review. No compilation or runtime measurement.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

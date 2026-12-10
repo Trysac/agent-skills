@@ -16,7 +16,7 @@ Structure API documentation into the four Diataxis quadrants and check that ever
 ## When NOT to use
 
 - Detecting breaking changes between two API versions: use api-breaking-change-policy.
-- Designing tool definitions for agents: use mcp-tool-design.
+- Designing tool definitions for agents: use mcp-tool-surface-review.
 - Testing examples against a running server: the check is offline.
 - APIs with neither an OpenAPI spec nor readable source: nothing to verify examples against.
 - Customer release notes: use release-notes-for-stakeholders.
@@ -41,4 +41,3 @@ Structure API documentation into the four Diataxis quadrants and check that ever
 
 Links inside code fences are not skipped by the simple link rule; skip them by judgement. No live testing.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

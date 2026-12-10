@@ -31,4 +31,3 @@ Write incident runbooks, define SLOs, and derive Prometheus multi-window burn-ra
 5. Author each alert's runbook from the template; check the six sections (SK049-R07).
 6. Report `file:line: RULE message` and re-check until clean.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

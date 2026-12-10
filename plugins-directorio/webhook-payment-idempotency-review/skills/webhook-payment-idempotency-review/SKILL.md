@@ -32,4 +32,3 @@ Review payment webhook receivers and payment calls in Kotlin and Java for signat
 6. Review reconciliation and out-of-order events with the checklist.
 7. Report one line per finding, `file:line: RULE message`, with a fix. Results are heuristics: confirm each by reading the code.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

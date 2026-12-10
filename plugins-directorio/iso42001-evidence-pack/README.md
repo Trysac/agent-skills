@@ -11,7 +11,7 @@ This plugin packages one Claude skill, `iso42001-evidence-pack`, as a set of ins
 
 ## How to use
 
-Install the plugin, then ask Claude in plain language. Claude loads the skill when the request matches its description. Example prompts:
+Ask Claude in plain language. Claude loads the skill when the request matches its description. Example prompts:
 
 - "We need an AI policy according to ISO 42001."
 - "Define the scope of the AI management system."
@@ -27,16 +27,6 @@ You can also invoke it directly as `/iso42001-evidence-pack:iso42001-evidence-pa
 - Writes nothing unless you ask for it (for example, saving a report or a corrected file to a path you choose).
 - No hooks, no MCP servers and no background processes.
 
-## Install
-
-From the Claude plugin directory:
-
-```
-/plugin install iso42001-evidence-pack
-```
-
-A version of this plugin with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills
-
 ## License
 
-License: MIT (see plugin.json). The full text is in the `LICENSE` file in this folder.
+License: MIT. The full text is in the `LICENSE` file in this folder.

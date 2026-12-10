@@ -41,4 +41,3 @@ Instrument LLM calls and tool calls with OpenTelemetry GenAI semantic convention
 
 Reads exported JSON only; semantic conventions can change, so state the version used.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

@@ -34,4 +34,3 @@ Plan and verify migrations from Spring Boot 2 to 3: `javax` to `jakarta`, Java 1
 4. Compile and run the tests after each phase before moving on.
 5. Report findings as `file:line: RULE message`.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

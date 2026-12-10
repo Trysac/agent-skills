@@ -11,7 +11,7 @@ This plugin packages one Claude skill, `dotnet-framework-to-net8-migration`, as 
 
 ## How to use
 
-Install the plugin, then ask Claude in plain language. Claude loads the skill when the request matches its description. Example prompts:
+Ask Claude in plain language. Claude loads the skill when the request matches its description. Example prompts:
 
 - "Migrate this solution to .NET 8."
 - "Which project do I migrate first?"
@@ -27,16 +27,6 @@ You can also invoke it directly as `/dotnet-framework-to-net8-migration:dotnet-f
 - Writes nothing unless you ask for it (for example, saving a report or a corrected file to a path you choose).
 - No hooks, no MCP servers and no background processes.
 
-## Install
-
-From the Claude plugin directory:
-
-```
-/plugin install dotnet-framework-to-net8-migration
-```
-
-A version of this plugin with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills
-
 ## License
 
-License: MIT (see plugin.json). The full text is in the `LICENSE` file in this folder.
+License: MIT. The full text is in the `LICENSE` file in this folder.

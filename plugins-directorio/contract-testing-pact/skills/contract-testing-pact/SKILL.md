@@ -37,4 +37,3 @@ Findings print as `file:line: RULE message`.
 
 Heuristic; does not execute anything.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

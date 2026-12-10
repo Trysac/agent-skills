@@ -39,7 +39,7 @@ Routes an end-to-end review of cloud spend and infrastructure code to five compo
 5. Apply well-architected-iac-review and helm-chart-review to IaC and chart files.
 6. Merge findings into one report: inventory, findings per component skill, savings with their source file, skipped steps and the reason.
 
-If a component skill is not installed, name it and skip that step.
+If a component skill is not available, name it and skip that step.
 
 ## Rules
 
@@ -47,4 +47,3 @@ If a component skill is not installed, name it and skip that step.
 - No cost figure without its source file.
 - Use inline sample data only; never reproduce real account identifiers.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

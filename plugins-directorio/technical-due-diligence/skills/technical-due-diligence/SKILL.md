@@ -46,4 +46,3 @@ cost = sum over risks of (remediation hours x hourly rate) + annual maintenance 
 
 Never print secret values, only paths. No network access. Heuristics only.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

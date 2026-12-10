@@ -35,4 +35,3 @@ Review Flutter widgets and `State` classes against concrete criteria and report 
 
 Static and line based; no runtime analysis.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

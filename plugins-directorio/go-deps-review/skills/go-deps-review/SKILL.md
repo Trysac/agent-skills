@@ -37,4 +37,3 @@ Offline review of Go module manifests (`go.mod` and `go.sum`). Claude reads the 
 
 Offline only: no vulnerability data and no registry lookups.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

@@ -38,4 +38,3 @@ Layout: the template in `references/rules.md`.
 
 Computing the semantic version, writing CHANGELOG.md and publishing anywhere.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

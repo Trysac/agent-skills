@@ -26,4 +26,3 @@ Builds an inventory of personal data from SQL DDL alone. Claude reads a schema f
 
 Classification uses column names only, never data values. Free-text columns can hold personal data of any kind. Logs, backups, files, caches and third-party systems are not visible in DDL. Very large schemas should be mapped in sections; say what was covered.
 
-A version with a deterministic Python checker is available in the full marketplace: https://github.com/Trysac/agent-skills

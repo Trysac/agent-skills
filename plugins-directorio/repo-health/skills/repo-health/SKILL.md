@@ -41,4 +41,3 @@ Ten weighted checks over a local checkout, combined into a 0-100 score and a gra
 
 Presence checks, not quality checks: a license file counts whether or not it is the right license. State which checks were skipped, since that changes the denominator.
 
-A version with a deterministic Python checker is available in the full marketplace: https://github.com/Trysac/agent-skills

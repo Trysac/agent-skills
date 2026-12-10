@@ -40,4 +40,3 @@ Draft a data protection impact assessment (GDPR Article 35 and Peru Law 29733) f
 
 Out of scope: prior consultation with the supervisory authority and legal advice.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

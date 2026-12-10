@@ -34,4 +34,3 @@ Find what must be extracted or rewritten before translation. Claude reads source
 
 Line-based heuristics; review every finding.
 
-A version with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills

@@ -62,4 +62,3 @@ Also list findings as `file:line: rule severity message`, sorted by file, line, 
 - Reading-based and per test function; unusual structures (Kotest specs, custom assertion helpers) need confirmation before reporting.
 - It never runs the tests, never measures coverage and never rewrites tests unless asked.
 
-A version with a deterministic Python checker is available in the full marketplace: https://github.com/Trysac/agent-skills

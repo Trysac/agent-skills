@@ -11,7 +11,7 @@ This plugin packages one Claude skill, `multitenant-saas-isolation-review`, as a
 
 ## How to use
 
-Install the plugin, then ask Claude in plain language. Claude loads the skill when the request matches its description. Example prompts:
+Ask Claude in plain language. Claude loads the skill when the request matches its description. Example prompts:
 
 - "Review the isolation between tenants" or "is there a leak between customers?"
 - JPA repositories with `findAll`, or `@Query` without a tenant condition.
@@ -27,16 +27,6 @@ You can also invoke it directly as `/multitenant-saas-isolation-review:multitena
 - Writes nothing unless you ask for it (for example, saving a report or a corrected file to a path you choose).
 - No hooks, no MCP servers and no background processes.
 
-## Install
-
-From the Claude plugin directory:
-
-```
-/plugin install multitenant-saas-isolation-review
-```
-
-A version of this plugin with a deterministic checker is available in the full marketplace: https://github.com/Trysac/agent-skills
-
 ## License
 
-License: MIT (see plugin.json). The full text is in the `LICENSE` file in this folder.
+License: MIT. The full text is in the `LICENSE` file in this folder.

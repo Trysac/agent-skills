@@ -13,7 +13,7 @@ This plugin packages one Claude skill, `sbom-diff`, as a set of instructions and
 
 ## How to use
 
-Install the plugin, then ask Claude in plain language. Claude loads the skill when the request matches its description. Example prompts:
+Ask Claude in plain language. Claude loads the skill when the request matches its description. Example prompts:
 
 - "What changed between sbom-1.0.json and sbom-1.1.json?"
 - "Did this release downgrade any dependency or change a license?"
@@ -29,16 +29,6 @@ You can also invoke it directly as `/sbom-diff:sbom-diff`. The step-by-step proc
 - Writes nothing unless you ask for it (for example, saving a corrected file or a report to a path you choose).
 - No hooks, no MCP servers and no background processes.
 
-## Install
-
-From the Claude plugin directory:
-
-```
-/plugin install sbom-diff
-```
-
-A version of this plugin with a deterministic Python checker is available in the full marketplace: https://github.com/Trysac/agent-skills
-
 ## License
 
-License: MIT (see plugin.json). The full text is in the `LICENSE` file in this folder.
+License: MIT. The full text is in the `LICENSE` file in this folder.
