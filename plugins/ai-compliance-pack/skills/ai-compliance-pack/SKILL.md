@@ -34,7 +34,7 @@ Use it when asked to prepare AI compliance for a system, answer a customer quest
 4. Cross-check the deliverables: role, data and vendors must agree across all of them. List every mismatch.
 5. Write one consolidated report: system profile, classification verdict, obligations and evidence matrix (exists, partial, missing), privacy risks and measures, inventory summary, contradictions, closing plan with owners, and the notice that this is not legal advice.
 
-The component skills (`eu-ai-act-classification-dossier`, `dpia-privacy-by-design`, `ai-bom-system-card`, `iso42001-evidence-pack`, `ai-usage-policy-provenance`) are separate plugins in this marketplace. This skill only holds the profile and the check.
+The component skills are separate products. This lite skill only holds the profile and the check; the full orchestrator and the five component skills are in the paid pack.
 
 ## Output format
 

@@ -1,7 +1,7 @@
 {
   "name": "genai-otel-instrumentation",
-  "description": "Instrument LLM calls and tool calls with OpenTelemetry GenAI semantic conventions, and validate span names and attributes from exported OTLP JSON.",
-  "version": "0.1.0",
+  "description": "Instrument LLM and tool calls with OpenTelemetry GenAI semantic conventions and validate exported OTLP JSON. Use when adding tracing to an LLM app or checking span names and attributes.",
+  "version": "0.1.1",
   "author": {
     "name": "José Miguel Gómez",
     "url": "https://github.com/Trysac"

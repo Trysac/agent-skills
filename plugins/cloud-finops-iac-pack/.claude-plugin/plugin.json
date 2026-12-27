@@ -1,7 +1,7 @@
 {
   "name": "cloud-finops-iac-pack",
   "description": "Orchestrates a cloud cost and infrastructure review: savings plan, IaC cost impact, backup and DR runbook, Well-Architected IaC review and Helm chart review. Use when the user asks for an integral review of cloud spend and infrastructure-as-code together.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "author": {
     "name": "José Miguel Gómez",
     "url": "https://github.com/Trysac"

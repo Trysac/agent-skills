@@ -1,6 +1,6 @@
 ---
 name: deploy-plan-rollback
-description: "Generate and validate canary or blue/green deployment plans with traffic steps, metric gates, bake times and explicit rollback criteria, including database migration order. File-only."
+description: "Generate and validate canary or blue/green deployment plans: traffic steps, metric gates, bake times, rollback criteria, migration order. File-only. Use when planning a rollout or writing rollback criteria."
 metadata:
   version: "1.0.0"
 ---
@@ -33,7 +33,7 @@ Activate this skill when the user asks to:
 ## Running the Validation Script (No Build Required)
 
 ```sh
-awk -f skill/deploy-plan-rollback/scripts/check.awk deploy-plan.yaml
+awk -f scripts/check.awk deploy-plan.yaml
 ```
 
 - Output format: `file:line: RULE message`

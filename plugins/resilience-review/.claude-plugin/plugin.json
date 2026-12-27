@@ -1,7 +1,7 @@
 {
   "name": "resilience-review",
-  "description": "Audit remote-call resilience in .NET, Java and Go: timeouts, retries with backoff and jitter, circuit breakers, bulkheads, retry amplification and idempotency of retried calls.",
-  "version": "0.1.0",
+  "description": "Audit remote-call resilience in .NET, Java and Go: timeouts, retries with backoff and jitter, circuit breakers, bulkheads, retry amplification. Use when code calls a remote service or after a cascading failure.",
+  "version": "0.1.1",
   "author": {
     "name": "José Miguel Gómez",
     "url": "https://github.com/Trysac"

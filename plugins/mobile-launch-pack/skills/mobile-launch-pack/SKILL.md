@@ -28,4 +28,4 @@ Use this skill when a mobile app is about to be reviewed or submitted. It routes
 ## Limits
 
 - Detection reads file names and a few text markers. It does not compile, run, or open the network.
-- This skill does not give a consolidated verdict; each component skill reports its own findings.
+- The lite version does not give a consolidated verdict. The pro pack does.

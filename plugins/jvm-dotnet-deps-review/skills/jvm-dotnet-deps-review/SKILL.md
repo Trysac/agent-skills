@@ -1,6 +1,6 @@
 ---
 name: jvm-dotnet-deps-review
-description: "Review Maven, Gradle and NuGet dependency files offline: floating versions, untrusted or HTTP repositories, typosquatting-like names, missing checksums, license hints. Produces a risk report."
+description: "Review Maven, Gradle and NuGet files offline: floating versions, untrusted or HTTP repositories, typosquatting-like names, missing checksums, license hints. Use when pom.xml, Gradle or csproj dependencies change."
 metadata:
   version: "1.0.0"
 ---
@@ -34,7 +34,7 @@ Offline auditing skill for Maven (`pom.xml`) and Gradle (`build.gradle`, `build.
 ## Running the scripts
 
 ```sh
-sh skill/jvm-dotnet-deps-review/scripts/review-lite.sh <path>
+sh scripts/review-lite.sh <path>
 ```
 
 Exit codes:

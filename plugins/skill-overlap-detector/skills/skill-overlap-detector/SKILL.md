@@ -27,7 +27,7 @@ Use this skill when a workspace or user profile has accumulated multiple install
 ## Agent workflow
 
 1. Locate installed skill directories (project-level and user-level skill folders).
-2. Run `sh skill/skill-overlap-detector/scripts/overlap.sh <skills-dir>` (or `sod scan <skills-dir>` if the Rust CLI is installed).
+2. Run `sh scripts/overlap.sh <skills-dir>` (or `sod scan <skills-dir>` if the Rust CLI is installed).
 3. Review pairs reported with `SK025-R01` (description overlap) and `SK025-R04` (duplicate skill name).
 4. Inspect the quoted lines in both `SKILL.md` files.
 5. Recommend one action per pair: merge both skills, narrow one `description`, or uninstall the redundant skill.
@@ -39,7 +39,7 @@ Use this skill when a workspace or user profile has accumulated multiple install
 The Lite script requires only POSIX `sh` and `awk` (no Rust build needed):
 
 ```sh
-sh skill/skill-overlap-detector/scripts/overlap.sh ./path/to/skills
+sh scripts/overlap.sh ./path/to/skills
 ```
 
 Exit codes:

@@ -30,7 +30,7 @@ Validate and prepare an agent skill so it works across **Claude Code**, **Codex*
 2. Consult `references/compatibility-matrix.md` to review supported frontmatter fields and target paths.
 3. Run the standalone POSIX check script on the skill directory:
    ```sh
-   sh skill/skill-portability/scripts/check.sh ./path/to/skill
+   sh scripts/check.sh ./path/to/skill
    ```
 4. If the full `sp` CLI is installed, convert and validate for the target agent:
    ```sh

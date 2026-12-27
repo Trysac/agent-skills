@@ -1,6 +1,6 @@
 ---
 name: sre-runbooks-slo
-description: "Write incident runbooks and define SLOs; generate Prometheus multi-window burn-rate alert and recording rules from a YAML SLO, with runbook links and validation. File-only, no metrics access."
+description: "Write incident runbooks and define SLOs; generate Prometheus multi-window burn-rate rules from a YAML SLO, with runbook links. File-only, no metrics access. Use when a service needs an SLO, an alert or a runbook."
 metadata:
   version: "1.0.0"
 ---
@@ -33,7 +33,7 @@ metadata:
 ## How to run the Lite script
 
 ```sh
-awk -f skill/sre-runbooks-slo/scripts/burn.awk slo.yaml runbooks/*.md
+awk -f scripts/burn.awk slo.yaml runbooks/*.md
 ```
 
 - Prints findings as `file:line: RULE message`.

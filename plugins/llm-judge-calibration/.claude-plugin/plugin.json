@@ -1,7 +1,7 @@
 {
   "name": "llm-judge-calibration",
-  "description": "Design LLM-as-judge rubrics and calibrate them against human labels: agreement (kappa), position and length bias checks, and guidance to revise criteria.",
-  "version": "0.1.0",
+  "description": "Design LLM-as-judge rubrics and calibrate them against human labels: agreement (kappa), position and length bias checks. Use when an LLM grades outputs and you need to know whether its scores can be trusted.",
+  "version": "0.1.1",
   "author": {
     "name": "José Miguel Gómez",
     "url": "https://github.com/Trysac"

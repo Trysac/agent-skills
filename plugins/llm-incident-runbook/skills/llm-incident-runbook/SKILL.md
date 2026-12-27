@@ -36,7 +36,7 @@ metadata:
 ## Running the Lite Script Without the CLI
 
 ```sh
-sh skill/llm-incident-runbook/scripts/timeline.sh path/to/transcript.jsonl
+sh scripts/timeline.sh path/to/transcript.jsonl
 ```
 
 The script outputs findings in `file:line: RULE message` format and exits with:

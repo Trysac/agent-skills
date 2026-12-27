@@ -44,7 +44,7 @@ Use this skill when example-based unit tests miss edge cases or high line covera
 ## Running the Bundled Script (Zero Build Required)
 
 ```sh
-sh skill/property-mutation-testing/scripts/survivors.sh path/to/mutations.xml 70
+sh scripts/survivors.sh path/to/mutations.xml 70
 ```
 
 Exit codes:

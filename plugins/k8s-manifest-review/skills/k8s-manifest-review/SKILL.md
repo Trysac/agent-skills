@@ -68,4 +68,4 @@ End with a one-line summary: counts by severity and what was left for the owner 
 
 - Static review only: it cannot know the real probe endpoints, resource sizes or which pods a PDB should protect. Patches use placeholders; say so.
 - Admission controllers, Pod Security labels and policy engines may enforce more than the manifest shows.
-- The full tool with all rules, `fix --suggest` patches and exceptions is the `k8srev` CLI.
+- The full tool with all rules, `fix --suggest` patches and exceptions is the `k8srev` CLI and the pro package.

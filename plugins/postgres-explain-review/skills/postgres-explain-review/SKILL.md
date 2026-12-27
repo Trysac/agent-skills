@@ -1,6 +1,6 @@
 ---
 name: postgres-explain-review
-description: "Review Postgres SQL and exported EXPLAIN (ANALYZE, JSON/text) plans: seq scans, bad row estimates, missing indexes, sorts and join choices. Works on files only; never connects to a database."
+description: "Review Postgres SQL and exported EXPLAIN (ANALYZE, JSON/text) plans: seq scans, bad row estimates, missing indexes, sorts, joins. Files only; never connects to a database. Use when a Postgres query is slow."
 metadata:
   version: "1.0.0"
 ---
@@ -27,7 +27,7 @@ Activate this skill when the user:
 ## Agent Workflow
 
 1. Obtain the exported `EXPLAIN` plan file (`JSON` or text) and optional `.sql` query from the user.
-2. Run `sh skill/postgres-explain-review/scripts/review-plan.sh <plan-file> [query.sql]`.
+2. Run `sh scripts/review-plan.sh <plan-file> [query.sql]`.
 3. Compare estimated rows (`Plan Rows` / `rows=`) against actual rows (`Actual Rows`) per node.
 4. Identify the most expensive node by exclusive self time.
 5. Propose a targeted index or query rewrite and explain why it addresses the bottleneck.
@@ -37,7 +37,7 @@ Activate this skill when the user:
 ## Running the Lite Script (No Build Required)
 
 ```sh
-sh skill/postgres-explain-review/scripts/review-plan.sh path/to/explain.json path/to/query.sql
+sh scripts/review-plan.sh path/to/explain.json path/to/query.sql
 ```
 
 Output format:

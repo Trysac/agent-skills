@@ -1,7 +1,7 @@
 {
   "name": "go-deps-review",
-  "description": "Review Go dependencies offline from go.mod and go.sum: replace directives, vanity imports, pseudo-versions, retracted or deprecated modules, licenses. Produces a risk report; govulncheck is suggested, not run.",
-  "version": "0.1.0",
+  "description": "Review Go dependencies offline from go.mod and go.sum: replace directives, vanity imports, pseudo-versions, retracted modules, licenses. Suggests govulncheck, does not run it. Use when go.mod changes or before merging a dependency PR.",
+  "version": "0.1.1",
   "author": {
     "name": "José Miguel Gómez",
     "url": "https://github.com/Trysac"

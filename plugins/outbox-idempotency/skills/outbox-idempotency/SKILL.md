@@ -1,6 +1,6 @@
 ---
 name: outbox-idempotency
-description: "Review messaging code and config for the transactional outbox, idempotent consumers, retries, DLQ and offset commits (Kafka and similar). Works on Kotlin/Java sources and properties files."
+description: "Review messaging code and config for the transactional outbox, idempotent consumers, retries, DLQ and offset commits. Reads Kotlin/Java sources and properties files. Use when a Kafka producer or consumer changes."
 metadata:
   version: "1.0.0"
 ---
@@ -27,11 +27,11 @@ Activate this skill when the user asks to:
 1. Identify producer classes, consumer listeners, and configuration files (`.kt`, `.java`, `.properties`, `.yml`).
 2. Run the POSIX Lite scanner script on the target path:
    ```sh
-   sh skill/outbox-idempotency/scripts/scan.sh <path>
+   sh scripts/scan.sh <path>
    ```
 3. For every database write paired with a broker `send` (`SK043-R01`), verify whether a transactional outbox table is used.
 4. Check consumer auto-commit settings (`SK043-R03`) and producer idempotence settings (`SK043-R05`).
-5. Consult `skill/outbox-idempotency/references/checklist.md` and propose minimal code/config fixes plus the outbox table schema.
+5. Consult `references/checklist.md` and propose minimal code/config fixes plus the outbox table schema.
 
 ## Exit Codes
 

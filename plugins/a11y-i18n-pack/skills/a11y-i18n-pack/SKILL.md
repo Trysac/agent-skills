@@ -1,6 +1,6 @@
 ---
 name: a11y-i18n-pack
-description: "Orchestrates frontend release readiness: i18n extraction audit, WCAG 2.2 and European Accessibility Act conformance report, and web performance budget, ordered so fixes do not conflict."
+description: "Orchestrates frontend release readiness: i18n audit, WCAG 2.2 and European Accessibility Act report, web performance budget, ordered so fixes do not conflict. Use when preparing a site for the European market or a new language."
 metadata:
   version: "1.0.0"
 ---

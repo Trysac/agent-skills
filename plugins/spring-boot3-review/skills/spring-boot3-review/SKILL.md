@@ -52,4 +52,4 @@ self-invocation, lazy access in loops or missing request limits (R07). Use the c
 - A finding is a suspicion until you read the surrounding code.
 - Out of scope: Spring Boot 2 to 3 migration, a full OAuth audit.
 
-The full tool is the `spring-boot3-review` CLI (all eight rules, JSON and Markdown).
+The full tool is the `spring-boot3-review` CLI (all eight rules, JSON and Markdown) and the pro package.

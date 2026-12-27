@@ -1,6 +1,6 @@
 ---
 name: go-deps-review
-description: "Review Go dependencies offline from go.mod and go.sum: replace directives, vanity imports, pseudo-versions, retracted or deprecated modules, licenses. Produces a risk report; govulncheck is suggested, not run."
+description: "Review Go dependencies offline from go.mod and go.sum: replace directives, vanity imports, pseudo-versions, retracted modules, licenses. Suggests govulncheck, does not run it. Use when go.mod changes or before merging a dependency PR."
 metadata:
   version: "1.0.0"
 ---
@@ -27,16 +27,16 @@ Offline review skill for Go module manifests (`go.mod` and `go.sum`). This Lite 
 ## Agent Flow
 
 1. Locate `go.mod` and `go.sum` in the user's target directory.
-2. Run `sh skill/go-deps-review/scripts/review.sh <target-dir>`.
+2. Run `sh scripts/review.sh <target-dir>`.
 3. Inspect any `SK007-R01` (replace directives), `SK007-R02` (pseudo-versions), and `SK007-R03` (missing `go.sum` entries) findings.
-4. Review the checklist in `skill/go-deps-review/references/checklist.md`.
+4. Review the checklist in `references/checklist.md`.
 5. Suggest running `govulncheck ./...` and `go mod why -m <module>` to the user.
 6. Present a concise summary of findings.
 
 ## How to Run the Scripts
 
 ```sh
-sh skill/go-deps-review/scripts/review.sh /path/to/project
+sh scripts/review.sh /path/to/project
 ```
 
 ### Output Format and Exit Codes

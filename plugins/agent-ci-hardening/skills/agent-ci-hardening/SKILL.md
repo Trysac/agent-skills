@@ -50,4 +50,4 @@ It reads files only. It never runs a pipeline, never calls the network and never
 
 ## Limits
 
-Lite covers GitHub Actions and rules R01 to R04. GitLab CI and Azure Pipelines files are reviewed by reading them with the rules in `references/`; the script scans GitHub Actions only.
+Lite covers GitHub Actions and rules R01 to R04. The pro edition adds GitLab CI, Azure Pipelines and Jenkins, rules R05 to R07, generated patches, ten before and after workflows and a report template.

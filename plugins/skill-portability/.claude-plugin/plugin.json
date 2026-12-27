@@ -1,7 +1,7 @@
 {
   "name": "skill-portability",
   "description": "Convert and validate a skill across Claude Code, Codex and Cursor: paths, frontmatter fields and rule formats, with a compatibility matrix. Use when publishing one skill for several agents or fixing cross-platform layout.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "author": {
     "name": "José Miguel Gómez",
     "url": "https://github.com/Trysac"

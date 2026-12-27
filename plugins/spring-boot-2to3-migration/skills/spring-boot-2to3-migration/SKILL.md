@@ -40,7 +40,7 @@ Activate this skill when the user asks to:
 Run the POSIX scanner directly without compiling any Java code:
 
 ```sh
-sh skill/spring-boot-2to3-migration/scripts/scan-lite.sh ./path/to/project
+sh scripts/scan-lite.sh ./path/to/project
 ```
 
 ### Exit Codes

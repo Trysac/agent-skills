@@ -1,7 +1,7 @@
 {
   "name": "agent-trajectory-evals",
-  "description": "Evaluate agent trajectories from exported transcripts: tool-call sequence, redundant steps, loops and policy violations, with a deterministic report and rubric for the final outcome.",
-  "version": "0.1.0",
+  "description": "Evaluate agent trajectories from exported transcripts: tool-call sequence, redundant steps, loops, policy violations, with a deterministic report and rubric. Use when judging how an agent reached its answer, not only the answer.",
+  "version": "0.1.1",
   "author": {
     "name": "José Miguel Gómez",
     "url": "https://github.com/Trysac"

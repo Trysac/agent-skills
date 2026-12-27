@@ -1,7 +1,7 @@
 {
   "name": "rust-async-tokio",
-  "description": "Review async Rust with tokio: blocking calls in the runtime, cancellation safety in select!, locks across await, unbounded channels, backpressure and shutdown. Use on async fn and tokio tasks.",
-  "version": "0.1.0",
+  "description": "Review async Rust with tokio: blocking calls in the runtime, cancellation safety in select!, locks across await, unbounded channels, backpressure, shutdown. Use when async fn or tokio tasks change, or on runtime stalls.",
+  "version": "0.1.1",
   "author": {
     "name": "José Miguel Gómez",
     "url": "https://github.com/Trysac"

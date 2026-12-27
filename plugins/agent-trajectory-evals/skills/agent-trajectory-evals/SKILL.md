@@ -1,6 +1,6 @@
 ---
 name: agent-trajectory-evals
-description: "Evaluate agent trajectories from exported transcripts: tool-call sequence, redundant steps, loops and policy violations, with a deterministic report and rubric for the final outcome."
+description: "Evaluate agent trajectories from exported transcripts: tool-call sequence, redundant steps, loops, policy violations, with a deterministic report and rubric. Use when judging how an agent reached its answer, not only the answer."
 metadata:
   version: "1.0.0"
 ---
@@ -37,13 +37,13 @@ Activate this skill when the user asks to:
 Run the POSIX shell wrapper on a transcript file:
 
 ```sh
-sh skill/agent-trajectory-evals/scripts/check-lite.sh trace.jsonl
+sh scripts/check-lite.sh trace.jsonl
 ```
 
 Or invoke the AWK detector directly:
 
 ```sh
-awk -f skill/agent-trajectory-evals/scripts/loops.awk trace.jsonl
+awk -f scripts/loops.awk trace.jsonl
 ```
 
 ### Output Format and Exit Codes

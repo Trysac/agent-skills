@@ -1,6 +1,6 @@
 ---
 name: llm-judge-calibration
-description: "Design LLM-as-judge rubrics and calibrate them against human labels: agreement (kappa), position and length bias checks, and guidance to revise criteria."
+description: "Design LLM-as-judge rubrics and calibrate them against human labels: agreement (kappa), position and length bias checks. Use when an LLM grades outputs and you need to know whether its scores can be trusted."
 metadata:
   version: "1.0.0"
 ---
@@ -35,7 +35,7 @@ Use this skill when designing an LLM-as-judge rubric or verifying whether judge 
 ## Running the Lite script without compiling
 
 ```sh
-awk -f skill/llm-judge-calibration/scripts/agree.awk labels.csv judgments.csv
+awk -f scripts/agree.awk labels.csv judgments.csv
 ```
 
 Exit codes:

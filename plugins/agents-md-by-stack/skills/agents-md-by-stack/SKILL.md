@@ -25,17 +25,17 @@ Generate and verify a minimal `AGENTS.md` (maximum 40 lines) backed by real repo
 
 ## Agent Flow
 
-1. Run `sh skill/agents-md-by-stack/scripts/detect.sh <repo>` to identify the stack and extract real commands with `file:line` sources.
+1. Run `sh scripts/detect.sh <repo>` to identify the stack and extract real commands with `file:line` sources.
 2. Compose the `AGENTS.md` draft using only the discovered commands, annotating every line with `<!-- source: file:line -->`.
-3. Run `sh skill/agents-md-by-stack/scripts/verify.sh <repo> [AGENTS.md]` to check rules `SK024-R01` through `SK024-R06`.
+3. Run `sh scripts/verify.sh <repo> [AGENTS.md]` to check rules `SK024-R01` through `SK024-R06`.
 4. Ask the user only for details that cannot be inferred from the repository.
 5. Deliver the verified `AGENTS.md` within the 40-line cap.
 
 ## Running the POSIX Scripts
 
 ```sh
-sh skill/agents-md-by-stack/scripts/detect.sh /path/to/repo
-sh skill/agents-md-by-stack/scripts/verify.sh /path/to/repo AGENTS.md
+sh scripts/detect.sh /path/to/repo
+sh scripts/verify.sh /path/to/repo AGENTS.md
 ```
 
 Exit codes:

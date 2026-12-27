@@ -1,7 +1,7 @@
 {
   "name": "sre-runbooks-slo",
-  "description": "Write incident runbooks and define SLOs; generate Prometheus multi-window burn-rate alert and recording rules from a YAML SLO, with runbook links and validation. File-only, no metrics access.",
-  "version": "0.1.0",
+  "description": "Write incident runbooks and define SLOs; generate Prometheus multi-window burn-rate rules from a YAML SLO, with runbook links. File-only, no metrics access. Use when a service needs an SLO, an alert or a runbook.",
+  "version": "0.1.1",
   "author": {
     "name": "José Miguel Gómez",
     "url": "https://github.com/Trysac"

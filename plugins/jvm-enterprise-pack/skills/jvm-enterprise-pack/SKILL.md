@@ -55,4 +55,4 @@ Executive summary (top 3 risks); Scope and omissions; Findings table (id, source
 
 - Detection is by file names; it can miss or over-match. Confirm the route with the user.
 - Review the user's own code only. Nothing is compiled or executed.
-- The detailed rules, deduplication and severity tables, and the report template live in the component skills.
+- The detailed rules, deduplication and severity tables, and the report template belong to the pro edition.

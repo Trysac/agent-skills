@@ -27,7 +27,7 @@ Use this skill when modernizing Java 8, 11, or 17 codebases to Java 21+ so that 
 ## Agent Workflow
 
 1. **Detect target Java version**: Inspect `pom.xml`, `build.gradle`, or `--release` compiler settings.
-2. **Run the candidate scanner**: Execute `sh skill/java21-modernize/scripts/scan-lite.sh <path>`.
+2. **Run the candidate scanner**: Execute `sh scripts/scan-lite.sh <path>`.
 3. **Classify every candidate**:
    - `safe`: Apply in small batches (`SK034-R01`, `SK034-R02`, `SK034-R03`, `SK034-R08`).
    - `review`: Inspect concurrency or hierarchy boundaries (`SK034-R04`, `SK034-R05`).
@@ -40,7 +40,7 @@ Use this skill when modernizing Java 8, 11, or 17 codebases to Java 21+ so that 
 ## Running the Lite Scanner Without Building the CLI
 
 ```sh
-sh skill/java21-modernize/scripts/scan-lite.sh src/main/java
+sh scripts/scan-lite.sh src/main/java
 ```
 
 Exit codes:
@@ -48,4 +48,4 @@ Exit codes:
 - `1`: One or more findings emitted as `file:line: RULE message`.
 - `2`: Usage error (missing or invalid path).
 
-See `skill/java21-modernize/references/equivalences-and-checklist.md` for the equivalence checklist.
+See `references/equivalences-and-checklist.md` for the equivalence checklist.

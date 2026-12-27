@@ -36,11 +36,11 @@ metadata:
 Run the POSIX shell wrapper on any `.kt` file or directory:
 
 ```sh
-sh skill/kotlin-server/scripts/scan.sh path/to/src
+sh scripts/scan.sh path/to/src
 ```
 
 - Exit `0`: No findings.
 - Exit `1`: One or more findings printed as `file:line: RULE message`.
 - Exit `2`: Usage error.
 
-See `skill/kotlin-server/references/checklist.md` for the complete `SK037-R01`–`SK037-R07` checklist.
+See `references/checklist.md` for the complete `SK037-R01`–`SK037-R07` checklist.

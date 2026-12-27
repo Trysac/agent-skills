@@ -2,7 +2,7 @@
 # usage: awk -f explain-lite.awk plan.txt
 # prints file:line: RULE message; exit 0 no findings, 1 findings, 2 usage error.
 # JSON: MySQL keys (using_filesort, using_temporary_table) and MariaDB keys (filesort, temporary_table).
-# R04 to R06 are not covered here; use the CLI for them.
+# R04 to R06 are not covered here; use the CLI or the PRO pack for them.
 function trim(s) {
   gsub(/^[ \t]+|[ \t]+$/, "", s)
   return s

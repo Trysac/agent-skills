@@ -54,4 +54,4 @@ attribute values and does not find the causes of a replacement.
 
 - Costs are the agent's own rough figures, not prices from a cloud. Always call them approximate.
 - The plan shows what Terraform will do, not whether the change is safe for the application.
-- The full tool with R01 to R07, causes of replacement and cost tables is the `tfplanrev` CLI.
+- The full tool with R01 to R07, causes of replacement and cost tables is the `tfplanrev` CLI and the pro package.

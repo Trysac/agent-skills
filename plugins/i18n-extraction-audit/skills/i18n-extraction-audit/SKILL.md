@@ -30,7 +30,7 @@ Use it on your own code only. It reads files and never runs them.
 
 1. Detect the framework and where translations live (JSON, PO, ARB, `.strings`).
 2. Run the scanner on the source files:
-   `sh skill/i18n-extraction-audit/scripts/scan.sh src/*.tsx src/*.html`
+   `sh scripts/scan.sh src/*.tsx src/*.html`
 3. Group the findings (`file:line: RULE message`) by component.
 4. Propose a key and an ICU MessageFormat rewrite for each finding.
 5. Report a prioritised extraction plan.

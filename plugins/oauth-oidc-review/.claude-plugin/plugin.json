@@ -1,7 +1,7 @@
 {
   "name": "oauth-oidc-review",
-  "description": "Review OAuth2/OIDC implementations in code and config: PKCE, state/nonce, JWT validation, redirect URI matching, token storage and scopes. Provider-neutral; works on files only.",
-  "version": "0.1.0",
+  "description": "Review OAuth2/OIDC code and config: PKCE, state/nonce, JWT validation, redirect URI matching, token storage, scopes. Provider-neutral, files only. Use when adding or changing a login flow or callback handler.",
+  "version": "0.1.1",
   "author": {
     "name": "José Miguel Gómez",
     "url": "https://github.com/Trysac"

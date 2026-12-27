@@ -1,7 +1,7 @@
 {
   "name": "iac-secrets-review",
-  "description": "Find secrets in Terraform, Helm and Kustomize files and plan migration to SOPS, Vault or external-secrets. Reports locations and rule IDs only; never prints, copies or logs a secret value.",
-  "version": "0.1.0",
+  "description": "Find secrets in Terraform, Helm and Kustomize files and plan migration to SOPS, Vault or external-secrets. Reports locations and rule IDs; never prints a secret value. Use when infrastructure files may hold secrets.",
+  "version": "0.1.1",
   "author": {
     "name": "José Miguel Gómez",
     "url": "https://github.com/Trysac"

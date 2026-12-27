@@ -64,5 +64,5 @@ Output is tab separated: `SK001-R01<TAB>high<TAB>4<TAB>Bash(*)`. Exit code 0 mea
 ## Limits
 
 - Lite checks Claude Code only and assumes one entry per line style JSON; minified single-line files are read less precisely.
-- It does not scan version control history, cloud provider configuration or the Codex and Cursor files. The script reads Claude Code settings files only; Codex and Cursor files are reviewed by reading them with the rules in `references/`.
+- It does not scan version control history, cloud provider configuration or the Codex and Cursor files. The pro edition covers Codex and Cursor.
 - A clean result means these five rules passed, not that the setup is safe.

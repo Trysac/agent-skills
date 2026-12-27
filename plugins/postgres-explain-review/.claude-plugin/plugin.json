@@ -1,7 +1,7 @@
 {
   "name": "postgres-explain-review",
-  "description": "Review Postgres SQL and exported EXPLAIN (ANALYZE, JSON/text) plans: seq scans, bad row estimates, missing indexes, sorts and join choices. Works on files only; never connects to a database.",
-  "version": "0.1.0",
+  "description": "Review Postgres SQL and exported EXPLAIN (ANALYZE, JSON/text) plans: seq scans, bad row estimates, missing indexes, sorts, joins. Files only; never connects to a database. Use when a Postgres query is slow.",
+  "version": "0.1.1",
   "author": {
     "name": "José Miguel Gómez",
     "url": "https://github.com/Trysac"

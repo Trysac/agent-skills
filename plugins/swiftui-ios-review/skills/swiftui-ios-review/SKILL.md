@@ -1,6 +1,6 @@
 ---
 name: swiftui-ios-review
-description: "Review SwiftUI/iOS code: property wrappers and state, Swift 6 concurrency (MainActor, Sendable), view body performance and list identity. Use on .swift views and view models."
+description: "Review SwiftUI/iOS code: property wrappers and state, Swift 6 concurrency (MainActor, Sendable), view body performance, list identity. Use when .swift views or view models are added or changed."
 metadata:
   version: "1.0.0"
 ---

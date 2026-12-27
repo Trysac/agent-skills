@@ -27,7 +27,7 @@ Review Go, Rust, and Kotlin source files to eliminate swallowed errors, broken e
 ## Agent Flow
 
 1. Detect the target language (`.go`, `.rs`, `.kt`) and whether the target is a reusable library or an application binary.
-2. Run the standalone POSIX script `sh skill/error-handling-review/scripts/scan.sh <paths...>` (or `errreview scan <paths...>` when the CLI is available).
+2. Run the standalone POSIX script `sh scripts/scan.sh <paths...>` (or `errreview scan <paths...>` when the CLI is available).
 3. For each finding, verify whether it is a genuine defect or an intentional boundary decision.
 4. Apply the idiomatic fix from `references/checklists.md`.
 5. Add or update unit tests covering the error path.
@@ -37,7 +37,7 @@ Review Go, Rust, and Kotlin source files to eliminate swallowed errors, broken e
 ## Running the Lite Script without Building the CLI
 
 ```sh
-sh skill/error-handling-review/scripts/scan.sh path/to/src
+sh scripts/scan.sh path/to/src
 ```
 
 - Prints findings as `file:line: RULE message`.

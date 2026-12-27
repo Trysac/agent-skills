@@ -30,7 +30,7 @@ Design verifiable contracts before delegating work to subagents so every delegat
 2. **Draft the Contract YAML**: Use the template in `references/checklist.md` to declare `name`, `purpose`, `when_to_delegate`, `inputs`, `output` (`format` and `schema`), `acceptance_criteria`, `budget` (`max_tokens`, `max_steps`), and `tools`.
 3. **Validate Locally**: Run the dependency-free POSIX validation script:
    ```sh
-   sh skill/subagent-contracts/scripts/validate.sh path/to/contracts
+   sh scripts/validate.sh path/to/contracts
    ```
 4. **Fix Findings**: Resolve every `SK026-R01`..`SK026-R06` finding reported as `file:line: RULE message` until the script exits with `0`.
 

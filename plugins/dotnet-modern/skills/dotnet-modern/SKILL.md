@@ -37,7 +37,7 @@ Self-contained review workflow and POSIX scanner for modernizing C# and .NET 8-1
 Run the POSIX script directly (no build required):
 
 ```sh
-sh skill/dotnet-modern/scripts/scan-lite.sh <path>
+sh scripts/scan-lite.sh <path>
 ```
 
 ### Output and Exit Codes

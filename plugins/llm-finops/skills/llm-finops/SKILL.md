@@ -30,13 +30,13 @@ Guide the agent to inspect exported LLM usage logs and user-supplied dated model
 2. Load the user's dated price table (`prices.csv` with `model,input_per_million,output_per_million,cached_input_per_million,batch_discount_ratio,effective_date`).
 3. Run the Lite awk cost and rule analyzer without compiling any binary:
    ```sh
-   sh skill/llm-finops/scripts/check-lite.sh logs.csv prices.csv
+   sh scripts/check-lite.sh logs.csv prices.csv
    ```
    or invoke `awk` directly:
    ```sh
-   awk -f skill/llm-finops/scripts/cost.awk prices.csv logs.csv
+   awk -f scripts/cost.awk prices.csv logs.csv
    ```
-4. Review the checklist in `skill/llm-finops/references/savings-checklist.md` with the user and prioritize low-risk savings.
+4. Review the checklist in `references/savings-checklist.md` with the user and prioritize low-risk savings.
 
 ## Exit Codes
 

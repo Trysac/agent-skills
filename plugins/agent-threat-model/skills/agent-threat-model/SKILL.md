@@ -48,4 +48,4 @@ A Markdown report with: summary, trust boundaries, a blast radius table, ranked 
 
 ## Limits
 
-The lite edition is manual: scoring and ranking are done by you with the tables. Blast radius and the seven checks are applied by hand from the tables in `references/`.
+The lite edition is manual: scoring and ranking are done by you with the tables. The pro edition computes blast radius and the seven checks with a script, adds three worked models, a mitigation catalog and an executive report template.

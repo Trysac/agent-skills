@@ -489,7 +489,7 @@
     {
       "name": "go-deps-review",
       "source": "./plugins/go-deps-review",
-      "description": "Review Go dependencies offline from go.mod and go.sum: replace directives, vanity imports, pseudo-versions, retracted or deprecated modules, licenses. Produces a risk report; govulncheck is suggested, not run.",
+      "description": "Review Go dependencies offline from go.mod and go.sum: replace directives, vanity imports, pseudo-versions, retracted modules, licenses. Suggests govulncheck, does not run it. Use when go.mod changes or before merging a dependency PR.",
       "category": "Application security and supply chain",
       "tags": [
         "go",
@@ -501,7 +501,7 @@
     {
       "name": "jvm-dotnet-deps-review",
       "source": "./plugins/jvm-dotnet-deps-review",
-      "description": "Review Maven, Gradle and NuGet dependency files offline: floating versions, untrusted or HTTP repositories, typosquatting-like names, missing checksums, license hints. Produces a risk report.",
+      "description": "Review Maven, Gradle and NuGet files offline: floating versions, untrusted or HTTP repositories, typosquatting-like names, missing checksums, license hints. Use when pom.xml, Gradle or csproj dependencies change.",
       "category": "Application security and supply chain",
       "tags": [
         "maven",
@@ -513,7 +513,7 @@
     {
       "name": "agentic-top10-review",
       "source": "./plugins/agentic-top10-review",
-      "description": "Review agent application code against the OWASP Agentic AI Top 10 (not the LLM Top 10): tool misuse, memory poisoning, privilege, goal hijack, inter-agent trust. Maps findings to repo locations.",
+      "description": "Review agent application code against the OWASP Agentic AI Top 10 (not the LLM Top 10): tool misuse, memory poisoning, privilege, goal hijack, inter-agent trust. Use when code gives an agent tools, memory or other agents.",
       "category": "Agent and LLM security",
       "tags": [
         "owasp",
@@ -633,7 +633,7 @@
     {
       "name": "agent-trajectory-evals",
       "source": "./plugins/agent-trajectory-evals",
-      "description": "Evaluate agent trajectories from exported transcripts: tool-call sequence, redundant steps, loops and policy violations, with a deterministic report and rubric for the final outcome.",
+      "description": "Evaluate agent trajectories from exported transcripts: tool-call sequence, redundant steps, loops, policy violations, with a deterministic report and rubric. Use when judging how an agent reached its answer, not only the answer.",
       "category": "AI evaluation and LLMOps",
       "tags": [
         "agents",
@@ -645,7 +645,7 @@
     {
       "name": "llm-judge-calibration",
       "source": "./plugins/llm-judge-calibration",
-      "description": "Design LLM-as-judge rubrics and calibrate them against human labels: agreement (kappa), position and length bias checks, and guidance to revise criteria.",
+      "description": "Design LLM-as-judge rubrics and calibrate them against human labels: agreement (kappa), position and length bias checks. Use when an LLM grades outputs and you need to know whether its scores can be trusted.",
       "category": "AI evaluation and LLMOps",
       "tags": [
         "llm-judge",
@@ -657,7 +657,7 @@
     {
       "name": "genai-otel-instrumentation",
       "source": "./plugins/genai-otel-instrumentation",
-      "description": "Instrument LLM calls and tool calls with OpenTelemetry GenAI semantic conventions, and validate span names and attributes from exported OTLP JSON.",
+      "description": "Instrument LLM and tool calls with OpenTelemetry GenAI semantic conventions and validate exported OTLP JSON. Use when adding tracing to an LLM app or checking span names and attributes.",
       "category": "AI evaluation and LLMOps",
       "tags": [
         "opentelemetry",
@@ -753,7 +753,7 @@
     {
       "name": "postgres-explain-review",
       "source": "./plugins/postgres-explain-review",
-      "description": "Review Postgres SQL and exported EXPLAIN (ANALYZE, JSON/text) plans: seq scans, bad row estimates, missing indexes, sorts and join choices. Works on files only; never connects to a database.",
+      "description": "Review Postgres SQL and exported EXPLAIN (ANALYZE, JSON/text) plans: seq scans, bad row estimates, missing indexes, sorts, joins. Files only; never connects to a database. Use when a Postgres query is slow.",
       "category": "Data and databases",
       "tags": [
         "postgres",
@@ -765,7 +765,7 @@
     {
       "name": "oauth-oidc-review",
       "source": "./plugins/oauth-oidc-review",
-      "description": "Review OAuth2/OIDC implementations in code and config: PKCE, state/nonce, JWT validation, redirect URI matching, token storage and scopes. Provider-neutral; works on files only.",
+      "description": "Review OAuth2/OIDC code and config: PKCE, state/nonce, JWT validation, redirect URI matching, token storage, scopes. Provider-neutral, files only. Use when adding or changing a login flow or callback handler.",
       "category": "Application security and supply chain",
       "tags": [
         "oauth",
@@ -777,7 +777,7 @@
     {
       "name": "rust-async-tokio",
       "source": "./plugins/rust-async-tokio",
-      "description": "Review async Rust with tokio: blocking calls in the runtime, cancellation safety in select!, locks across await, unbounded channels, backpressure and shutdown. Use on async fn and tokio tasks.",
+      "description": "Review async Rust with tokio: blocking calls in the runtime, cancellation safety in select!, locks across await, unbounded channels, backpressure, shutdown. Use when async fn or tokio tasks change, or on runtime stalls.",
       "category": "Languages and frameworks",
       "tags": [
         "rust",
@@ -789,7 +789,7 @@
     {
       "name": "outbox-idempotency",
       "source": "./plugins/outbox-idempotency",
-      "description": "Review messaging code and config for the transactional outbox, idempotent consumers, retries, DLQ and offset commits (Kafka and similar). Works on Kotlin/Java sources and properties files.",
+      "description": "Review messaging code and config for the transactional outbox, idempotent consumers, retries, DLQ and offset commits. Reads Kotlin/Java sources and properties files. Use when a Kafka producer or consumer changes.",
       "category": "Backend and infrastructure",
       "tags": [
         "outbox",
@@ -801,7 +801,7 @@
     {
       "name": "resilience-review",
       "source": "./plugins/resilience-review",
-      "description": "Audit remote-call resilience in .NET, Java and Go: timeouts, retries with backoff and jitter, circuit breakers, bulkheads, retry amplification and idempotency of retried calls.",
+      "description": "Audit remote-call resilience in .NET, Java and Go: timeouts, retries with backoff and jitter, circuit breakers, bulkheads, retry amplification. Use when code calls a remote service or after a cascading failure.",
       "category": "Backend and infrastructure",
       "tags": [
         "resilience",
@@ -813,7 +813,7 @@
     {
       "name": "dockerfile-hardening",
       "source": "./plugins/dockerfile-hardening",
-      "description": "Harden and slim Dockerfiles for Go, Rust, JVM and .NET: multi-stage builds, minimal base, non-root user, pinned versions, layer cache order. Rewrites with explanations. File-only.",
+      "description": "Harden and slim Dockerfiles for Go, Rust, JVM and .NET: multi-stage builds, minimal base, non-root user, pinned versions, layer cache order. File-only. Use when writing or reviewing a Dockerfile.",
       "category": "Backend and infrastructure",
       "tags": [
         "docker",
@@ -825,7 +825,7 @@
     {
       "name": "deploy-plan-rollback",
       "source": "./plugins/deploy-plan-rollback",
-      "description": "Generate and validate canary or blue/green deployment plans with traffic steps, metric gates, bake times and explicit rollback criteria, including database migration order. File-only.",
+      "description": "Generate and validate canary or blue/green deployment plans: traffic steps, metric gates, bake times, rollback criteria, migration order. File-only. Use when planning a rollout or writing rollback criteria.",
       "category": "Cloud, FinOps and delivery",
       "tags": [
         "deployment",
@@ -837,7 +837,7 @@
     {
       "name": "sre-runbooks-slo",
       "source": "./plugins/sre-runbooks-slo",
-      "description": "Write incident runbooks and define SLOs; generate Prometheus multi-window burn-rate alert and recording rules from a YAML SLO, with runbook links and validation. File-only, no metrics access.",
+      "description": "Write incident runbooks and define SLOs; generate Prometheus multi-window burn-rate rules from a YAML SLO, with runbook links. File-only, no metrics access. Use when a service needs an SLO, an alert or a runbook.",
       "category": "Cloud, FinOps and delivery",
       "tags": [
         "sre",
@@ -849,7 +849,7 @@
     {
       "name": "iac-secrets-review",
       "source": "./plugins/iac-secrets-review",
-      "description": "Find secrets in Terraform, Helm and Kustomize files and plan migration to SOPS, Vault or external-secrets. Reports locations and rule IDs only; never prints, copies or logs a secret value.",
+      "description": "Find secrets in Terraform, Helm and Kustomize files and plan migration to SOPS, Vault or external-secrets. Reports locations and rule IDs; never prints a secret value. Use when infrastructure files may hold secrets.",
       "category": "Application security and supply chain",
       "tags": [
         "secrets",
@@ -1077,7 +1077,7 @@
     {
       "name": "swiftui-ios-review",
       "source": "./plugins/swiftui-ios-review",
-      "description": "Review SwiftUI/iOS code: property wrappers and state, Swift 6 concurrency (MainActor, Sendable), view body performance and list identity. Use on .swift views and view models.",
+      "description": "Review SwiftUI/iOS code: property wrappers and state, Swift 6 concurrency (MainActor, Sendable), view body performance, list identity. Use when .swift views or view models are added or changed.",
       "category": "Mobile and frontend",
       "tags": [
         "swiftui",
@@ -1437,7 +1437,7 @@
     {
       "name": "a11y-i18n-pack",
       "source": "./plugins/a11y-i18n-pack",
-      "description": "Orchestrates frontend release readiness: i18n extraction audit, WCAG 2.2 and European Accessibility Act conformance report, and web performance budget, ordered so fixes do not conflict.",
+      "description": "Orchestrates frontend release readiness: i18n audit, WCAG 2.2 and European Accessibility Act report, web performance budget, ordered so fixes do not conflict. Use when preparing a site for the European market or a new language.",
       "category": "Mobile and frontend",
       "tags": [
         "accessibility",

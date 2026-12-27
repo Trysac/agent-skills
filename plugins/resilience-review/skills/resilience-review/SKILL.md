@@ -1,6 +1,6 @@
 ---
 name: resilience-review
-description: "Audit remote-call resilience in .NET, Java and Go: timeouts, retries with backoff and jitter, circuit breakers, bulkheads, retry amplification and idempotency of retried calls."
+description: "Audit remote-call resilience in .NET, Java and Go: timeouts, retries with backoff and jitter, circuit breakers, bulkheads, retry amplification. Use when code calls a remote service or after a cascading failure."
 metadata:
   version: "1.0.0"
 ---
@@ -34,7 +34,7 @@ Activate this skill when the user asks to:
 ## Running the Lite Scanner
 
 ```sh
-sh skill/resilience-review/scripts/scan-resilience.sh <path>
+sh scripts/scan-resilience.sh <path>
 ```
 
 - Prints findings as `file:line: RULE message`.
